@@ -267,3 +267,19 @@ These maturity labels describe documented development state, not commercial read
 The current portfolio baseline is [PUI89 Portfolio Source of Truth v1.3](PUI89_PORTFOLIO_SOURCE_OF_TRUTH_V1.3.md). It confirms six active products, Shared AI Core as shared infrastructure, and the current design/research boundaries for Sentinel, HOME, NOMAD and AI Global SUV. The SUV's RWD-first/AWD-capable, Full HEV and 700 mm wading-depth choices are research preferences only, not validated specifications.
 
 The six-product prototype BOM and cost method is documented in [English](https://github.com/Pui89/PUI89-Research/blob/main/docs/PROTOTYPE_BOM_AND_COST_FRAMEWORK.md) and [ภาษาไทย](https://github.com/Pui89/PUI89-Research/blob/main/docs/PROTOTYPE_BOM_AND_COST_FRAMEWORK.th.md). Costs remain TBD until exact configurations and dated supplier evidence exist.
+
+
+## Responsible Product Design — Evidence Status Vocabulary
+
+PUI89 includes product-specific responsible operating requirements in each of its six product specifications and public product pages. These are engineering requirements, not a separate ethics programme or a certification claim.
+
+Use the following evidence labels consistently:
+
+| Status | Meaning | Minimum evidence |
+|---|---|---|
+| DOCUMENTED | Requirement stated in the specification | Approved, traceable requirement/documentation |
+| IMPLEMENTED | Supported by a working system or code | Code/hardware reference and implementation record |
+| TESTED | Test has been performed and results recorded | Test procedure, acceptance criteria, result and date |
+| NOT YET VERIFIED | Insufficient evidence is currently available | Remains the default until the required evidence is reviewed |
+
+At the current Responsible Product Design baseline, requirements are **DOCUMENTED**. Feature-specific implementation and test evidence are **NOT YET VERIFIED** unless a product page or linked record explicitly provides traceable evidence. Do not treat a concept image, design intention, simulation or requirement as proof of implementation or real-world validation.
