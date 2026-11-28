@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build an open-source-first, read-only status dashboard for PUI89's five active product repositories.
+"""Build an open-source-first, read-only status dashboard for PUI89's six active product repositories.
 
 Uses only Python's standard library and GitHub's public REST API. No token, hosted AI,
 model downloads, third-party package, or repository write is performed by this script.
@@ -19,10 +19,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PROJECTS = [
     ("Coconut Harvest AI", "Pui89/Coconut-Harvest-AI", "Agricultural perception, dataset provenance, reviewed labels and leakage-safe evaluation."),
-    ("PUI89 AI HOME", "Pui89/AI-Home-Safety-Robot", "Indoor four-wheel home assistant; complete robot mass target 8 kg and maximum 10 kg."),
-    ("PUI89 AI NOMAD", "Pui89/AI-Mobile-Assistant-Robot", "Ground-use four-wheel mobile assistant robot; not luggage or airline baggage; storage is secondary."),
+    ("PUI89 AI HOME", "Pui89/AI-Home-Safety-Robot", "Indoor four-wheel home assistant; target mass 4–6 kg and maximum design ceiling 10 kg, not yet validated."),
+    ("PUI89 AI NOMAD", "Pui89/AI-Mobile-Assistant-Robot", "Discreet upright suitcase-style four-wheel mobile assistant; 7 kg target mass and 10 kg maximum design ceiling, not yet validated."),
     ("PUI89 AI Global SUV", "Pui89/PUI89-AI-Global-SUV", "Medium-size SUV concept; human-driver-first mobility intelligence and advisory-only software research."),
     ("PUI89 AI Step-Through Scooter", "Pui89/AI-Step-Through-Scooter", "Rider-first two-wheel step-through scooter; advisory road-water and flood-risk awareness, human-controlled operation."),
+    ("PUI89 Sentinel — All-Terrain Inspection Robot Dog", "Pui89/PUI89-All-Terrain-Inspection-Robot", "Quadruped all-terrain inspection robot for supervised industrial/site inspection; human approval remains required. Narcotics screening and X-ray are outside the baseline."),
 ]
 PLATFORM = {
     "name": "Shared AI Core",
@@ -179,10 +180,10 @@ def main() -> int:
             "This report reads public repository metadata and recent workflow runs; it does not execute project tests.",
             "A missing workflow run is unknown, not a passing result or proof of failure.",
             "Only the most recent 50 repository workflow runs are scanned; a safeguard absent from that window is unknown.",
-            "Exactly five active product repositories are monitored; Shared AI Core is monitored separately as shared platform infrastructure and is not counted as a seventh product. The website repository is not a product.",
+            "Exactly six active product repositories are monitored; Shared AI Core is separate shared platform infrastructure, not a seventh product. The website repository is not a product.",
             "Headline workflow and safeguard status is filtered to the repository default branch; other-branch runs are counted separately and do not prove default-branch health.",
             "A successful workflow does not validate real-world robot performance or dataset correctness.",
-            "The Coconut dataset evidence audit runs only where its workflow is configured; not_seen_in_recent_runs for other projects means not observed, not a failure.",
+            "Project-specific safeguards may not be configured for every product; not_seen_in_recent_runs means not observed, not a failure.",
             "GitHub API rate limits or temporary network errors can make status partial.",
         ],
     }
@@ -239,7 +240,7 @@ def main() -> int:
         "",
         "## Key engineering safeguards",
         "",
-        "Selected safeguards are scanned across the latest 50 repository workflow runs, rather than only the newest 10, and are filtered to the repository default branch. A status of not_seen_in_recent_runs means unknown, not failed or passed. Feature/Dependabot runs are counted separately and never substituted for default-branch evidence. The simulation check includes the report validator step only when that workflow run completes successfully. The Coconut dataset evidence audit is currently project-specific; other projects may show not_seen_in_recent_runs because that workflow is not configured there.",
+        "Selected safeguards are scanned across the latest 50 repository workflow runs, rather than only the newest 10, and are filtered to the repository default branch. A status of not_seen_in_recent_runs means unknown, not failed or passed. Feature/Dependabot runs are counted separately and never substituted for default-branch evidence. The simulation check includes the report validator step only when that workflow run completes successfully. Some safeguards are project-specific; other projects may show not_seen_in_recent_runs because a workflow is not configured there.",
         "",
     ]
     for project in projects:

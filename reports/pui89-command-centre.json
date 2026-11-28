@@ -593,6 +593,79 @@
         }
       ],
       "warnings": []
+    },
+    {
+      "name": "PUI89 Sentinel — All-Terrain Inspection Robot Dog",
+      "repository": "Pui89/PUI89-All-Terrain-Inspection-Robot",
+      "url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot",
+      "focus": "Quadruped all-terrain inspection robot for supervised industrial/site inspection; human approval remains required. Narcotics screening and X-ray are outside the baseline.",
+      "status": "UNKNOWN",
+      "default_branch": "main",
+      "latest_commit": "63ebc0441464",
+      "latest_commit_url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/commit/63ebc044146417c24298f397dc86ca244b687c95",
+      "latest_workflows": [],
+      "non_default_branch_run_count": null,
+      "key_workflows": [
+        {
+          "name": "Free cloud verification",
+          "status": "not_seen_in_recent_runs",
+          "conclusion": null,
+          "updated_at": null,
+          "url": null,
+          "branch": null
+        },
+        {
+          "name": "Dataset recovery audit",
+          "status": "not_seen_in_recent_runs",
+          "conclusion": null,
+          "updated_at": null,
+          "url": null,
+          "branch": null
+        },
+        {
+          "name": "Free-resource link audit",
+          "status": "not_seen_in_recent_runs",
+          "conclusion": null,
+          "updated_at": null,
+          "url": null,
+          "branch": null
+        },
+        {
+          "name": "Rule-based simulation evaluation",
+          "status": "not_seen_in_recent_runs",
+          "conclusion": null,
+          "updated_at": null,
+          "url": null,
+          "branch": null
+        },
+        {
+          "name": "Coconut dataset evidence audit",
+          "status": "not_seen_in_recent_runs",
+          "conclusion": null,
+          "updated_at": null,
+          "url": null,
+          "branch": null
+        },
+        {
+          "name": "Simulation benchmark + report validator",
+          "status": "not_seen_in_recent_runs",
+          "conclusion": null,
+          "updated_at": null,
+          "url": null,
+          "branch": null
+        },
+        {
+          "name": "Autonomy / safety regression tests",
+          "status": "not_seen_in_recent_runs",
+          "conclusion": null,
+          "updated_at": null,
+          "url": null,
+          "branch": null
+        }
+      ],
+      "warnings": [
+        "Sentinel has been added to the six-product monitoring list. Its workflow evidence has not yet been refreshed; UNKNOWN is not a pass or fail."
+      ]
     }
   ],
   "platform": {
@@ -626,7 +699,7 @@
     "Exactly six active product repositories are monitored; Shared AI Core is monitored separately as shared platform infrastructure and is not counted as a seventh product. The website repository is not a product.",
     "Headline workflow and safeguard status is filtered to the repository default branch; other-branch runs are counted separately and do not prove default-branch health.",
     "A successful workflow does not validate real-world robot performance or dataset correctness.",
-    "The Coconut dataset evidence audit runs only where its workflow is configured; not_seen_in_recent_runs for other projects means not observed, not a failure.",
+    "Project-specific safeguards may not be configured for every product; not_seen_in_recent_runs means not observed, not a failure.",
     "GitHub API rate limits or temporary network errors can make status partial."
   ],
   "summary": "",
