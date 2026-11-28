@@ -387,4 +387,18 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://pui89.github.io/collaboration-policy-th.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pui89.github.io/collaboration-policy.html"/>
   </url>
+  <url>
+    <loc>https://pui89.github.io/freecut.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pui89.github.io/freecut.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pui89.github.io/freecut-th.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pui89.github.io/freecut.html"/>
+  </url>
+  <url>
+    <loc>https://pui89.github.io/freecut-th.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pui89.github.io/freecut.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pui89.github.io/freecut-th.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pui89.github.io/freecut.html"/>
+  </url>
 </urlset>
