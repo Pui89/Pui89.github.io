@@ -67,7 +67,8 @@ Each project has its own repository, requirements, risks, and validation gates. 
 
 | Project | Focus | Repository | Website |
 |---|---|---|---|
-| **Coconut Harvest AI** | Coconut maturity assessment and a proposed robotic harvesting workflow | [Repository](https://github.com/Pui89/Coconut-Harvest-AI) | [EN](https://pui89.github.io/coconut.html) · [TH](https://pui89.github.io/coconut-th.html) |\n| **PUI89 Sentinel — All-Terrain Inspection Robot Dog** | Human-supervised four-legged inspection and traceable evidence capture in authorised environments | [Repository](https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot) | [EN](https://pui89.github.io/sentinel.html) · [TH](https://pui89.github.io/sentinel-th.html) |
+| **Coconut Harvest AI** | Coconut maturity assessment and a proposed robotic harvesting workflow | [Repository](https://github.com/Pui89/Coconut-Harvest-AI) | [EN](https://pui89.github.io/coconut.html) · [TH](https://pui89.github.io/coconut-th.html) |
+| **PUI89 Sentinel — All-Terrain Inspection Robot Dog** | Human-supervised four-legged inspection and traceable evidence capture in authorised environments | [Repository](https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot) | [EN](https://pui89.github.io/sentinel.html) · [TH](https://pui89.github.io/sentinel-th.html) |
 | **PUI89 AI HOME** | Indoor home-condition awareness and evidence-led assistance | [Repository](https://github.com/Pui89/AI-Home-Safety-Robot) | [EN](https://pui89.github.io/home.html) · [TH](https://pui89.github.io/home-th.html) |
 | **PUI89 AI NOMAD — Suitcase-Style Mobile Assistant** | Upright, discreet suitcase-style companion with four integrated wheels and a retractable telescopic handle; smooth, quiet, unobtrusive movement is a design goal, not a validated capability | [Repository](https://github.com/Pui89/AI-Mobile-Assistant-Robot) | [EN](https://pui89.github.io/nomad.html) · [TH](https://pui89.github.io/nomad-th.html) |
 | **PUI89 AI Global SUV** | Medium-size global SUV concept; HEV-first evaluation with powertrain-neutral AI software | [Repository](https://github.com/Pui89/PUI89-AI-Global-SUV) | [EN](https://pui89.github.io/ai-global-suv.html) · [TH](https://pui89.github.io/ai-global-suv-th.html) |
@@ -249,7 +250,8 @@ PUI89's active portfolio contains **six products**. Shared AI Core is platform i
 
 | Active product | Current maturity | Next evidence gate |
 |---|---|---|
-| Coconut Harvest AI | Implemented — software and evaluation-preparation foundation | Rights-cleared real images, human-reviewed labels, leakage-safe split and reproducible CPU evaluation with per-class metrics. |\n| PUI89 Sentinel | Specified — supervised quadruped inspection requirements | One authorised mission, site/hazard baseline, operating envelope and measurable acceptance criteria. |
+| Coconut Harvest AI | Implemented — software and evaluation-preparation foundation | Rights-cleared real images, human-reviewed labels, leakage-safe split and reproducible CPU evaluation with per-class metrics. |
+| PUI89 Sentinel | Specified — supervised quadruped inspection requirements | One authorised mission, site/hazard baseline, operating envelope and measurable acceptance criteria. |
 | PUI89 AI HOME | Implemented — early requirements, architecture and software foundations | Software-only home-awareness demonstrator with traceable observations and repeatable tests; no live sensor or robot claim. |
 | PUI89 AI NOMAD | Implemented — early software foundation | Validate the compact four-wheel assistant user journey, body/handle ergonomics, stability, mobility layout, mass and power budgets. |
 | PUI89 AI Global SUV | Implemented — software-only safety and contract foundation | Establish the hazard/use-case baseline and reproducible advisory-only scenario evaluation; driver control remains authoritative. |
