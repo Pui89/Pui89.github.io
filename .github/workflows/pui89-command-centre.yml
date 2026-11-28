@@ -10,6 +10,10 @@ on:
     paths:
       - "tools/pui89_command_centre.py"
       - ".github/workflows/pui89-command-centre.yml"
+      - "command-centre.html"
+      - "command-centre-th.html"
+      - "reports/pui89-command-centre.json"
+      - "reports/pui89-command-centre.md"
 
 permissions:
   contents: write
