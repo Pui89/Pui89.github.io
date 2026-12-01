@@ -1041,23 +1041,33 @@ a:hover{color:var(--accent2)!important}
   </style>
 
   <style id="pui89-thai-navigation-readable-size">
+    /* Compact single-row navigation while keeping Thai labels readable. */
     header.wrap.nav .navlinks {
       display:flex!important; flex-direction:row!important; flex-wrap:nowrap!important;
-      align-items:center!important; white-space:nowrap!important; overflow-x:auto!important;
-      overflow-y:hidden!important; min-width:0!important; max-width:100%!important;
-      scrollbar-width:thin; -webkit-overflow-scrolling:touch;
-      gap:clamp(5px,.55vw,10px)!important;
+      align-items:center!important; justify-content:flex-end!important;
+      white-space:nowrap!important; overflow-x:auto!important; overflow-y:hidden!important;
+      min-width:0!important; max-width:100%!important;
+      scrollbar-width:thin; -webkit-overflow-scrolling:touch; gap:2px!important;
     }
     header.wrap.nav .navlinks > a {
-      flex:0 0 auto!important; font-size:17px!important; line-height:1.5!important;
-      font-weight:700!important; padding:7px 5px!important; white-space:nowrap!important;
+      flex:0 0 auto!important; font-size:14px!important; line-height:1.35!important;
+      font-weight:650!important; padding:5px 3px!important; white-space:nowrap!important;
+      letter-spacing:0!important;
     }
-    @media(max-width:980px) {
+    header.wrap.nav .pui89-language-switch { flex:0 0 auto!important; margin-left:3px!important; }
+    header.wrap.nav .pui89-language-switch a,
+    header.wrap.nav .pui89-language-switch .is-current {
+      font-size:12px!important; padding:4px 5px!important; white-space:nowrap!important;
+    }
+    @media(max-width:1100px) {
       header.wrap.nav .navlinks { justify-content:flex-start!important; }
-      header.wrap.nav .navlinks > a { font-size:16px!important; padding:7px 6px!important; }
+      header.wrap.nav .navlinks > a { font-size:14px!important; padding:5px 3px!important; }
+    }
+    @media(max-width:600px) {
+      header.wrap.nav .navlinks { gap:2px!important; }
+      header.wrap.nav .navlinks > a { font-size:14px!important; padding:6px 4px!important; }
     }
   </style>
-
 </head>
 <body data-pui89-project="portfolio">
   <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหาหลัก</a>
