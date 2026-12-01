@@ -1058,6 +1058,59 @@ a:hover{color:var(--accent2)!important}
     }
   </style>
 
+
+  <style id="pui89-english-navigation-readable">
+    /* Keep English navigation readable beside the PUI89 wordmark. */
+    @media (min-width:801px) {
+      header.wrap.nav {
+        display:flex!important;
+        flex-direction:row!important;
+        flex-wrap:nowrap!important;
+        align-items:center!important;
+        gap:12px!important;
+      }
+      header.wrap.nav > .brand { flex:0 0 auto!important; }
+      header.wrap.nav .navlinks {
+        flex:1 1 auto!important;
+        width:auto!important;
+        min-width:0!important;
+        display:flex!important;
+        flex-direction:row!important;
+        flex-wrap:nowrap!important;
+        align-items:center!important;
+        justify-content:flex-end!important;
+        gap:clamp(3px,.4vw,7px)!important;
+        overflow-x:auto!important;
+        overflow-y:hidden!important;
+      }
+      header.wrap.nav .navlinks > a {
+        flex:0 0 auto!important;
+        font-size:clamp(.84rem,.92vw,.96rem)!important;
+        line-height:1.25!important;
+        padding:6px 5px!important;
+        white-space:nowrap!important;
+      }
+      header.wrap.nav .pui89-language-switch {
+        flex:0 0 auto!important;
+        font-size:clamp(.84rem,.92vw,.96rem)!important;
+        white-space:nowrap!important;
+      }
+    }
+    @media (max-width:800px) {
+      header.wrap.nav .navlinks {
+        flex-wrap:nowrap!important;
+        overflow-x:auto!important;
+        gap:5px!important;
+      }
+      header.wrap.nav .navlinks > a,
+      header.wrap.nav .pui89-language-switch {
+        flex:0 0 auto!important;
+        font-size:.86rem!important;
+        white-space:nowrap!important;
+      }
+    }
+  </style>
+
 </head>
 <body data-pui89-project="portfolio">
   <a class="skip-link" href="#main-content">Skip to content</a>
