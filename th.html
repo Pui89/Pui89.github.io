@@ -1171,6 +1171,47 @@ header .navlinks .pui89-language-switch a, header .navlinks .pui89-language-swit
   }
 }
 </style>
+
+  <style id="pui89-thai-navigation-readable-size">
+    /* Final Thai navigation override: readable type, one row, horizontal scroll on narrow screens. */
+    header.wrap.nav .navlinks {
+      display:flex!important;
+      flex-direction:row!important;
+      flex-wrap:nowrap!important;
+      align-items:center!important;
+      white-space:nowrap!important;
+      overflow-x:auto!important;
+      overflow-y:hidden!important;
+      min-width:0!important;
+      max-width:100%!important;
+      scrollbar-width:thin;
+      -webkit-overflow-scrolling:touch;
+      gap:clamp(5px,.55vw,10px)!important;
+    }
+    header.wrap.nav .navlinks > a {
+      flex:0 0 auto!important;
+      font-size:17px!important;
+      line-height:1.5!important;
+      font-weight:700!important;
+      padding:7px 5px!important;
+      white-space:nowrap!important;
+    }
+    header.wrap.nav .navlinks .pui89-language-switch,
+    header.wrap.nav .navlinks .pui89-language-switch a,
+    header.wrap.nav .navlinks .pui89-language-switch .is-current {
+      flex:0 0 auto!important;
+      font-size:15px!important;
+      white-space:nowrap!important;
+    }
+    @media(max-width:980px) {
+      header.wrap.nav .navlinks { justify-content:flex-start!important; }
+      header.wrap.nav .navlinks > a {
+        font-size:16px!important;
+        padding:7px 6px!important;
+      }
+    }
+  </style>
+
 </head>
 <body data-pui89-project="portfolio">
   <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหาหลัก</a>
