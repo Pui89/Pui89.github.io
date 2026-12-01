@@ -1144,6 +1144,85 @@ a:hover{color:var(--accent2)!important}
     }
   </style>
 
+
+  <style id="pui89-brand-and-topics-same-row">
+    /* Keep the PUI89 wordmark and every topic in the same header row. */
+    header.wrap.nav {
+      display:flex!important;
+      flex-direction:row!important;
+      flex-wrap:nowrap!important;
+      align-items:center!important;
+      justify-content:space-between!important;
+      gap:clamp(6px,1vw,14px)!important;
+      min-width:0!important;
+    }
+    header.wrap.nav > .brand {
+      display:block!important;
+      flex:0 0 auto!important;
+      width:clamp(104px,15vw,184px)!important;
+      min-width:0!important;
+    }
+    header.wrap.nav > .brand img {
+      display:block!important;
+      width:100%!important;
+      height:auto!important;
+      max-height:none!important;
+    }
+    header.wrap.nav .navlinks {
+      display:flex!important;
+      flex:1 1 0!important;
+      flex-direction:row!important;
+      flex-wrap:nowrap!important;
+      align-items:center!important;
+      justify-content:flex-end!important;
+      gap:clamp(1px,.25vw,5px)!important;
+      width:0!important;
+      min-width:0!important;
+      max-width:100%!important;
+      white-space:nowrap!important;
+      overflow-x:auto!important;
+      overflow-y:hidden!important;
+      scrollbar-width:thin;
+      -webkit-overflow-scrolling:touch;
+    }
+    header.wrap.nav .navlinks > a,
+    header.wrap.nav .navlinks .pui89-language-switch,
+    header.wrap.nav .navlinks .pui89-language-switch a,
+    header.wrap.nav .navlinks .pui89-language-switch .is-current {
+      flex:0 0 auto!important;
+      white-space:nowrap!important;
+    }
+    header.wrap.nav .navlinks > a {
+      font-size:clamp(.62rem,.68vw,.78rem)!important;
+      line-height:1.25!important;
+      padding:5px 3px!important;
+    }
+    header.wrap.nav .navlinks .pui89-language-switch {
+      display:flex!important;
+      flex-direction:row!important;
+      flex-wrap:nowrap!important;
+      align-items:center!important;
+      gap:2px!important;
+      margin-left:2px!important;
+    }
+    header.wrap.nav .navlinks .pui89-language-switch a,
+    header.wrap.nav .navlinks .pui89-language-switch .is-current {
+      font-size:clamp(.62rem,.68vw,.76rem)!important;
+      padding:4px 3px!important;
+    }
+    @media(max-width:600px) {
+      header.wrap.nav { gap:6px!important; }
+      header.wrap.nav > .brand { width:96px!important; }
+      header.wrap.nav .navlinks { justify-content:flex-start!important; }
+      header.wrap.nav .navlinks > a,
+      header.wrap.nav .navlinks .pui89-language-switch a,
+      header.wrap.nav .navlinks .pui89-language-switch .is-current {
+        font-size:.68rem!important;
+        padding:4px 3px!important;
+      }
+    }
+  </style>
+
 </head>
 <body data-pui89-project="portfolio">
   <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหาหลัก</a>
