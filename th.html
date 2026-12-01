@@ -1144,6 +1144,51 @@ a:hover{color:var(--accent2)!important}
     }
   </style>
 
+
+<style id="pui89-readable-navigation-v2">
+/* Consistent, readable navigation on the Thai and English homepages. */
+header .navlinks {
+  display: flex !important;
+  flex-flow: row nowrap !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: clamp(10px, 1.15vw, 18px) !important;
+  white-space: nowrap !important;
+  min-width: 0;
+}
+header .navlinks > a {
+  flex: 0 0 auto !important;
+  white-space: nowrap !important;
+  font-size: 15px !important;
+  line-height: 1.45 !important;
+  font-weight: 600 !important;
+  padding: 7px 0 !important;
+}
+header .navlinks .pui89-language-switch {
+  display: inline-flex !important;
+  flex: 0 0 auto !important;
+  align-items: center !important;
+  gap: 8px !important;
+  white-space: nowrap !important;
+  font-size: 14px !important;
+}
+header .navlinks .pui89-language-switch a,
+header .navlinks .pui89-language-switch span {
+  font-size: 14px !important;
+  white-space: nowrap !important;
+}
+@media (max-width: 1100px) {
+  header .navlinks {
+    justify-content: flex-start !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    max-width: 100% !important;
+    padding-bottom: 6px !important;
+    scrollbar-width: thin;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+</style>
 </head>
 <body data-pui89-project="portfolio">
   <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหาหลัก</a>
