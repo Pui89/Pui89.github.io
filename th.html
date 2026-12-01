@@ -944,6 +944,16 @@ a:hover{color:var(--accent2)!important}
     }
   </style>
 
+
+  <style id="pui89-compact-typography">
+    /* Compact typography pass: modestly reduce text size without shrinking images or controls. */
+    html { font-size: 15px; }
+    body { font-size: 15px !important; }
+    .hero h1 { font-size: clamp(2.6rem, 5.45vw, 5rem) !important; }
+    @media (max-width: 600px) {
+      .hero h1 { font-size: clamp(2.4rem, 10.8vw, 3.45rem) !important; }
+    }
+  </style>
 </head>
 <body data-pui89-project="portfolio">
   <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหาหลัก</a>
