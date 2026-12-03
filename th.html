@@ -1238,21 +1238,10 @@ a:hover{color:var(--accent2)!important}
     
 
     <section class="section pui89-progress-compact" id="progress" aria-labelledby="progress-title">
-  <div class="pui89-evidence-panel">
-    <div class="pui89-evidence-heading">
-      <span class="eyebrow">PUI89 · DEVELOPMENT STATUS</span>
-      <h2 id="progress-title">ความคืบหน้าที่อ้างอิงหลักฐาน</h2>
-      <p>พัฒนาทีละขั้น ตรวจสอบได้ทุกข้อ ไม่ใช้เปอร์เซ็นต์ความพร้อมที่ไม่มีหลักฐานรองรับ</p>
-      <a class="pui89-evidence-link" href="evidence-th.html">เปิด Evidence &amp; Progress Centre <span aria-hidden="true">↗</span></a>
-    </div>
-    <div class="pui89-evidence-stages" aria-label="สถานะการพัฒนา 4 ขั้น">
-      <article class="pui89-evidence-stage is-defined"><span class="stage-number">01</span><span class="stage-state">SPECIFIED</span><h3>กำหนดแนวทาง</h3><p>มีแนวคิด ขอบเขต และข้อกำหนดทางวิศวกรรม</p></article>
-      <article class="pui89-evidence-stage is-active"><span class="stage-number">02</span><span class="stage-state">IN DEVELOPMENT</span><h3>พัฒนาระบบ</h3><p>มุ่งพัฒนาซอฟต์แวร์ AI และสถาปัตยกรรมร่วม</p></article>
-      <article class="pui89-evidence-stage is-pending"><span class="stage-number">03</span><span class="stage-state">NOT VERIFIED</span><h3>ทดสอบจริง</h3><p>ยังไม่มีหลักฐานยืนยันการทดสอบสมรรถนะกับฮาร์ดแวร์จริง</p></article>
-      <article class="pui89-evidence-stage is-pending"><span class="stage-number">04</span><span class="stage-state">NOT VALIDATED</span><h3>ตรวจสอบผลิตภัณฑ์</h3><p>ยังไม่มีการยืนยันผลการใช้งานจริงหรือการรับรองผลิตภัณฑ์</p></article>
-    </div>
-    <div class="pui89-evidence-foot"><span>สถานะต้องเปลี่ยนเมื่อมีหลักฐานตรวจสอบได้เท่านั้น</span><a href="docs/PUI89_DEVELOPMENT_STAGE_STANDARD.md">อ่านมาตรฐานการพัฒนา ↗</a></div>
-  </div>
+  <span class="eyebrow">DEVELOPMENT EVIDENCE · หลักฐานการพัฒนา</span>
+  <h2 id="progress-title">ความคืบหน้าที่อ้างอิงหลักฐาน</h2>
+  <p class="intro">ดูงานพัฒนาและบันทึกการตรวจสอบของผลิตภัณฑ์ PUI89 ทั้ง 6 โครงการ โดยแยกสิ่งที่เสนอไว้ พัฒนาแล้ว ทดสอบแล้ว และผ่านการตรวจสอบอย่างชัดเจน</p>
+  <div class="actions"><a class="btn primary" href="evidence-th.html">ดูศูนย์รวมหลักฐานการพัฒนา ↗</a></div>
 </section>
 </main>
     
@@ -1386,28 +1375,7 @@ a:hover{color:var(--accent2)!important}
   }
 </style>
 
-<style id="pui89-evidence-dashboard">
-  .pui89-progress-compact{padding:34px 0 42px}
-  .pui89-evidence-panel{position:relative;overflow:hidden;border:1px solid rgba(66,217,255,.26);border-radius:22px;background:linear-gradient(125deg,rgba(20,45,70,.98),rgba(8,20,36,.98) 68%);padding:clamp(22px,4vw,42px);box-shadow:0 22px 55px rgba(0,0,0,.2)}
-  .pui89-evidence-panel:before{content:"";position:absolute;width:320px;height:320px;right:-130px;top:-190px;border-radius:50%;background:rgba(66,217,255,.10);filter:blur(4px);pointer-events:none}
-  .pui89-evidence-heading{position:relative;max-width:720px}
-  .pui89-evidence-heading h2{margin:9px 0 8px;font-size:clamp(1.8rem,4vw,2.65rem);letter-spacing:-.04em}
-  .pui89-evidence-heading p{margin:0;color:var(--muted);font-size:1rem}
-  .pui89-evidence-link{display:inline-flex;align-items:center;gap:9px;margin-top:18px;padding:10px 15px;border-radius:999px;background:var(--accent);color:#071827;font-weight:850;text-decoration:none}
-  .pui89-evidence-stages{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:30px}
-  .pui89-evidence-stage{min-width:0;padding:17px 16px 16px;border:1px solid rgba(184,199,218,.17);border-radius:15px;background:rgba(5,16,30,.48)}
-  .pui89-evidence-stage .stage-number{display:block;color:#91a7bf;font-size:.76rem;font-weight:850;letter-spacing:.12em}
-  .pui89-evidence-stage .stage-state{display:inline-block;margin:12px 0 9px;padding:4px 8px;border-radius:5px;background:rgba(148,163,184,.12);color:#b8c7da;font-size:.65rem;font-weight:900;letter-spacing:.08em}
-  .pui89-evidence-stage h3{margin:0 0 6px;font-size:1.05rem}
-  .pui89-evidence-stage p{margin:0;color:var(--muted);font-size:.87rem;line-height:1.55}
-  .pui89-evidence-stage.is-defined{border-color:rgba(66,217,255,.3)}
-  .pui89-evidence-stage.is-defined .stage-state,.pui89-evidence-stage.is-active .stage-state{background:rgba(66,217,255,.15);color:#78e5ff}
-  .pui89-evidence-stage.is-active{border-color:rgba(66,217,255,.65);background:linear-gradient(145deg,rgba(26,71,96,.65),rgba(5,16,30,.55))}
-  .pui89-evidence-foot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-top:20px;padding-top:16px;border-top:1px solid rgba(184,199,218,.16);font-size:.83rem;color:#aebed0}
-  .pui89-evidence-foot a{font-weight:750;text-decoration:none}
-  @media(max-width:760px){.pui89-evidence-stages{grid-template-columns:repeat(2,minmax(0,1fr))}}
-  @media(max-width:440px){.pui89-evidence-stages{grid-template-columns:1fr}.pui89-evidence-stage{padding:15px}}
-</style>
+
 
 </body>
 </html>
