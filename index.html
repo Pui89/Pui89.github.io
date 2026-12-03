@@ -1243,5 +1243,114 @@ a:hover{color:var(--accent2)!important}
 </section>
 
 <section class="wrap" style="margin:28px auto;padding:22px;border:1px solid #29445f;border-radius:16px;background:#102238"><p style="color:#42d9ff;font-weight:800;letter-spacing:.12em">GLOBAL ENGINEERING</p><h2>PUI89 Global Engineering &amp; Manufacturing</h2><p style="color:#bac9da">Six product engineering briefs, global manufacturing transfer, material and component requirements, extreme-climate design objectives and evidence-based release gates.</p><a href="global-engineering.html" style="color:#42d9ff">Explore Global Engineering →</a> · <a href="global-engineering-th.html" style="color:#42d9ff">ภาษาไทย</a></section>
+
+<style id="pui89-language-switch-shape-final">
+  /* Keep the language control visually consistent with the rounded navigation topics. */
+  header.wrap.nav .pui89-language-switch {
+    display:inline-flex !important;
+    align-items:center !important;
+    gap:4px !important;
+    padding:4px !important;
+    border:1px solid rgba(66,217,255,.34) !important;
+    border-radius:999px !important;
+    background:rgba(7,17,31,.82) !important;
+    overflow:hidden !important;
+  }
+  header.wrap.nav .pui89-language-switch a,
+  header.wrap.nav .pui89-language-switch span,
+  header.wrap.nav .pui89-language-switch .is-current {
+    min-height:32px !important;
+    padding:5px 13px !important;
+    border-radius:999px !important;
+    line-height:1.2 !important;
+  }
+</style>
+
+<style id="pui89-project-images-wide-rounded">
+  /* Keep project artwork wide and consistent on English and Thai homepages. */
+  #projects .pui89-project-image {
+    aspect-ratio: 16 / 10 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    border-radius: 17px 17px 0 0 !important;
+    overflow: hidden !important;
+  }
+  #projects .pui89-project-image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    padding: 0 !important;
+  }
+</style>
+
+<style id="pui89-homepage-evidence-style">
+  /* Align both homepages with the concise Evidence & Progress visual system. */
+  :root {
+    --bg:#07111F !important;
+    --panel:#101F33 !important;
+    --panel2:#172B43 !important;
+    --text:#F3F7FF !important;
+    --muted:#B8C7DA !important;
+    --line:#30445F !important;
+    --accent:#42D9FF !important;
+    --max:1080px !important;
+  }
+  body {
+    background:radial-gradient(ellipse at 80% -10%,rgba(66,217,255,.14),transparent 42%),var(--bg) !important;
+    font-family:system-ui,sans-serif !important;
+    line-height:1.7 !important;
+  }
+  .wrap { width:min(calc(100% - 36px),1080px) !important; }
+  header.wrap.nav,.nav {
+    display:flex !important; align-items:center !important; gap:16px !important;
+    flex-wrap:wrap !important; padding:18px 0 !important;
+    border-bottom:1px solid var(--line) !important;
+  }
+  .navlinks { display:flex !important; gap:14px !important; flex-wrap:wrap !important; }
+  .navlinks a { text-decoration:none !important; font-size:.9rem !important; font-weight:700 !important; }
+  .pui89-language-switch {
+    display:inline-flex !important; align-items:center !important; gap:3px !important;
+    padding:4px !important; border:1px solid var(--line) !important;
+    border-radius:999px !important; background:transparent !important;
+  }
+  .pui89-language-switch a,.pui89-language-switch .is-current {
+    min-height:32px !important; padding:5px 10px !important;
+    border-radius:999px !important; font-size:.82rem !important;
+  }
+  .pui89-language-switch .is-current {
+    background:var(--accent) !important; color:#041522 !important;
+  }
+  #projects .pui89-project-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+    gap:13px !important;
+  }
+  #projects .pui89-project-card {
+    border-radius:15px !important; border:1px solid var(--line) !important;
+    background:linear-gradient(150deg,var(--panel2),var(--panel)) !important;
+    box-shadow:none !important; overflow:hidden !important;
+  }
+  #projects .pui89-project-image {
+    aspect-ratio:16 / 10 !important; height:auto !important; min-height:0 !important;
+    border-radius:14px 14px 0 0 !important; overflow:hidden !important;
+    background:linear-gradient(135deg,#12283d,#091522) !important;
+  }
+  #projects .pui89-project-image img {
+    width:100% !important; height:100% !important;
+    object-fit:contain !important; object-position:center !important; padding:0 !important;
+  }
+  #projects .pui89-project-content { padding:18px !important; }
+  #projects .pui89-project-content p { color:var(--muted) !important; }
+  #projects .pui89-project-tags span {
+    border-radius:999px !important; border-color:rgba(66,217,255,.25) !important;
+  }
+  .notice,.pui89-notice { border-radius:13px !important; }
+  .footer { border-top:1px solid var(--line) !important; color:var(--muted) !important; }
+  @media(max-width:720px) {
+    #projects .pui89-project-grid { grid-template-columns:1fr !important; }
+    .wrap { width:min(calc(100% - 32px),1080px) !important; }
+  }
+</style>
+
 </body>
 </html>
