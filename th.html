@@ -621,6 +621,68 @@ input,textarea,select{color:#E5E4E2!important;background:#101F33!important;borde
   }
 }
 
+  
+/* PUI89 Thai portfolio refinement: square project artwork + clear language selector. */
+#projects .pui89-project-image{
+  aspect-ratio:1 / 1 !important;
+  height:auto !important;
+  min-height:0 !important;
+  background:radial-gradient(ellipse at center,rgba(28,61,83,.52),rgba(5,15,26,.98)) !important;
+}
+#projects .pui89-project-image img{
+  width:100% !important;
+  height:100% !important;
+  object-fit:contain !important;
+  object-position:center !important;
+  padding:10px !important;
+}
+.pui89-language-switch{
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  gap:4px !important;
+  padding:4px !important;
+  border:1px solid rgba(66,217,255,.34) !important;
+  border-radius:9px !important;
+  background:rgba(10,25,41,.92) !important;
+}
+.pui89-language-switch a,
+.pui89-language-switch .is-current{
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  min-width:44px !important;
+  min-height:36px !important;
+  padding:6px 9px !important;
+  border-radius:6px !important;
+  font-size:.78rem !important;
+  font-weight:850 !important;
+  line-height:1.2 !important;
+  text-decoration:none !important;
+}
+.pui89-language-switch .is-current{
+  background:linear-gradient(110deg,#42d9ff,#8aeaff) !important;
+  color:#041522 !important;
+  box-shadow:0 2px 12px rgba(66,217,255,.18) !important;
+}
+.pui89-language-switch a{
+  color:#d9e7f3 !important;
+}
+.pui89-language-switch a:hover{
+  background:rgba(66,217,255,.13) !important;
+  color:#fff !important;
+}
+@media(max-width:780px){
+  .pui89-language-switch{margin-left:0 !important}
+  #projects .pui89-project-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+}
+@media(max-width:520px){
+  #projects .pui89-project-grid{grid-template-columns:1fr !important}
+}
+@media(prefers-reduced-motion:reduce){
+  #projects .pui89-project-card{transition:none !important}
+}
+
   </style>
   <link rel="stylesheet" href="assets/css/pui89-design-system.css?v=20261108-professional">
   <link rel="stylesheet" href="/assets/css/pui89-project-progress.css?v=20261117-maturity-tabs-v1">
