@@ -1238,7 +1238,7 @@ a:hover{color:var(--accent2)!important}
 
 
 
-<section class="section pui89-progress-compact" id="progress" aria-labelledby="progress-title">
+<section class="wrap section pui89-progress-compact" id="progress" aria-labelledby="progress-title">
   <span class="eyebrow">DEVELOPMENT EVIDENCE · หลักฐานการพัฒนา</span>
   <h2 id="progress-title">ความคืบหน้าที่อ้างอิงหลักฐาน</h2>
   <p class="intro">สถานะการพัฒนาและการตรวจสอบระบุไว้ในหน้าโครงการแต่ละหน้า พร้อมมาตรฐานกลางสำหรับอ่านและตีความหลักฐานอย่างถูกต้อง</p>
@@ -1253,9 +1253,10 @@ a:hover{color:var(--accent2)!important}
 
 
 
-<section id="offline-independence" class="section">
+<section id="offline-independence" class="wrap section">
   <div class="container">
-    <h2>ใช้งานได้โดยไม่ต้องมีแอป และปลอดภัยแม้ไม่มีการเชื่อมต่อ</h2>
+    <h2>Works Without the App. Safety Without Connectivity.</h2>
+    <p class="offline-th-subtitle">ใช้งานได้โดยไม่ต้องพึ่งพาแอป และคงไว้ซึ่งความปลอดภัยพื้นฐานแม้ไม่มีการเชื่อมต่อ</p>
     <p>ผลิตภัณฑ์ PUI89 ทั้ง 6 รุ่นต้องออกแบบให้ฟังก์ชันพื้นฐานและระบบความปลอดภัยที่จำเป็นไม่ขึ้นอยู่กับสมาร์ตโฟน แอป Wi-Fi อินเทอร์เน็ต หรือ Cloud สินค้าทุกเครื่องต้องมีคู่มือผู้ใช้ฉบับพิมพ์ฉบับเต็มและคู่มือเริ่มต้นใช้งานพร้อมข้อควรระวังอยู่ในกล่อง QR Code และบริการออนไลน์เป็นเพียงช่องทางเสริม ไม่ใช่ช่องทางเดียวสำหรับคำแนะนำที่จำเป็น</p>
     <ul><li>ปุ่มควบคุมในตัวเครื่องและการหยุดตามความเสี่ยงของผลิตภัณฑ์</li><li>บันทึกข้อมูลและขั้นตอนตรวจสอบ/กู้คืนในพื้นที่ตามความสามารถที่รองรับ</li><li>ห้ามนำคำสั่งเก่ามาทำงานต่อโดยอัตโนมัติเมื่อเชื่อมต่อกลับ</li><li>ต้องผ่านการทดสอบ OFF-01–OFF-15 ก่อนกล่าวอ้างว่าใช้งานออฟไลน์ได้</li></ul>
     <p><strong>สถานะหลักฐาน:</strong> กำหนดเป็นข้อกำหนดทางวิศวกรรมแล้ว แต่ยังไม่ได้ยืนยันการพัฒนาและทดสอบกับฮาร์ดแวร์จริง <a href="docs/PUI89_OFFLINE_INDEPENDENCE_CONNECTIVITY_RESILIENCE_STANDARD_V1.0.md">อ่านมาตรฐานฉบับเต็ม</a></p>
@@ -1366,6 +1367,37 @@ a:hover{color:var(--accent2)!important}
   }
   .notice,.pui89-notice { border-radius:13px !important; }
   .footer { border-top:1px solid var(--line) !important; color:var(--muted) !important; }
+  /* Keep the evidence and offline-independence topics in the same centered,
+     single-column vertical flow as the other homepage sections. */
+  .pui89-progress-compact,
+  #offline-independence {
+    display:block !important;
+    width:min(calc(100% - 36px),1080px) !important;
+    max-width:1080px !important;
+    margin-inline:auto !important;
+    float:none !important;
+    clear:both !important;
+  }
+  .pui89-progress-compact > *,
+  #offline-independence > * {
+    max-width:100%;
+  }
+  #offline-independence .container {
+    width:100% !important;
+    max-width:none !important;
+    margin:0 !important;
+    padding:0 !important;
+  }
+  #offline-independence h2 {
+    max-width:900px;
+    margin:0 0 10px;
+  }
+  #offline-independence .offline-th-subtitle {
+    max-width:820px;
+    margin:0 0 18px;
+    color:var(--muted);
+    font-size:1.05rem;
+  }
   @media(max-width:720px) {
     #projects .pui89-project-grid { grid-template-columns:1fr !important; }
     .wrap { width:min(calc(100% - 32px),1080px) !important; }
