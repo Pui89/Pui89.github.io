@@ -45,7 +45,7 @@
 - Binary files downloaded: **0**
 - Models/weights downloaded: **0**
 - Training datasets approved: **0**
-- Candidate repositories recorded: **16**
+- Candidate repositories recorded: **15**
 - Rejected for known licence/origin conflicts: see decisions above
 - Remaining candidates: **HOLD**, not approved
 
