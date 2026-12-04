@@ -285,3 +285,25 @@ Use the following evidence labels consistently:
 | NOT YET VERIFIED | Insufficient evidence is currently available | Remains the default until the required evidence is reviewed |
 
 At the current Responsible Product Design baseline, requirements are **DOCUMENTED**. Feature-specific implementation and test evidence are **NOT YET VERIFIED** unless a product page or linked record explicitly provides traceable evidence. Do not treat a concept image, design intention, simulation or requirement as proof of implementation or real-world validation.
+
+
+## Reproducible six-product evidence pipeline — 4 December 2026
+
+PUI89 is organizing product evidence around a reproducible, reviewable sequence:
+
+**Approved data and rights → provenance review → human-reviewed labels (where applicable) → leakage-safe dataset split → training → evaluation → documented results.**
+
+This is an evidence workflow and development target, not a claim that the pipeline has completed for all six products. Each product advances independently, and only product-specific source records can establish its current status.
+
+Minimum evidence record for each stage:
+
+- **Data approval:** source, licence/permission, commercial-use suitability, provenance, and approval decision.
+- **Review and labels:** annotation instructions, reviewer record, label quality checks, and unresolved cases.
+- **Dataset split:** documented method, split manifest, and leakage checks; keep evaluation data held out.
+- **Training:** code/configuration, dependency and model licences, environment, seed where applicable, and run identifier.
+- **Evaluation:** fixed test set, metrics appropriate to the task, per-class or subgroup results where relevant, failure cases, and limitations.
+- **Published result:** dated report linked to the exact data version, code commit, model/checkpoint identifier, and evaluation run.
+
+**Current evidence boundary:** do not describe a dataset as approved, labels as complete, a PUI89 model as trained, or results as validated unless the corresponding source record exists and has been reviewed. Synthetic data, demonstrations, successful setup, or downloaded media alone are not real-world validation.
+
+The bilingual [Evidence & Progress pages](https://pui89.github.io/evidence.html) are the public index. The six product repositories remain the source of product-specific evidence. This update supplements the existing portfolio and does not replace or remove earlier documentation.
