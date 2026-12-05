@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-19T15:54:13.237920+00:00",
+  "generated_at_utc": "2026-12-05T15:47:52.175022+00:00",
   "mode": "read-only public GitHub status summary",
   "projects": [
     {
@@ -9,75 +9,115 @@
       "focus": "Agricultural perception, dataset provenance, reviewed labels and leakage-safe evaluation.",
       "status": "CHECKS_AVAILABLE",
       "default_branch": "main",
-      "latest_commit": "4936f879184f",
-      "latest_commit_url": "https://github.com/Pui89/Coconut-Harvest-AI/commit/4936f879184f9cbcc9e4f76209f0575336ec0f5d",
+      "latest_commit": "f364281098c0",
+      "latest_commit_url": "https://github.com/Pui89/Coconut-Harvest-AI/commit/f364281098c066a0c4efbcfef2f357fa20dc0398",
       "latest_workflows": [
         {
-          "name": "PUI89 Security Audit",
+          "name": "PUI89 Automated Repository Quality Gate",
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-11-19T15:15:03Z",
-          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/44552627322",
-          "branch": "main"
-        },
-        {
-          "name": "PUI89 Three-Layer Security Baseline",
-          "status": "completed",
-          "conclusion": "success",
-          "updated_at": "2026-11-19T15:15:04Z",
-          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/44552627137",
-          "branch": "main"
-        },
-        {
-          "name": "PUI89 System Guardrails",
-          "status": "completed",
-          "conclusion": "success",
-          "updated_at": "2026-11-19T15:15:07Z",
-          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/44552627100",
+          "updated_at": "2026-12-05T15:33:56Z",
+          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/47536914688",
           "branch": "main"
         },
         {
           "name": "PUI89 Shared Intelligence Contract",
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-11-19T15:15:05Z",
-          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/44552627136",
+          "updated_at": "2026-12-05T15:33:54Z",
+          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/47536914734",
           "branch": "main"
         },
         {
           "name": "PUI89 Automated Verification",
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-11-19T15:15:07Z",
-          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/44552626896",
-          "branch": "main"
-        },
-        {
-          "name": "pages build and deployment",
-          "status": "completed",
-          "conclusion": "success",
-          "updated_at": "2026-11-19T15:15:48Z",
-          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/44552626594",
+          "updated_at": "2026-12-05T15:33:54Z",
+          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/47536914710",
           "branch": "main"
         },
         {
           "name": "PUI89 Pitfall Detector Checks",
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-11-19T15:15:11Z",
-          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/44552627015",
+          "updated_at": "2026-12-05T15:33:53Z",
+          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/47536914717",
+          "branch": "main"
+        },
+        {
+          "name": "PUI89 Security Audit",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T15:33:53Z",
+          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/47536914758",
+          "branch": "main"
+        },
+        {
+          "name": "PUI89 Three-Layer Security Baseline",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T15:33:53Z",
+          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/47536914777",
+          "branch": "main"
+        },
+        {
+          "name": "PUI89 System Guardrails",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T15:34:03Z",
+          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/47536914753",
           "branch": "main"
         },
         {
           "name": "PUI89 Shared Interface Smoke",
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-11-19T15:15:18Z",
-          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/44552627134",
+          "updated_at": "2026-12-05T15:34:11Z",
+          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/47536914676",
+          "branch": "main"
+        },
+        {
+          "name": "pages build and deployment",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T15:34:30Z",
+          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/47536914026",
+          "branch": "main"
+        },
+        {
+          "name": "Coconut Dataset Evidence Audit",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T03:56:50Z",
+          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/47475962075",
+          "branch": "main"
+        },
+        {
+          "name": "Coconut Evidence Gate Monitor",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T03:51:10Z",
+          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/47475482621",
+          "branch": "main"
+        },
+        {
+          "name": "PUI89 project intelligence reviews",
+          "status": "completed",
+          "conclusion": "failure",
+          "updated_at": "2026-12-04T23:29:10Z",
+          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/47447072741",
+          "branch": "main"
+        },
+        {
+          "name": "PUI89 Free Local Checks",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-04T19:56:16Z",
+          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/47413373142",
           "branch": "main"
         }
       ],
-      "non_default_branch_run_count": 23,
+      "non_default_branch_run_count": 30,
       "key_workflows": [
         {
           "name": "Free cloud verification",
@@ -113,11 +153,11 @@
         },
         {
           "name": "Coconut dataset evidence audit",
-          "status": "not_seen_in_recent_runs",
-          "conclusion": null,
-          "updated_at": null,
-          "url": null,
-          "branch": null
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T03:56:50Z",
+          "url": "https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/47475962075",
+          "branch": "main"
         },
         {
           "name": "Simulation benchmark + report validator",
@@ -142,38 +182,46 @@
       "name": "PUI89 AI HOME",
       "repository": "Pui89/AI-Home-Safety-Robot",
       "url": "https://github.com/Pui89/AI-Home-Safety-Robot",
-      "focus": "Indoor four-wheel home assistant; complete robot mass target 8 kg and maximum 10 kg.",
+      "focus": "Indoor four-wheel home assistant; target mass 4\u20136 kg and maximum design ceiling 10 kg, not yet validated.",
       "status": "CHECKS_AVAILABLE",
       "default_branch": "main",
-      "latest_commit": "de3397a046f1",
-      "latest_commit_url": "https://github.com/Pui89/AI-Home-Safety-Robot/commit/de3397a046f1f988af908fff306cf9f83192267c",
+      "latest_commit": "b4de49c8350a",
+      "latest_commit_url": "https://github.com/Pui89/AI-Home-Safety-Robot/commit/b4de49c8350a3ac1e44e949edf2dc4093be838fb",
       "latest_workflows": [
         {
           "name": "PUI89 Security Audit",
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-11-19T15:42:52Z",
-          "url": "https://github.com/Pui89/AI-Home-Safety-Robot/actions/runs/44557870080",
+          "updated_at": "2026-12-05T15:34:17Z",
+          "url": "https://github.com/Pui89/AI-Home-Safety-Robot/actions/runs/47536952659",
+          "branch": "main"
+        },
+        {
+          "name": "PUI89 Automated Repository Quality Gate",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T15:34:16Z",
+          "url": "https://github.com/Pui89/AI-Home-Safety-Robot/actions/runs/47536952698",
           "branch": "main"
         },
         {
           "name": "PUI89 project intelligence reviews",
           "status": "completed",
           "conclusion": "failure",
-          "updated_at": "2026-11-18T23:08:15Z",
-          "url": "https://github.com/Pui89/AI-Home-Safety-Robot/actions/runs/44418034454",
+          "updated_at": "2026-12-04T23:32:01Z",
+          "url": "https://github.com/Pui89/AI-Home-Safety-Robot/actions/runs/47447467256",
           "branch": "main"
         },
         {
-          "name": "github_actions in / for actions/checkout - Update #1692848464",
+          "name": "github_actions in /. - Update #1742200499",
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-11-10T11:36:14Z",
-          "url": "https://github.com/Pui89/AI-Home-Safety-Robot/actions/runs/42808750412",
+          "updated_at": "2026-12-01T02:37:52Z",
+          "url": "https://github.com/Pui89/AI-Home-Safety-Robot/actions/runs/46562457602",
           "branch": "main"
         }
       ],
-      "non_default_branch_run_count": 30,
+      "non_default_branch_run_count": 29,
       "key_workflows": [
         {
           "name": "Free cloud verification",
@@ -238,78 +286,62 @@
       "name": "PUI89 AI NOMAD",
       "repository": "Pui89/AI-Mobile-Assistant-Robot",
       "url": "https://github.com/Pui89/AI-Mobile-Assistant-Robot",
-      "focus": "Ground-use four-wheel mobile assistant robot; not luggage or airline baggage; storage is secondary.",
+      "focus": "Discreet upright suitcase-style four-wheel mobile assistant; 7 kg target mass and 10 kg maximum design ceiling, not yet validated.",
       "status": "CHECKS_AVAILABLE",
       "default_branch": "main",
-      "latest_commit": "522169ca0e60",
-      "latest_commit_url": "https://github.com/Pui89/AI-Mobile-Assistant-Robot/commit/522169ca0e600a8a7e66a01562565f73d90f6465",
+      "latest_commit": "7067035e38f8",
+      "latest_commit_url": "https://github.com/Pui89/AI-Mobile-Assistant-Robot/commit/7067035e38f8702d8b165fcb7479a2c235fbacbe",
       "latest_workflows": [
         {
-          "name": "PUI89 Three-Layer Security Baseline",
+          "name": "HOMEGUARD Security",
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-11-19T15:13:21Z",
-          "url": "https://github.com/Pui89/AI-Mobile-Assistant-Robot/actions/runs/44552305561",
+          "updated_at": "2026-12-05T14:47:53Z",
+          "url": "https://github.com/Pui89/AI-Mobile-Assistant-Robot/actions/runs/47532474111",
           "branch": "main"
         },
         {
           "name": "HOMEGUARD CI",
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-11-19T15:13:30Z",
-          "url": "https://github.com/Pui89/AI-Mobile-Assistant-Robot/actions/runs/44552305985",
+          "updated_at": "2026-12-05T14:47:20Z",
+          "url": "https://github.com/Pui89/AI-Mobile-Assistant-Robot/actions/runs/47532474151",
+          "branch": "main"
+        },
+        {
+          "name": "PUI89 Automated Repository Quality Gate",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T14:47:16Z",
+          "url": "https://github.com/Pui89/AI-Mobile-Assistant-Robot/actions/runs/47532474096",
+          "branch": "main"
+        },
+        {
+          "name": "PUI89 Three-Layer Security Baseline",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T14:47:15Z",
+          "url": "https://github.com/Pui89/AI-Mobile-Assistant-Robot/actions/runs/47532474094",
           "branch": "main"
         },
         {
           "name": "PUI89 Security Audit",
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-11-19T15:13:22Z",
-          "url": "https://github.com/Pui89/AI-Mobile-Assistant-Robot/actions/runs/44552305803",
-          "branch": "main"
-        },
-        {
-          "name": "HOMEGUARD Security",
-          "status": "completed",
-          "conclusion": "success",
-          "updated_at": "2026-11-19T15:14:13Z",
-          "url": "https://github.com/Pui89/AI-Mobile-Assistant-Robot/actions/runs/44552305434",
+          "updated_at": "2026-12-05T14:47:19Z",
+          "url": "https://github.com/Pui89/AI-Mobile-Assistant-Robot/actions/runs/47532474100",
           "branch": "main"
         },
         {
           "name": "PUI89 project intelligence reviews",
           "status": "completed",
           "conclusion": "failure",
-          "updated_at": "2026-11-18T23:04:08Z",
-          "url": "https://github.com/Pui89/AI-Mobile-Assistant-Robot/actions/runs/44417403256",
-          "branch": "main"
-        },
-        {
-          "name": "PUI89 Water Resilience Checks",
-          "status": "completed",
-          "conclusion": "failure",
-          "updated_at": "2026-11-16T11:47:06Z",
-          "url": "https://github.com/Pui89/AI-Mobile-Assistant-Robot/actions/runs/43860758997",
-          "branch": "main"
-        },
-        {
-          "name": "github_actions in /. - Update #1706431065",
-          "status": "completed",
-          "conclusion": "success",
-          "updated_at": "2026-11-16T00:33:06Z",
-          "url": "https://github.com/Pui89/AI-Mobile-Assistant-Robot/actions/runs/43780965154",
-          "branch": "main"
-        },
-        {
-          "name": "pip in /. - Update #1706431007",
-          "status": "completed",
-          "conclusion": "success",
-          "updated_at": "2026-11-16T00:32:59Z",
-          "url": "https://github.com/Pui89/AI-Mobile-Assistant-Robot/actions/runs/43780965162",
+          "updated_at": "2026-12-04T23:29:03Z",
+          "url": "https://github.com/Pui89/AI-Mobile-Assistant-Robot/actions/runs/47447064003",
           "branch": "main"
         }
       ],
-      "non_default_branch_run_count": 34,
+      "non_default_branch_run_count": 42,
       "key_workflows": [
         {
           "name": "Free cloud verification",
@@ -377,51 +409,43 @@
       "focus": "Medium-size SUV concept; human-driver-first mobility intelligence and advisory-only software research.",
       "status": "CHECKS_AVAILABLE",
       "default_branch": "main",
-      "latest_commit": "deebff24e220",
-      "latest_commit_url": "https://github.com/Pui89/PUI89-AI-Global-SUV/commit/deebff24e220d6e5b0606ca845eb6703105bf487",
+      "latest_commit": "417296258e77",
+      "latest_commit_url": "https://github.com/Pui89/PUI89-AI-Global-SUV/commit/417296258e77e499635797ea91b6056ee3825dd4",
       "latest_workflows": [
         {
           "name": "PUI89 Security Audit",
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-11-19T15:14:03Z",
-          "url": "https://github.com/Pui89/PUI89-AI-Global-SUV/actions/runs/44552436407",
+          "updated_at": "2026-12-05T15:35:33Z",
+          "url": "https://github.com/Pui89/PUI89-AI-Global-SUV/actions/runs/47537070194",
           "branch": "main"
         },
         {
           "name": "PUI89 AI Global SUV Quality and Shared Core Contract Checks",
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-11-19T15:14:07Z",
-          "url": "https://github.com/Pui89/PUI89-AI-Global-SUV/actions/runs/44552436567",
+          "updated_at": "2026-12-05T15:35:31Z",
+          "url": "https://github.com/Pui89/PUI89-AI-Global-SUV/actions/runs/47537070030",
+          "branch": "main"
+        },
+        {
+          "name": "PUI89 Automated Repository Quality Gate",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T15:35:28Z",
+          "url": "https://github.com/Pui89/PUI89-AI-Global-SUV/actions/runs/47537070016",
           "branch": "main"
         },
         {
           "name": "PUI89 project intelligence reviews",
           "status": "completed",
           "conclusion": "failure",
-          "updated_at": "2026-11-18T23:06:00Z",
-          "url": "https://github.com/Pui89/PUI89-AI-Global-SUV/actions/runs/44417695755",
-          "branch": "main"
-        },
-        {
-          "name": "github_actions in / for actions/checkout - Update #1705556584",
-          "status": "completed",
-          "conclusion": "success",
-          "updated_at": "2026-11-15T12:38:07Z",
-          "url": "https://github.com/Pui89/PUI89-AI-Global-SUV/actions/runs/43714809370",
-          "branch": "main"
-        },
-        {
-          "name": "PUI89 AI Robot Car Quality and Shared Core Contract Checks",
-          "status": "completed",
-          "conclusion": "success",
-          "updated_at": "2026-11-15T10:48:49Z",
-          "url": "https://github.com/Pui89/PUI89-AI-Global-SUV/actions/runs/43705868070",
+          "updated_at": "2026-12-04T23:30:25Z",
+          "url": "https://github.com/Pui89/PUI89-AI-Global-SUV/actions/runs/47447223515",
           "branch": "main"
         }
       ],
-      "non_default_branch_run_count": 32,
+      "non_default_branch_run_count": 25,
       "key_workflows": [
         {
           "name": "Free cloud verification",
@@ -489,51 +513,51 @@
       "focus": "Rider-first two-wheel step-through scooter; advisory road-water and flood-risk awareness, human-controlled operation.",
       "status": "CHECKS_AVAILABLE",
       "default_branch": "main",
-      "latest_commit": "31e0ea6f78cc",
-      "latest_commit_url": "https://github.com/Pui89/AI-Step-Through-Scooter/commit/31e0ea6f78cc88a0a2f71face886653bba1a81fe",
+      "latest_commit": "4907f47ec454",
+      "latest_commit_url": "https://github.com/Pui89/AI-Step-Through-Scooter/commit/4907f47ec454863dbc6c059550b7451559fd451b",
       "latest_workflows": [
         {
           "name": "PUI89 Motorcycle Quality and Shared Core Contract Checks",
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-11-19T15:13:36Z",
-          "url": "https://github.com/Pui89/AI-Step-Through-Scooter/actions/runs/44552349165",
+          "updated_at": "2026-12-05T15:34:43Z",
+          "url": "https://github.com/Pui89/AI-Step-Through-Scooter/actions/runs/47536995078",
           "branch": "main"
         },
         {
           "name": "PUI89 Security Audit",
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-11-19T15:13:35Z",
-          "url": "https://github.com/Pui89/AI-Step-Through-Scooter/actions/runs/44552349068",
+          "updated_at": "2026-12-05T15:34:44Z",
+          "url": "https://github.com/Pui89/AI-Step-Through-Scooter/actions/runs/47536995110",
+          "branch": "main"
+        },
+        {
+          "name": "PUI89 Automated Repository Quality Gate",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T15:34:44Z",
+          "url": "https://github.com/Pui89/AI-Step-Through-Scooter/actions/runs/47536995145",
           "branch": "main"
         },
         {
           "name": "PUI89 project intelligence reviews",
           "status": "completed",
           "conclusion": "failure",
-          "updated_at": "2026-11-18T23:05:31Z",
-          "url": "https://github.com/Pui89/AI-Step-Through-Scooter/actions/runs/44417617284",
+          "updated_at": "2026-12-04T23:29:30Z",
+          "url": "https://github.com/Pui89/AI-Step-Through-Scooter/actions/runs/47447120330",
           "branch": "main"
         },
         {
           "name": "PUI89 security baseline",
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-11-16T12:10:11Z",
-          "url": "https://github.com/Pui89/AI-Step-Through-Scooter/actions/runs/43863996063",
-          "branch": "main"
-        },
-        {
-          "name": "github_actions in /. - Update #1700050870",
-          "status": "completed",
-          "conclusion": "success",
-          "updated_at": "2026-11-13T02:15:16Z",
-          "url": "https://github.com/Pui89/AI-Step-Through-Scooter/actions/runs/43350720301",
+          "updated_at": "2026-12-02T07:21:07Z",
+          "url": "https://github.com/Pui89/AI-Step-Through-Scooter/actions/runs/46831816028",
           "branch": "main"
         }
       ],
-      "non_default_branch_run_count": 34,
+      "non_default_branch_run_count": 27,
       "key_workflows": [
         {
           "name": "Free cloud verification",
@@ -595,16 +619,137 @@
       "warnings": []
     },
     {
-      "name": "PUI89 Sentinel — All-Terrain Inspection Robot Dog",
+      "name": "PUI89 Sentinel \u2014 All-Terrain Inspection Robot Dog",
       "repository": "Pui89/PUI89-All-Terrain-Inspection-Robot",
       "url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot",
       "focus": "Quadruped all-terrain inspection robot for supervised industrial/site inspection; human approval remains required. Narcotics screening and X-ray are outside the baseline.",
-      "status": "UNKNOWN",
+      "status": "CHECKS_AVAILABLE",
       "default_branch": "main",
-      "latest_commit": "63ebc0441464",
-      "latest_commit_url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/commit/63ebc044146417c24298f397dc86ca244b687c95",
-      "latest_workflows": [],
-      "non_default_branch_run_count": null,
+      "latest_commit": "a79646f2f187",
+      "latest_commit_url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/commit/a79646f2f18788d68d32e88d587b4bcf6ebf4037",
+      "latest_workflows": [
+        {
+          "name": "Free local-first app regression checks",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T14:37:21Z",
+          "url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/actions/runs/47531542883",
+          "branch": "main"
+        },
+        {
+          "name": "PUI89 Shared Interface Smoke",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T14:37:29Z",
+          "url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/actions/runs/47531542860",
+          "branch": "main"
+        },
+        {
+          "name": "Python tests",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T14:37:31Z",
+          "url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/actions/runs/47531542857",
+          "branch": "main"
+        },
+        {
+          "name": "PUI89 Three-Layer Security Baseline",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T14:37:14Z",
+          "url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/actions/runs/47531542804",
+          "branch": "main"
+        },
+        {
+          "name": "PUI89 Shared Intelligence Contract",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T14:37:14Z",
+          "url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/actions/runs/47531542875",
+          "branch": "main"
+        },
+        {
+          "name": "PUI89 Automated Repository Quality Gate",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T14:37:14Z",
+          "url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/actions/runs/47531542852",
+          "branch": "main"
+        },
+        {
+          "name": "PUI89 Automated Verification",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T14:37:14Z",
+          "url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/actions/runs/47531542801",
+          "branch": "main"
+        },
+        {
+          "name": "PUI89 Pitfall Detector Checks",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T14:37:15Z",
+          "url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/actions/runs/47531542880",
+          "branch": "main"
+        },
+        {
+          "name": "PUI89 Security Audit",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T14:37:15Z",
+          "url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/actions/runs/47531542897",
+          "branch": "main"
+        },
+        {
+          "name": "PUI89 Software and Observability Checks",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T14:37:16Z",
+          "url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/actions/runs/47531542911",
+          "branch": "main"
+        },
+        {
+          "name": "PUI89 project intelligence reviews",
+          "status": "completed",
+          "conclusion": "failure",
+          "updated_at": "2026-12-04T23:31:36Z",
+          "url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/actions/runs/47447410831",
+          "branch": "main"
+        },
+        {
+          "name": "PUI89 Free Local Checks",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-04T19:56:15Z",
+          "url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/actions/runs/47413403747",
+          "branch": "main"
+        },
+        {
+          "name": "Security Checks",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-03T18:49:41Z",
+          "url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/actions/runs/47177988494",
+          "branch": "main"
+        },
+        {
+          "name": "PUI89 Fast Preflight",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-03T18:49:09Z",
+          "url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/actions/runs/47177988677",
+          "branch": "main"
+        },
+        {
+          "name": "Free helper review (Ruff)",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-03T18:48:55Z",
+          "url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/actions/runs/47177988616",
+          "branch": "main"
+        }
+      ],
+      "non_default_branch_run_count": 28,
       "key_workflows": [
         {
           "name": "Free cloud verification",
@@ -656,29 +801,27 @@
         },
         {
           "name": "Autonomy / safety regression tests",
-          "status": "not_seen_in_recent_runs",
-          "conclusion": null,
-          "updated_at": null,
-          "url": null,
-          "branch": null
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-05T14:37:21Z",
+          "url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/actions/runs/47531542883",
+          "branch": "main"
         }
       ],
-      "warnings": [
-        "Sentinel has been added to the six-product monitoring list. Its workflow evidence has not yet been refreshed; UNKNOWN is not a pass or fail."
-      ]
+      "warnings": []
     }
   ],
   "platform": {
     "name": "Shared AI Core",
-    "repository": "Private platform repository — not publicly monitored",
+    "repository": "Private platform repository \u2014 not publicly monitored",
     "url": "https://pui89.github.io/ai-core.html",
     "summary": {
       "en": "Shared infrastructure for reusable contracts, orchestration, compute intelligence, evidence provenance and engineering tools. It is not a product.",
-      "th": "โครงสร้างพื้นฐานร่วมสำหรับสัญญาข้อมูล การประสานงาน ความฉลาดด้านการประมวลผล ที่มาของหลักฐาน และเครื่องมือวิศวกรรม ไม่ใช่ผลิตภัณฑ์"
+      "th": "\u0e42\u0e04\u0e23\u0e07\u0e2a\u0e23\u0e49\u0e32\u0e07\u0e1e\u0e37\u0e49\u0e19\u0e10\u0e32\u0e19\u0e23\u0e48\u0e27\u0e21\u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e2a\u0e31\u0e0d\u0e0d\u0e32\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25 \u0e01\u0e32\u0e23\u0e1b\u0e23\u0e30\u0e2a\u0e32\u0e19\u0e07\u0e32\u0e19 \u0e04\u0e27\u0e32\u0e21\u0e09\u0e25\u0e32\u0e14\u0e14\u0e49\u0e32\u0e19\u0e01\u0e32\u0e23\u0e1b\u0e23\u0e30\u0e21\u0e27\u0e25\u0e1c\u0e25 \u0e17\u0e35\u0e48\u0e21\u0e32\u0e02\u0e2d\u0e07\u0e2b\u0e25\u0e31\u0e01\u0e10\u0e32\u0e19 \u0e41\u0e25\u0e30\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e21\u0e37\u0e2d\u0e27\u0e34\u0e28\u0e27\u0e01\u0e23\u0e23\u0e21 \u0e44\u0e21\u0e48\u0e43\u0e0a\u0e48\u0e1c\u0e25\u0e34\u0e15\u0e20\u0e31\u0e13\u0e11\u0e4c"
     },
     "next": {
       "en": "Maintain shared contracts and evidence gates; report only verified public information.",
-      "th": "ดูแลสัญญาข้อมูลและเงื่อนไขหลักฐานร่วม โดยรายงานเฉพาะข้อมูลสาธารณะที่ตรวจสอบได้"
+      "th": "\u0e14\u0e39\u0e41\u0e25\u0e2a\u0e31\u0e0d\u0e0d\u0e32\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e41\u0e25\u0e30\u0e40\u0e07\u0e37\u0e48\u0e2d\u0e19\u0e44\u0e02\u0e2b\u0e25\u0e31\u0e01\u0e10\u0e32\u0e19\u0e23\u0e48\u0e27\u0e21 \u0e42\u0e14\u0e22\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19\u0e40\u0e09\u0e1e\u0e32\u0e30\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e2a\u0e32\u0e18\u0e32\u0e23\u0e13\u0e30\u0e17\u0e35\u0e48\u0e15\u0e23\u0e27\u0e08\u0e2a\u0e2d\u0e1a\u0e44\u0e14\u0e49"
     },
     "focus": "Shared contracts, orchestration, compute intelligence, evidence gates and reusable engineering infrastructure; not a seventh product.",
     "status": "NOT_PUBLICLY_MONITORED",
@@ -696,12 +839,10 @@
     "This report reads public repository metadata and recent workflow runs; it does not execute project tests.",
     "A missing workflow run is unknown, not a passing result or proof of failure.",
     "Only the most recent 50 repository workflow runs are scanned; a safeguard absent from that window is unknown.",
-    "Exactly six active product repositories are monitored; Shared AI Core is monitored separately as shared platform infrastructure and is not counted as a seventh product. The website repository is not a product.",
+    "Exactly six active product repositories are monitored; Shared AI Core is separate shared platform infrastructure, not a seventh product. The website repository is not a product.",
     "Headline workflow and safeguard status is filtered to the repository default branch; other-branch runs are counted separately and do not prove default-branch health.",
     "A successful workflow does not validate real-world robot performance or dataset correctness.",
     "Project-specific safeguards may not be configured for every product; not_seen_in_recent_runs means not observed, not a failure.",
     "GitHub API rate limits or temporary network errors can make status partial."
-  ],
-  "summary": "",
-  "notes": []
+  ]
 }
