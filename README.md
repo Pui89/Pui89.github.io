@@ -195,7 +195,7 @@ PUI89 welcomes partnerships that create practical value. They may be project-spe
 
 PUI89 has **exactly six active products**. [PUI89 Portfolio Source of Truth v1.3](docs/PUI89_PORTFOLIO_SOURCE_OF_TRUTH_V1.3.md) is the canonical record for the six active product names, repository links, bilingual website links, founder-approved requirements and evidence maturity labels. Shared AI Core is common infrastructure, not a seventh product. Flood and road-water awareness may remain advisory requirements within relevant mobility products; they are not a separate product.
 
-The source of truth also records the HOME 4–6 kg target / 10 kg maximum, NOMAD's dog-inspired four-wheel mobile-assistant identity, and the Coconut rights → human labels → held-out CPU evaluation sequence.
+The source of truth also records the HOME 4–6 kg target / 10 kg maximum, NOMAD's suitcase-style four-wheel AI companion identity, and the Coconut rights → human labels → held-out CPU evaluation sequence.
 
 
 ---
