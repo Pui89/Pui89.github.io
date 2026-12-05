@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 980" role="img" aria-labelledby="title desc">
 <title id="title">PUI89 AI NOMAD proposed suitcase dimensions and load targets</title>
-<desc id="desc">Concept dimension sheet for an upright suitcase-style four-wheel AI companion. Proposed envelope 45 to 50 centimetres high, 32 to 35 centimetres wide and 23 to 27 centimetres deep. Proposed empty mass 13 kilograms, recommended belongings 3 to 4 kilograms, maximum payload 5 kilograms and maximum operating mass 18 kilograms. Not to scale; unmeasured targets only.</desc>
+<desc id="desc">Concept dimension sheet for an upright suitcase-style four-wheel AI companion. Proposed envelope 45 to 50 centimetres high, 32 to 35 centimetres wide and 23 to 27 centimetres deep. Proposed empty mass: 6 kg primary target (5 kg stretch; preferred practical range 6–7 kg); recommended belongings 3–4 kg; maximum payload 5 kg; derived maximum operating mass 11 kg at the 6 kg primary target. Not to scale; unmeasured targets only.</desc>
 <defs>
  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#10243a"/><stop offset="1" stop-color="#071426"/></linearGradient>
  <linearGradient id="body" x2="1" y2="1"><stop stop-color="#294761"/><stop offset=".55" stop-color="#10263c"/><stop offset="1" stop-color="#091626"/></linearGradient>
@@ -45,9 +45,9 @@
 <!-- load panel -->
 <rect x="1010" y="610" width="340" height="240" rx="22" fill="#10283d" stroke="#35516a" stroke-width="2"/>
 <text x="1040" y="655" class="label">MASS &amp; BELONGINGS</text>
-<text x="1040" y="700" class="dim">13 kg empty</text>
+<text x="1040" y="700" class="dim">6 kg empty target</text>
 <text x="1040" y="740" class="dim">3–4 kg everyday</text>
 <text x="1040" y="780" class="dim">5 kg max payload</text>
-<text x="1040" y="820" class="dim">18 kg max loaded</text>
+<text x="1040" y="820" class="dim">11 kg max loaded</text>
 <text x="70" y="930" class="small">All dimensions and mass figures are proposed targets, not measured prototype specifications or a certified payload rating.</text>
 </svg>
