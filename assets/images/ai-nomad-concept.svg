@@ -1,38 +1,75 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-<title id="title">PUI89 AI NOMAD compact upright vertical four-wheel assistant concept</title>
-<desc id="desc">Concept illustration of a compact vertically proportioned mobile assistant in Deep Navy with restrained Electric Cyan details and exactly four small integrated wheels. No suitcase handle, luggage styling or articulated legs. Concept only; not a built or validated product.</desc>
+<title id="title">PUI89 AI NOMAD suitcase-style four-wheel AI companion concept</title>
+<desc id="desc">Premium upright Deep Navy suitcase-shaped mobile AI companion with a raised telescopic handle, four powered wheels underneath, discreet front cameras and sensors, status display, Electric Cyan accents and a lockable private belongings compartment. Concept illustration only, not a built or validated product.</desc>
 <defs>
  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#10243a"/><stop offset="1" stop-color="#071426"/></linearGradient>
- <linearGradient id="shell" x2="1" y2="1"><stop stop-color="#28435e"/><stop offset=".45" stop-color="#122940"/><stop offset="1" stop-color="#071426"/></linearGradient>
- <linearGradient id="side" x2="1"><stop stop-color="#11273d"/><stop offset="1" stop-color="#061321"/></linearGradient>
+ <linearGradient id="shell" x2="1" y2="1"><stop stop-color="#314d69"/><stop offset=".48" stop-color="#142b43"/><stop offset="1" stop-color="#081728"/></linearGradient>
+ <linearGradient id="side" x2="1"><stop stop-color="#12283e"/><stop offset="1" stop-color="#061321"/></linearGradient>
  <linearGradient id="cyan" x2="1"><stop stop-color="#83efff"/><stop offset="1" stop-color="#0aa9d9"/></linearGradient>
  <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
 </defs>
 <rect width="1200" height="760" rx="28" fill="url(#bg)"/>
 <circle cx="900" cy="145" r="230" fill="#0b8fbd" opacity=".10"/>
 <path d="M0 620Q300 570 600 620T1200 600V760H0Z" fill="#0b1b2c"/>
-<ellipse cx="590" cy="655" rx="260" ry="32" fill="#000" opacity=".48" filter="url(#shadow)"/>
+<ellipse cx="600" cy="660" rx="260" ry="30" fill="#000" opacity=".48" filter="url(#shadow)"/>
 <g opacity=".32" stroke="#31506b" fill="none"><path d="M90 680H1110"/><path d="M140 710H1060"/></g>
-<!-- upright compact enclosure, front and right side -->
-<path d="M430 225Q430 198 460 190L660 154Q687 149 704 173L775 230V565Q775 592 747 600L530 642Q500 648 482 624L430 566Z" fill="url(#side)" stroke="#536b83" stroke-width="5"/>
-<path d="M430 225Q430 198 460 190L650 156Q670 153 682 175L682 560Q682 584 658 590L468 626Q440 632 430 605Z" fill="url(#shell)" stroke="#6b849a" stroke-width="5"/>
-<path d="M458 232Q558 204 653 188" stroke="#a7bfd1" stroke-width="5" opacity=".22" fill="none"/>
-<path d="M463 260V574" stroke="#071426" stroke-width="5" opacity=".55"/>
-<path d="M660 196V557" stroke="#a7bfd1" stroke-width="3" opacity=".12"/>
-<!-- restrained status/sensor apertures -->
-<rect x="520" y="320" width="100" height="42" rx="10" fill="#061321" stroke="#42617b" stroke-width="3"/>
-<rect x="534" y="332" width="72" height="18" rx="5" fill="#17364e"/>
-<circle cx="570" cy="341" r="5" fill="#79eaff"/>
-<path d="M498 400H628" stroke="#2e4d67" stroke-width="3" opacity=".8"/>
-<path d="M495 520H625" stroke="url(#cyan)" stroke-width="5" stroke-linecap="round" opacity=".85"/>
-<rect x="705" y="280" width="8" height="36" rx="4" fill="#6deaff" opacity=".6"/>
-<!-- four small integrated wheels -->
-<g stroke="#38536c" stroke-width="4">
- <g><rect x="440" y="583" width="58" height="76" rx="20" fill="#061321"/><rect x="452" y="596" width="34" height="50" rx="14" fill="#1b3349"/><circle cx="469" cy="621" r="5" fill="#69849a"/></g>
- <g><rect x="660" y="565" width="58" height="76" rx="20" fill="#061321"/><rect x="672" y="578" width="34" height="50" rx="14" fill="#1b3349"/><circle cx="689" cy="603" r="5" fill="#69849a"/></g>
- <g><rect x="505" y="613" width="48" height="60" rx="18" fill="#081728"/><rect x="515" y="624" width="28" height="40" rx="12" fill="#243e55"/></g>
- <g><rect x="620" y="590" width="48" height="60" rx="18" fill="#081728"/><rect x="630" y="601" width="28" height="40" rx="12" fill="#243e55"/></g>
+<!-- suitcase handle -->
+<path d="M515 185V116Q515 96 535 96H665Q685 96 685 116V185" fill="none" stroke="#8da6bc" stroke-width="17" stroke-linecap="round"/>
+<path d="M540 178V128H660V178" fill="none" stroke="#405c76" stroke-width="8"/>
+<!-- suitcase body -->
+<path d="M385 210Q385 178 417 178H720Q752 178 752 210V555Q752 590 718 590H419Q385 590 385 555Z" fill="url(#shell)" stroke="#58728b" stroke-width="5"/>
+<path d="M752 215L800 235V535L752 565Z" fill="url(#side)" stroke="#304a64" stroke-width="4"/>
+<path d="M415 218H718V545H415Z" fill="none" stroke="#8ba3ba" stroke-opacity=".28" stroke-width="3"/>
+<path d="M430 230V532" stroke="#7c94aa" stroke-opacity=".25" stroke-width="3"/>
+<!-- reinforced corners -->
+<path d="M398 195Q412 184 432 184L450 212L420 240L390 222Z" fill="#243e57" stroke="#59738c" stroke-width="3"/>
+<path d="M705 184Q731 184 745 200L754 222L724 240L695 212Z" fill="#243e57" stroke="#59738c" stroke-width="3"/>
+<path d="M390 545L420 520L450 550L432 582Q410 584 398 570Z" fill="#243e57" stroke="#59738c" stroke-width="3"/>
+<path d="M724 520L754 545L745 570Q731 584 705 582L695 550Z" fill="#243e57" stroke="#59738c" stroke-width="3"/>
+<!-- lock and storage seam -->
+<path d="M448 270H690" stroke="#83efff" stroke-opacity=".42" stroke-width="3"/>
+<rect x="675" y="335" width="28" height="52" rx="8" fill="#0a1727" stroke="url(#cyan)" stroke-width="4"/>
+<circle cx="689" cy="351" r="4" fill="#83efff"/>
+<path d="M689 359V370" stroke="#83efff" stroke-width="3"/>
+<!-- camera / sensors -->
+<rect x="505" y="205" width="122" height="48" rx="16" fill="#061321" stroke="#496781" stroke-width="3"/>
+<circle cx="535" cy="229" r="13" fill="#07111d" stroke="url(#cyan)" stroke-width="5"/>
+<circle cx="535" cy="229" r="4" fill="#b9f7ff"/>
+<circle cx="594" cy="229" r="13" fill="#07111d" stroke="#8ca7bf" stroke-width="4"/>
+<circle cx="594" cy="229" r="4" fill="#b9f7ff"/>
+<!-- status panel -->
+<rect x="490" y="292" width="154" height="76" rx="13" fill="#071522" stroke="#31546e" stroke-width="3"/>
+<text x="567" y="322" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#9db6ca" letter-spacing="2">PUI89 AI</text>
+<text x="567" y="348" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#83efff">NOMAD</text>
+<!-- privacy shutter indicator -->
+<rect x="520" y="394" width="94" height="9" rx="4" fill="url(#cyan)" opacity=".85"/>
+<text x="567" y="430" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#b7c6d5">PRIVACY CONTROL</text>
+<!-- side ventilation / panel -->
+<path d="M768 300L786 307M768 319L786 326M768 338L786 345" stroke="#4f718b" stroke-width="4" stroke-linecap="round"/>
+<!-- four powered wheels underneath -->
+<g>
+ <rect x="425" y="568" width="65" height="46" rx="17" fill="#07111d" stroke="#55718b" stroke-width="5"/>
+ <circle cx="457" cy="591" r="13" fill="#1c344a" stroke="#83efff" stroke-width="3"/>
+ <rect x="665" y="568" width="65" height="46" rx="17" fill="#07111d" stroke="#55718b" stroke-width="5"/>
+ <circle cx="697" cy="591" r="13" fill="#1c344a" stroke="#83efff" stroke-width="3"/>
+ <rect x="756" y="508" width="50" height="65" rx="16" fill="#07111d" stroke="#55718b" stroke-width="5"/>
+ <circle cx="781" cy="540" r="12" fill="#1c344a" stroke="#83efff" stroke-width="3"/>
+ <rect x="337" y="508" width="50" height="65" rx="16" fill="#07111d" stroke="#55718b" stroke-width="5"/>
+ <circle cx="362" cy="540" r="12" fill="#1c344a" stroke="#83efff" stroke-width="3"/>
 </g>
-<path d="M430 225L682 175L775 230" fill="none" stroke="#8ba3b8" stroke-width="3" opacity=".25"/>
-<text x="600" y="715" fill="#b8c7da" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" letter-spacing="3">PUI89 AI NOMAD · COMPACT UPRIGHT FOUR-WHEEL ASSISTANT · CONCEPT ONLY</text>
+<!-- callouts -->
+<g font-family="Arial,sans-serif">
+ <path d="M820 230L930 175H1080" stroke="#69e5ff" stroke-width="2.5" fill="none"/>
+ <text x="930" y="154" fill="#83efff" font-size="20" font-weight="700">ONBOARD AI + CAMERAS</text>
+ <text x="930" y="181" fill="#b7c6d5" font-size="15">Local perception · privacy control</text>
+ <path d="M704 362L880 420H1080" stroke="#69e5ff" stroke-width="2.5" fill="none"/>
+ <text x="884" y="398" fill="#83efff" font-size="20" font-weight="700">LOCKABLE STORAGE</text>
+ <text x="884" y="425" fill="#b7c6d5" font-size="15">Owner-controlled private compartment</text>
+ <path d="M780 575L900 630H1080" stroke="#69e5ff" stroke-width="2.5" fill="none"/>
+ <text x="905" y="610" fill="#83efff" font-size="20" font-weight="700">FOUR POWERED WHEELS</text>
+ <text x="905" y="637" fill="#b7c6d5" font-size="15">Proposed mobility architecture</text>
+</g>
+<text x="70" y="80" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="30" font-weight="800">PUI89 AI NOMAD</text>
+<text x="70" y="116" fill="#b7c6d5" font-family="Arial,sans-serif" font-size="18">SUITCASE-STYLE AI COMPANION · CONCEPT ONLY</text>
+<text x="70" y="718" fill="#91a8bd" font-family="Arial,sans-serif" font-size="15">Illustrative concept artwork — not a CAD drawing, prototype or validated product.</text>
 </svg>
