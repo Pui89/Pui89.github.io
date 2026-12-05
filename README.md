@@ -317,3 +317,7 @@ The six directions are: ground-based crane-arm coconut harvesting (no tree climb
 The website and project documentation must distinguish **Proposed / Specified / Implemented / Tested / Validated**. Concept images, simulation, software tests and third-party references must never be presented as physical prototype or field-validation evidence. Product claims require traceable test records. Verify commercial-use rights and origin before adopting third-party models, tools, images, videos, datasets or hardware references. PUI89 excludes China-origin/control resources and does not authorize paid APIs, subscriptions, cloud GPUs, purchases or deployment without explicit approval.
 
 This programme describes priorities and design direction; it does not establish completed products, manufacturing readiness, customer validation, certification or deployment.
+
+## PUI89 Unified System Upgrade 2027–2028
+
+The six product pages and homepage now describe the 12 shared engineering systems, product-specific upgrade priorities and two candidate research topics per product. The authoritative programme details are in the [PUI89 Research Master Plan](https://github.com/Pui89/PUI89-Research/blob/main/docs/PUI89_SIX_PRODUCT_TWELVE_TOPIC_SYSTEM_UPGRADE_MASTER_PLAN_2027_2028.md). All status remains Proposed/Specified until implementation and test evidence exists. These website changes remain in a Draft PR and are not yet published.
