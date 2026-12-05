@@ -307,3 +307,13 @@ Minimum evidence record for each stage:
 **Current evidence boundary:** do not describe a dataset as approved, labels as complete, a PUI89 model as trained, or results as validated unless the corresponding source record exists and has been reviewed. Synthetic data, demonstrations, successful setup, or downloaded media alone are not real-world validation.
 
 The bilingual [Evidence & Progress pages](https://pui89.github.io/evidence.html) are the public index. The six product repositories remain the source of product-specific evidence. This update supplements the existing portfolio and does not replace or remove earlier documentation.
+
+## 2027–2028 Strategic Upgrade Programme
+
+**Build the Core. Prove the Products. Scale Globally.** PUI89 is an independent, founder-led Thai Industrial AI & Robotics initiative with exactly six active product programmes and one shared engineering foundation. Shared AI Core is infrastructure, not a seventh product.
+
+The six directions are: ground-based crane-arm coconut harvesting (no tree climbing); supervised four-legged Sentinel inspection quadruped; privacy-first AI HOME for indoor/residential common areas; upright four-wheel AI NOMAD; five-seat luxury Full HEV SUV (RWD-first, AWD under study; advisory-only AI); and petrol-primary Mild Hybrid step-through scooter with electric assist.
+
+The website and project documentation must distinguish **Proposed / Specified / Implemented / Tested / Validated**. Concept images, simulation, software tests and third-party references must never be presented as physical prototype or field-validation evidence. Product claims require traceable test records. Verify commercial-use rights and origin before adopting third-party models, tools, images, videos, datasets or hardware references. PUI89 excludes China-origin/control resources and does not authorize paid APIs, subscriptions, cloud GPUs, purchases or deployment without explicit approval.
+
+This programme describes priorities and design direction; it does not establish completed products, manufacturing readiness, customer validation, certification or deployment.
