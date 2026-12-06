@@ -34,6 +34,22 @@ Start with what people genuinely wish they had and would value using. Understand
 
 
 
+## 3D Product Visualisation Standard
+
+The main portfolio should use one consistent, clearly labelled 3D concept render for each of the **six active products**. The overview image should show all six products together; each product page and repository should use its matching product render. Keep the Shared AI Core separate as common infrastructure, not a seventh product.
+
+| Portfolio item | Required visual | Asset status |
+|---|---|---|
+| Coconut Harvest AI | High-reach harvesting platform with articulated crane/robotic arm; no tree-climbing architecture | **PENDING — render not yet committed** |
+| PUI89 Sentinel | Four-legged all-terrain inspection robot dog | **PENDING — render not yet committed** |
+| PUI89 AI HOME | Indoor home-safety/assistance robot in a residential corridor or lobby | **PENDING — render not yet committed** |
+| PUI89 AI NOMAD | Upright compact four-wheel mobile assistant; Deep Navy + Electric Cyan | **PENDING — render not yet committed** |
+| PUI89 AI Global SUV | Five-seat luxury SUV concept; Deep Navy with restrained Electric Cyan accents | **PENDING — render not yet committed** |
+| PUI89 AI Step-Through Scooter | Practical step-through scooter; petrol-primary Mild Hybrid design direction | **PENDING — render not yet committed** |
+| Shared AI Core | Architecture diagram only; not a product render | Existing architecture diagram; verify before changing |
+
+**Asset policy:** do not insert stock imagery or unlicensed third-party renders. Each PUI89 render must be labelled *Concept / Proposed Design* until supported by a physical prototype. Do not imply manufacture, testing, validation or production readiness. Use consistent camera quality, lighting, background, typography and brand palette across the six renders.
+
 ## Six-Product Capability Architecture — 18 November 2026
 
 The bilingual product pages now describe each product's sensory perception, understanding, prediction, decision support, physical interaction, reliability and evidence boundaries. The shared homepage overview explains the common intelligence lifecycle. The [PUI89 Shared AI Core](https://github.com/Pui89/PUI89-Shared-AI-Core) owns the reusable architecture; product-specific capabilities and validation remain in each project repository.
