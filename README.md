@@ -395,3 +395,7 @@ The following capabilities extend maturity selection into an evidence-led harves
 **Resource policy:** only use tools, models, datasets and assets with verified commercial-use rights, transparent provenance and acceptable origin. No paid services, procurement or deployment without explicit approval. No Kaggle resources.
 
 **Current status:** specification only. No validated model, complete commercial-use dataset, physical harvesting prototype, autonomous cutting, orchard field validation or production readiness is established by this document.
+
+## Coconut Harvest AI v3 — Product & AI Architecture
+
+See the [bilingual v3 architecture](docs/coconut-harvest-ai/PUI89_COCONUT_HARVEST_AI_V3_ARCHITECTURE.md) for the layered perception, harvest-selection semantics, uncertainty, agronomic readiness, crane-arm reachability, safety, commercial-use gates, evaluation and validation roadmap. Proposed/specification only; no implementation or validation is claimed.
