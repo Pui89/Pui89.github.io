@@ -343,3 +343,55 @@ Coconut Harvest AI is specified to let an operator select one or multiple maturi
 The vision workflow assesses maturity at both the individual-fruit and bunch levels, then presents matching **whole-bunch** candidates, class composition, confidence/uncertainty and image evidence. The operator reviews and confirms any future harvesting action. AI maturity assessment is advisory: it must not directly command a cutting actuator. Low-confidence, occluded, stale or conflicting observations must be flagged for human review or abstention.
 
 **Status:** specified design requirement / not yet implemented or field-validated. Website controls, where shown, are an interaction preview only—not a live machine control or proof of harvesting capability.
+
+
+## PUI89 Coconut Harvest Intelligence v2 — Upgrade Specification
+
+The following capabilities extend maturity selection into an evidence-led harvest-intelligence workflow. They are **proposed requirements**, not claims of implementation or field performance.
+
+### A. Harvest selection and bunch intelligence
+1. **Single Stage:** filter whole-bunch candidates by one selected maturity class.
+2. **Multi-Stage:** allow multiple selected classes; define the matching rule explicitly (at least one selected class versus all selected classes) before implementation.
+3. **Mixed Bunch:** identify whole bunches containing multiple maturity classes; show the class composition rather than treating mixed maturity as one class.
+4. **Bunch Composition:** report per-class fruit counts, visible/occluded counts and assessment uncertainty where measurable.
+5. **Harvest Priority:** rank candidates for human review using approved maturity criteria, access, risk and evidence quality—not an autonomous cutting decision.
+
+### B. AI perception capabilities
+- Coconut/fruit detection; individual-fruit instance segmentation; fruit counting.
+- Bunch detection and bunch-level composition estimation.
+- Four-stage maturity classification: Young Green, Mature Green, Yellow and Brown.
+- Occlusion detection, image-quality assessment and uncertainty estimation.
+- Harvest-readiness assessment kept distinct from maturity classification; readiness requires separately defined agronomic criteria and expert-labelled evidence.
+
+### C. Intelligent harvest planning
+- Estimate bunch location, height and geometric reachability.
+- Identify obstacles and potential approach constraints.
+- Propose crane-arm reach and access plans, consistent with the no-tree-climbing architecture.
+- Prioritise candidate bunches with explainable evidence and risk flags.
+- No AI-to-actuator command path; any future cutting requires independent machine safety controls and explicit human authorization.
+
+### D. Smart orchard intelligence
+- Orchard mapping, palm detection/IDs and bunch-location records.
+- Harvest history and supervised work planning.
+- Local-first/offline workflow where supported by verified onboard compute and storage.
+
+### E. Safety, evidence and research
+- Preserve source images, timestamps, image provenance, model/version, confidence, uncertainty, reviewer decision and audit history.
+- Abstain or request human review for low confidence, occlusion, stale inputs or conflicting evidence.
+- Future actuated equipment requires physical emergency stop, guarding, safety-rated interlocks and independently enforced safe states; UI controls are not safety devices.
+- Research work packages: uncertainty-aware four-stage maturity assessment; multi-instance detection/counting; fruit-to-bunch hierarchical visual understanding; occlusion-robust perception; evidence-grounded harvest-readiness estimation; vision-based crane-arm reachability.
+
+### Implementation gates
+| Gate | Required evidence |
+|---|---|
+| Dataset | Commercial-use rights, provenance, orchard coverage and expert labels for all four classes |
+| Perception | Per-class precision/recall, counting/segmentation metrics, calibration and external validation |
+| Bunch reasoning | Fruit-to-bunch association accuracy and mixed-bunch composition error |
+| Readiness | Agronomist-approved criteria and independent labels; not inferred from colour alone |
+| Planning | Reachability/obstacle tests in simulation, followed by controlled supervised tests |
+| Safety | Hazard analysis, independent stop/interlocks, fault injection and documented human approval |
+| Field validation | Repeatable orchard trials across lighting, height, occlusion, cultivar and weather conditions |
+
+**Resource policy:** only use tools, models, datasets and assets with verified commercial-use rights, transparent provenance and acceptable origin. No paid services, procurement or deployment without explicit approval. No Kaggle resources.
+
+**Current status:** specification only. No validated model, complete commercial-use dataset, physical harvesting prototype, autonomous cutting, orchard field validation or production readiness is established by this document.
