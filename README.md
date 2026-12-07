@@ -328,3 +328,18 @@ The bilingual [Evidence & Progress pages](https://pui89.github.io/evidence.html)
 ### AI NOMAD proposed belongings capacity (5 December 2026)
 
 PUI89 AI NOMAD is being specified as a suitcase-style four-wheel AI companion with a lockable private belongings compartment. Current proposed targets: **6 kg primary empty robot target** (5 kg stretch; preferred practical range 6–7 kg), **3–4 kg recommended everyday belongings** (provisional), **5 kg maximum belongings payload**, and **11 kg derived maximum operating mass** at the 6 kg primary target. Proposed external envelope: **45–50 × 32–35 × 23–27 cm (H × W × D)**. These figures are not measured or validated. See the [NOMAD mass budget and load-safety specification](https://github.com/Pui89/AI-Mobile-Assistant-Robot/blob/docs/nomad-suitcase-payload-spec-20261205/docs/NOMAD_COMPACT_LAYOUT_AND_MASS_BUDGET.md).
+
+
+## Coconut Harvest Selection — Four Maturity Stages & Mixed-Bunch Harvest
+
+Coconut Harvest AI is specified to let an operator select one or multiple maturity classes before reviewing harvest candidates:
+
+- **01 Young Green**
+- **02 Mature Green**
+- **03 Yellow**
+- **04 Brown**
+- **MIXED HARVEST:** identify and review whole bunches containing coconuts from multiple maturity stages. The operator may combine this mode with selected stage filters.
+
+The vision workflow assesses maturity at both the individual-fruit and bunch levels, then presents matching **whole-bunch** candidates, class composition, confidence/uncertainty and image evidence. The operator reviews and confirms any future harvesting action. AI maturity assessment is advisory: it must not directly command a cutting actuator. Low-confidence, occluded, stale or conflicting observations must be flagged for human review or abstention.
+
+**Status:** specified design requirement / not yet implemented or field-validated. Website controls, where shown, are an interaction preview only—not a live machine control or proof of harvesting capability.
