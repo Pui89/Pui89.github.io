@@ -52,7 +52,7 @@ The main portfolio should use one consistent, clearly labelled 3D concept render
 
 ## Six-Product Capability Architecture — 18 November 2026
 
-The bilingual product pages now describe each product's sensory perception, understanding, prediction, decision support, physical interaction, reliability and evidence boundaries. The shared homepage overview explains the common intelligence lifecycle. The [PUI89 Shared AI Core](https://github.com/Pui89/PUI89-Shared-AI-Core) owns the reusable architecture; product-specific capabilities and validation remain in each project repository.
+The bilingual product pages now describe each product's sensory perception, understanding, prediction, decision support, physical interaction, reliability and evidence boundaries. The shared homepage overview explains the common intelligence lifecycle. The [PUI89 Shared AI Core overview](https://pui89.github.io/ai-core.html) owns the reusable architecture; product-specific capabilities and validation remain in each project repository.
 
 ## Product operating coverage standard
 
