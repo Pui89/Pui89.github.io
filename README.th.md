@@ -30,7 +30,7 @@ PUI89 วางแนวทางแบบไม่ผูกติดกับ�
 
 Shared AI Core เป็นฐานวิศวกรรมร่วมสำหรับผลิตภัณฑ์ทั้งหก ครอบคลุมการประมวลผลแบบผสมผสานระหว่าง CPU/GPU/NPU/MCU การปรับแต่งโมเดล AI การประมวลผลที่ Edge และระบบรันไทม์ AI ที่เชื่อถือได้ รวมถึงสัญญาข้อมูล หลักฐาน ความไม่แน่นอน ความปลอดภัย การตรวจสอบโดยมนุษย์ และการกู้คืนระบบ
 
-ดูรายละเอียดที่ [PUI89 Shared AI Core](https://github.com/Pui89/PUI89-Shared-AI-Core)
+ดูรายละเอียดที่ [ภาพรวม PUI89 Shared AI Core](https://pui89.github.io/ai-core-th.html)
 
 ## วิธีการทางวิศวกรรมและหลักฐาน
 
@@ -58,7 +58,7 @@ PUI89 เปิดรับข้อเสนอความร่วมมื�
 
 - [เว็บไซต์ PUI89](https://pui89.github.io/)
 - [พอร์ตโฟลิโอผลิตภัณฑ์](https://pui89.github.io/)
-- [PUI89 Shared AI Core](https://github.com/Pui89/PUI89-Shared-AI-Core)
+- [ภาพรวม PUI89 Shared AI Core](https://pui89.github.io/ai-core-th.html)
 
 **หลักการดำเนินงาน: From AI Projects to AI Products. Build. Prove. Deliver.**
 
