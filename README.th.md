@@ -1,6 +1,10 @@
 # PUI89 — โครงการพัฒนาแพลตฟอร์ม Industrial AI อย่างอิสระ
 
-[English](README.md) · [ภาษาไทย](README.th.md)
+## หน้ารวมผลิตภัณฑ์
+
+ดู [ผลิตภัณฑ์ทั้ง 6 โครงการ](products-th.html) เพื่ออ่านคำอธิบาย จุดเด่น ขนาดเป้าหมายเบื้องต้น และสถานะแนวคิด/หลักฐาน พร้อมอ่าน [มาตรฐานเนื้อหาเว็บไซต์และหลักฐาน](docs/PUI89_WEBSITE_CONTENT_AND_EVIDENCE_STANDARD_V1.0.md) และ [มาตรฐานแนวคิดผลิตภัณฑ์และวิศวกรรมร่วม](docs/PUI89_SIX_PRODUCT_CONCEPTS_AND_SHARED_ENGINEERING_BASELINE_V1.0.md) โดย Shared AI Core เป็นโครงสร้างพื้นฐานร่วม ไม่ใช่ผลิตภัณฑ์ลำดับที่ 7
+
+[English](README.md) · [ภาษาไทย](README.th.md) · [ผลิตภัณฑ์](products-th.html) · [Products](products.html)
 
 **พัฒนาอย่างอิสระในประเทศไทย · เปิดรับความร่วมมือทางเทคนิคจากทั่วโลก**
 
