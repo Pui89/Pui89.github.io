@@ -1,6 +1,10 @@
 # PUI89 — Independent Industrial AI Initiative
 
-[English](README.md) · [ภาษาไทย](README.th.md)
+## Public product portfolio
+
+Browse the [six-product portfolio](products.html) for concise product summaries, key capabilities, preliminary target dimensions and explicit concept/evidence status. Read the [website content and evidence standard](docs/PUI89_WEBSITE_CONTENT_AND_EVIDENCE_STANDARD_V1.0.md) and the [six-product engineering baseline](docs/PUI89_SIX_PRODUCT_CONCEPTS_AND_SHARED_ENGINEERING_BASELINE_V1.0.md). Shared AI Core is common infrastructure, not a seventh product.
+
+[English](README.md) · [ภาษาไทย](README.th.md) · [Products](products.html) · [ผลิตภัณฑ์](products-th.html)
 
 **Founder-led. Independently developed in Thailand. Built progressively for the real world.**
 
