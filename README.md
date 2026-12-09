@@ -94,7 +94,7 @@ Each project has its own repository, requirements, risks, and validation gates. 
 | **Coconut Harvest AI** | Coconut maturity assessment and a proposed robotic harvesting workflow | [Repository](https://github.com/Pui89/Coconut-Harvest-AI) | [EN](https://pui89.github.io/coconut.html) · [TH](https://pui89.github.io/coconut-th.html) |
 | **PUI89 Sentinel — All-Terrain Inspection Robot Dog** | Human-supervised four-legged inspection and traceable evidence capture in authorised environments | [Repository](https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot) | [EN](https://pui89.github.io/sentinel.html) · [TH](https://pui89.github.io/sentinel-th.html) |
 | **PUI89 AI HOME** | Indoor home-condition awareness and evidence-led assistance | [Repository](https://github.com/Pui89/AI-Home-Safety-Robot) | [EN](https://pui89.github.io/home.html) · [TH](https://pui89.github.io/home-th.html) |
-| **PUI89 AI NOMAD — Four-Wheel Mobile Assistant Robot** | Compact dog-inspired four-wheel mobile assistant with integrated handle, user-directed short-range mobility and human oversight; preliminary envelope 600–680 H × 380–420 W × 250–300 D mm. Not a suitcase or travel-luggage product; all dimensions are unvalidated targets. | [Repository](https://github.com/Pui89/AI-Mobile-Assistant-Robot) | [EN](https://pui89.github.io/nomad.html) · [TH](https://pui89.github.io/nomad-th.html) |
+| **PUI89 AI NOMAD — Four-Wheel Mobile Assistant Robot** | Compact upright dog-inspired four-wheel mobile assistant with integrated handle, user-directed mobility, obstacle awareness and human oversight; target envelope 600–680 mm H × 380–420 mm W × 250–300 mm D. Storage volume, empty mass and exact camera/sensor counts remain TBD. | [Repository](https://github.com/Pui89/AI-Mobile-Assistant-Robot) | [EN](https://pui89.github.io/nomad.html) · [TH](https://pui89.github.io/nomad-th.html) |
 | **PUI89 AI Global SUV** | Medium-size global SUV concept; HEV-first evaluation with powertrain-neutral AI software | [Repository](https://github.com/Pui89/PUI89-AI-Global-SUV) | [EN](https://pui89.github.io/ai-global-suv.html) · [TH](https://pui89.github.io/ai-global-suv-th.html) |
 | **PUI89 AI Step-Through Scooter** | Rider-centred mobility intelligence and road-awareness research | [Repository](https://github.com/Pui89/AI-Step-Through-Scooter) | [EN](https://pui89.github.io/ai-robot-motorcycle.html) · [TH](https://pui89.github.io/ai-robot-motorcycle-th.html) |
 
@@ -219,7 +219,7 @@ PUI89 welcomes partnerships that create practical value. They may be project-spe
 
 PUI89 has **exactly six active products**. [PUI89 Portfolio Source of Truth v1.3](docs/PUI89_PORTFOLIO_SOURCE_OF_TRUTH_V1.3.md) is the canonical record for the six active product names, repository links, bilingual website links, founder-approved requirements and evidence maturity labels. Shared AI Core is common infrastructure, not a seventh product. Flood and road-water awareness may remain advisory requirements within relevant mobility products; they are not a separate product.
 
-The source of truth also records the HOME 4–6 kg target / 10 kg maximum, NOMAD's compact dog-inspired four-wheel mobile-assistant identity with an integrated handle, and the Coconut rights → human labels → held-out CPU evaluation sequence.
+The source of truth also records the HOME 4–6 kg target / 10 kg maximum, NOMAD's upright dog-inspired four-wheel assistant form and 600–680 × 380–420 × 250–300 mm preliminary envelope, and the Coconut rights → human labels → held-out CPU evaluation sequence.
 
 
 ---
@@ -335,7 +335,7 @@ The bilingual [Evidence & Progress pages](https://pui89.github.io/evidence.html)
 
 ### AI NOMAD proposed belongings capacity (5 December 2026)
 
-PUI89 AI NOMAD is a compact dog-inspired four-wheel mobile assistant with an integrated handle, user-directed short-range mobility and continuous human oversight. It is distinct from AI HOME and Sentinel and is not a suitcase or travel-luggage product. Preliminary envelope: **600–680 mm H × 380–420 mm W × 250–300 mm D**. These dimensions are unvalidated engineering targets; payload, mass, runtime, speed and operating-surface limits remain to be specified and verified for this revised product definition.
+PUI89 AI NOMAD is a compact, upright dog-inspired four-wheel mobile assistant with an integrated handle, user-directed mobility and human oversight. It is distinct from AI HOME and Sentinel, and is not travel luggage. Preliminary target envelope: **600–680 mm H × 380–420 mm W × 250–300 mm D**. Storage volume, empty mass, payload, runtime and exact camera/sensor counts remain TBD; these are unvalidated engineering targets.
 
 
 ## Coconut Harvest Selection — Four Maturity Stages & Mixed-Bunch Harvest
