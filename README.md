@@ -10,6 +10,10 @@ PUI89 is open to partnerships and collaboration with technology companies, hardw
 
 PUI89 follows one central principle: **make system behaviour, evidence, uncertainty, limitations, and safety boundaries inspectable.** Project concepts, implemented software, automated test results, simulations, and validated real-world capabilities are described separately.
 
+## Shared engineering baseline
+
+All six product concepts currently remain at the concept, software-architecture and engineering-requirements stages. They share an Offline-First & Evidence-Led Engineering foundation through the Shared AI Core. Human-in-the-loop controls, conservative safe states, and clear non-goals apply across the portfolio. See [Six Product Concepts & Shared Engineering Baseline v1.0](docs/PUI89_SIX_PRODUCT_CONCEPTS_AND_SHARED_ENGINEERING_BASELINE_V1.0.md).
+
 ## Product philosophy
 
 > **Build what you wish existed as a user.**
@@ -86,7 +90,7 @@ Each project has its own repository, requirements, risks, and validation gates. 
 | **Coconut Harvest AI** | Coconut maturity assessment and a proposed robotic harvesting workflow | [Repository](https://github.com/Pui89/Coconut-Harvest-AI) | [EN](https://pui89.github.io/coconut.html) · [TH](https://pui89.github.io/coconut-th.html) |
 | **PUI89 Sentinel — All-Terrain Inspection Robot Dog** | Human-supervised four-legged inspection and traceable evidence capture in authorised environments | [Repository](https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot) | [EN](https://pui89.github.io/sentinel.html) · [TH](https://pui89.github.io/sentinel-th.html) |
 | **PUI89 AI HOME** | Indoor home-condition awareness and evidence-led assistance | [Repository](https://github.com/Pui89/AI-Home-Safety-Robot) | [EN](https://pui89.github.io/home.html) · [TH](https://pui89.github.io/home-th.html) |
-| **PUI89 AI NOMAD — AI Suitcase Companion & Personal-Safety Robot** | Premium upright suitcase-style body, lockable private compartment, onboard cameras/AI and four powered wheels; proposed envelope 45–50 cm H × 32–35 cm W × 23–27 cm D; 6 kg primary empty target (5 kg stretch; preferred practical range 6–7 kg) + 5 kg maximum belongings payload = 11 kg derived operating mass. All unvalidated design targets. | [Repository](https://github.com/Pui89/AI-Mobile-Assistant-Robot) | [EN](https://pui89.github.io/nomad.html) · [TH](https://pui89.github.io/nomad-th.html) |
+| **PUI89 AI NOMAD — Four-Wheel Mobile Assistant Robot** | Compact dog-inspired four-wheel mobile assistant with integrated handle, user-directed short-range mobility and human oversight; preliminary envelope 600–680 H × 380–420 W × 250–300 D mm. Not a suitcase or travel-luggage product; all dimensions are unvalidated targets. | [Repository](https://github.com/Pui89/AI-Mobile-Assistant-Robot) | [EN](https://pui89.github.io/nomad.html) · [TH](https://pui89.github.io/nomad-th.html) |
 | **PUI89 AI Global SUV** | Medium-size global SUV concept; HEV-first evaluation with powertrain-neutral AI software | [Repository](https://github.com/Pui89/PUI89-AI-Global-SUV) | [EN](https://pui89.github.io/ai-global-suv.html) · [TH](https://pui89.github.io/ai-global-suv-th.html) |
 | **PUI89 AI Step-Through Scooter** | Rider-centred mobility intelligence and road-awareness research | [Repository](https://github.com/Pui89/AI-Step-Through-Scooter) | [EN](https://pui89.github.io/ai-robot-motorcycle.html) · [TH](https://pui89.github.io/ai-robot-motorcycle-th.html) |
 
