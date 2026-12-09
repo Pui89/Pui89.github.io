@@ -215,7 +215,7 @@ PUI89 welcomes partnerships that create practical value. They may be project-spe
 
 PUI89 has **exactly six active products**. [PUI89 Portfolio Source of Truth v1.3](docs/PUI89_PORTFOLIO_SOURCE_OF_TRUTH_V1.3.md) is the canonical record for the six active product names, repository links, bilingual website links, founder-approved requirements and evidence maturity labels. Shared AI Core is common infrastructure, not a seventh product. Flood and road-water awareness may remain advisory requirements within relevant mobility products; they are not a separate product.
 
-The source of truth also records the HOME 4–6 kg target / 10 kg maximum, NOMAD's suitcase-style four-wheel AI companion identity, and the Coconut rights → human labels → held-out CPU evaluation sequence.
+The source of truth also records the HOME 4–6 kg target / 10 kg maximum, NOMAD's compact dog-inspired four-wheel mobile-assistant identity with an integrated handle, and the Coconut rights → human labels → held-out CPU evaluation sequence.
 
 
 ---
@@ -331,7 +331,7 @@ The bilingual [Evidence & Progress pages](https://pui89.github.io/evidence.html)
 
 ### AI NOMAD proposed belongings capacity (5 December 2026)
 
-PUI89 AI NOMAD is being specified as a suitcase-style four-wheel AI companion with a lockable private belongings compartment. Current proposed targets: **6 kg primary empty robot target** (5 kg stretch; preferred practical range 6–7 kg), **3–4 kg recommended everyday belongings** (provisional), **5 kg maximum belongings payload**, and **11 kg derived maximum operating mass** at the 6 kg primary target. Proposed external envelope: **45–50 × 32–35 × 23–27 cm (H × W × D)**. These figures are not measured or validated. See the [NOMAD mass budget and load-safety specification](https://github.com/Pui89/AI-Mobile-Assistant-Robot/blob/docs/nomad-suitcase-payload-spec-20261205/docs/NOMAD_COMPACT_LAYOUT_AND_MASS_BUDGET.md).
+PUI89 AI NOMAD is specified as a compact dog-inspired four-wheel mobile assistant with an integrated handle, user-directed short-range mobility and human oversight. It is not a suitcase or travel-luggage product. Preliminary envelope: **600–680 mm H × 380–420 mm W × 250–300 mm D**, **3–4 kg recommended everyday belongings** (provisional), **5 kg maximum belongings payload**, and **11 kg derived maximum operating mass** at the 6 kg primary target. Proposed external envelope: **45–50 × 32–35 × 23–27 cm (H × W × D)**. These figures are not measured or validated. See the [NOMAD mass budget and load-safety specification](https://github.com/Pui89/AI-Mobile-Assistant-Robot/blob/docs/nomad-suitcase-payload-spec-20261205/docs/NOMAD_COMPACT_LAYOUT_AND_MASS_BUDGET.md).
 
 
 ## Coconut Harvest Selection — Four Maturity Stages & Mixed-Bunch Harvest
