@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="t d">
+<title id="t">PUI89 AI NOMAD camera and 360-degree perception layout</title>
+<desc id="d">Engineering concept diagram of a tall upright four-wheel mobile assistant. It shows four perimeter RGB cameras at front, rear, left and right, one forward depth camera, one lower ground camera, a top-mounted 360-degree LiDAR, proximity sensors, integrated handle, four wheels and low-mounted battery. Proposed layout only, not validated hardware.</desc>
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#132a42"/><stop offset="1" stop-color="#071421"/></linearGradient>
+ <linearGradient id="body" x2="1" y2="1"><stop stop-color="#38536f"/><stop offset=".48" stop-color="#172e47"/><stop offset="1" stop-color="#0a1929"/></linearGradient>
+ <linearGradient id="cyan" x2="1"><stop stop-color="#a5f7ff"/><stop offset="1" stop-color="#13b8e0"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="1200" height="800" rx="28" fill="url(#bg)"/>
+<text x="58" y="62" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="30" font-weight="800">PUI89 AI NOMAD</text>
+<text x="58" y="96" fill="#9edff0" font-family="Arial,sans-serif" font-size="17" letter-spacing="2">CAMERA &amp; 360° PERCEPTION ARCHITECTURE · CONCEPT</text>
+<path d="M600 125V700" stroke="#38536b" stroke-width="2" stroke-dasharray="7 9"/>
+<!-- Left: front elevation -->
+<text x="300" y="155" text-anchor="middle" fill="#83efff" font-family="Arial,sans-serif" font-size="20" font-weight="700">FRONT ELEVATION</text>
+<ellipse cx="300" cy="675" rx="130" ry="18" fill="#000" opacity=".35" filter="url(#shadow)"/>
+<path d="M253 248V202Q253 187 268 187H332Q347 187 347 202V248" fill="none" stroke="#829bb2" stroke-width="12" stroke-linecap="round"/>
+<rect x="281" y="162" width="38" height="26" rx="9" fill="#0a1b2b" stroke="#6c8ba5" stroke-width="3"/>
+<path d="M300 165V179" stroke="#70eaff" stroke-width="3"/>
+<rect x="176" y="246" width="248" height="380" rx="38" fill="url(#body)" stroke="#718ba5" stroke-width="4"/>
+<path d="M196 274H404V595H196Z" fill="none" stroke="#6b849b" stroke-opacity=".35" stroke-width="2"/>
+<rect x="235" y="286" width="130" height="12" rx="6" fill="url(#cyan)"/>
+<!-- front RGB and depth -->
+<rect x="229" y="324" width="144" height="60" rx="17" fill="#061522" stroke="#52738d" stroke-width="3"/>
+<circle cx="264" cy="354" r="15" fill="#07111d" stroke="url(#cyan)" stroke-width="5"/><circle cx="264" cy="354" r="5" fill="#d4fcff"/>
+<circle cx="338" cy="354" r="15" fill="#07111d" stroke="#83efff" stroke-width="4"/><circle cx="338" cy="354" r="5" fill="#d4fcff"/>
+<text x="300" y="410" text-anchor="middle" fill="#a9bfd1" font-family="Arial,sans-serif" font-size="13">STATUS / DISPLAY</text>
+<rect x="241" y="432" width="118" height="70" rx="12" fill="#0b1c2c" stroke="#385a75" stroke-width="2"/>
+<path d="M258 451H342M258 464H342M258 477H320" stroke="#3d607a" stroke-width="3"/>
+<rect x="270" y="530" width="60" height="35" rx="8" fill="#061522" stroke="#61e6f7" stroke-width="3"/>
+<circle cx="300" cy="547" r="9" fill="#9cf7ff"/>
+<rect x="142" y="330" width="28" height="42" rx="9" fill="#091725" stroke="#4e6e88" stroke-width="3"/>
+<rect x="430" y="330" width="28" height="42" rx="9" fill="#091725" stroke="#4e6e88" stroke-width="3"/>
+<!-- wheels -->
+<g fill="#07111d" stroke="#7790a7" stroke-width="4"><rect x="184" y="610" width="54" height="72" rx="17"/><rect x="362" y="610" width="54" height="72" rx="17"/></g>
+<g fill="#18344d" stroke="#63e4f5" stroke-width="3"><circle cx="211" cy="646" r="12"/><circle cx="389" cy="646" r="12"/></g>
+<!-- callout lines left -->
+<g fill="none" stroke="#48d8f1" stroke-width="2.5"><path d="M300 174L90 174L90 205"/><path d="M264 354L82 354L82 390"/><path d="M338 354L510 354L510 388"/><path d="M300 547L93 547L93 576"/></g>
+<g fill="#83efff" font-family="Arial,sans-serif" font-size="14" font-weight="700">
+<text x="58" y="225">360° LiDAR</text><text x="58" y="408">FRONT RGB</text><text x="510" y="408" text-anchor="end">FRONT DEPTH</text><text x="58" y="598">GROUND CAMERA</text>
+</g>
+<!-- Right: top-down coverage -->
+<text x="900" y="155" text-anchor="middle" fill="#83efff" font-family="Arial,sans-serif" font-size="20" font-weight="700">360° CAMERA COVERAGE · TOP VIEW</text>
+<circle cx="900" cy="405" r="190" fill="#0b2032" stroke="#2f526d" stroke-width="2" stroke-dasharray="8 8"/>
+<path d="M900 405L900 200A205 205 0 0 1 1105 405Z" fill="#19bde0" opacity=".10"/>
+<path d="M900 405L1105 405A205 205 0 0 1 900 610Z" fill="#19bde0" opacity=".10"/>
+<path d="M900 405L900 610A205 205 0 0 1 695 405Z" fill="#19bde0" opacity=".10"/>
+<path d="M900 405L695 405A205 205 0 0 1 900 200Z" fill="#19bde0" opacity=".10"/>
+<rect x="843" y="310" width="114" height="190" rx="25" fill="url(#body)" stroke="#7791a8" stroke-width="3"/>
+<rect x="877" y="291" width="46" height="18" rx="6" fill="#0b1928" stroke="#5e7e98" stroke-width="2"/>
+<g fill="#07111d" stroke="#83efff" stroke-width="4">
+<circle cx="900" cy="286" r="13"/><circle cx="900" cy="524" r="13"/><circle cx="826" cy="405" r="13"/><circle cx="974" cy="405" r="13"/>
+</g>
+<g fill="#d4fcff"><circle cx="900" cy="286" r="4"/><circle cx="900" cy="524" r="4"/><circle cx="826" cy="405" r="4"/><circle cx="974" cy="405" r="4"/></g>
+<g fill="#83efff" font-family="Arial,sans-serif" font-size="14" font-weight="700">
+<text x="900" y="245" text-anchor="middle">FRONT RGB</text>
+<text x="900" y="565" text-anchor="middle">REAR RGB</text>
+<text x="760" y="390" text-anchor="middle">LEFT RGB</text>
+<text x="1040" y="390" text-anchor="middle">RIGHT RGB</text>
+</g>
+<path d="M900 205V180M900 605V630M690 405H665M1110 405H1135" stroke="#83efff" stroke-width="2"/>
+<text x="900" y="674" text-anchor="middle" fill="#c2d3e2" font-family="Arial,sans-serif" font-size="15">Four perimeter RGB views for overlapping awareness</text>
+<!-- legend -->
+<rect x="58" y="715" width="1084" height="55" rx="14" fill="#10263b" stroke="#35536d"/>
+<text x="82" y="749" fill="#eaf6ff" font-family="Arial,sans-serif" font-size="16" font-weight="700">PROPOSED SENSOR SET:</text>
+<text x="300" y="749" fill="#b8cddd" font-family="Arial,sans-serif" font-size="15">4 RGB + 1 Depth + 1 Ground Camera · 360° LiDAR · proximity sensors · IMU · wheel encoders</text>
+<text x="600" y="695" text-anchor="middle" fill="#8fa8bd" font-family="Arial,sans-serif" font-size="13">Illustrative layout only — positions, fields of view and integration require engineering validation.</text>
+</svg>
