@@ -64,7 +64,7 @@ The bilingual product pages now describe each product's sensory perception, unde
 
 ## Product operating coverage standard
 
-The bilingual [PUI89 Product Operating Coverage Standard v1.0](docs/PUI89_PRODUCT_OPERATING_COVERAGE_STANDARD_V1.0.md) defines the correct per-unit allocation and measurement method for all six active products. It sets AI HOME at one robot and one charging dock per floor; defines Coconut Harvest AI by assigned plantation work, AI NOMAD by supervised owner-following four-wheel assistance and a proposed 5 kg belongings payload, and each vehicle AI system by one vehicle and its approved routes. Unsupported numerical coverage figures are explicitly withdrawn; public capacity claims require product-specific test evidence. The standard is a proposed requirement, not proof of physical performance.
+The bilingual [PUI89 Product Operating Coverage Standard v1.0](docs/PUI89_PRODUCT_OPERATING_COVERAGE_STANDARD_V1.0.md) defines the per-unit allocation and measurement method for all six active products. It sets AI HOME at one robot and one charging dock per floor; defines Coconut Harvest AI by assigned plantation work, AI NOMAD by supervised user-directed four-wheel assistance, and each vehicle AI system by one vehicle and its approved routes. NOMAD payload, storage volume and owner-following behaviour remain TBD until specified and tested. Unsupported numerical coverage figures are withdrawn; public capacity claims require product-specific evidence. The standard is a proposed requirement, not proof of physical performance.
 
 ## Portfolio documentation alignment
 
