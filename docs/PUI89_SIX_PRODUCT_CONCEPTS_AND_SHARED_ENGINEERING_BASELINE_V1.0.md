@@ -17,7 +17,7 @@ Preliminary dimensions are engineering targets only. Concept illustrations do no
 | 01 | Coconut Harvest AI | Agriculture robotics | 2,400–2,800 × 1,350–1,600 × 1,650–1,950 mm (L × W × H; boom stowed) | Coconut maturity assessment and safety-constrained harvesting workflow |
 | 02 | PUI89 Sentinel | Quadruped inspection robotics | 850–1,000 × 450–550 × 550–700 mm (L × W × H; neutral standing) | Supervised all-terrain inspection and traceable evidence capture |
 | 03 | PUI89 AI HOME | Indoor home safety | 250–280 × 300–330 × 300–350 mm (W × D × H) | Indoor condition awareness, change detection and privacy |
-| 04 | PUI89 AI NOMAD | Mobile assistance robotics | 600–680 × 380–420 × 250–300 mm (H × W × D; upright) | Compact dog-inspired four-wheel assistant with integrated handle and human oversight |
+| 04 | PUI89 AI NOMAD | Mobile assistance robotics | 600–680 × 380–420 × 250–300 mm (H × W × D; upright) | Compact dog-inspired four-wheel mobile assistant with integrated handle, user-directed mobility and human oversight |
 | 05 | PUI89 AI Global SUV | Intelligent mobility | 4,800–4,950 × 1,900–1,980 × 1,750–1,850 mm (L × W × H; mirrors excluded) | HEV-first medium SUV with road-risk awareness and driver support |
 | 06 | PUI89 AI Step-Through Scooter | Two-wheel mobility | 1,950–2,050 × 700–760 × 1,150–1,250 mm (L × handlebar W × H) | Continuous floorboard ergonomics and rider road-context alerts |
 
@@ -35,7 +35,7 @@ A proposed quadruped all-terrain inspection robot for supervised industrial and 
 An indoor AI assistant concept for home-condition awareness, environment change detection and timely alerts. The design emphasizes privacy-conscious local processing, offline-first operation and confidence-aware alerting.
 
 ### 04 — PUI89 AI NOMAD
-A compact dog-inspired four-wheel mobile assistant with an integrated handle. It is user-directed and intended for supervised short-range mobility and local obstacle awareness. It is distinct from AI HOME and the quadruped Sentinel; it is not a suitcase or travel-luggage product. The preliminary upright envelope is 600–680 mm H × 380–420 mm W × 250–300 mm D.
+A compact, upright dog-inspired four-wheel mobile assistant with an integrated handle. It is user-directed and intended for supervised short-range mobility, obstacle awareness and personal assistance. It is distinct from AI HOME and the quadruped Sentinel; it is not travel luggage. Preliminary target envelope: 600–680 mm H × 380–420 mm W × 250–300 mm D. Storage volume, empty mass and exact camera/sensor counts remain TBD. These are unvalidated design targets.
 
 ### 05 — PUI89 AI Global SUV
 A medium-size five-door SUV concept with an HEV-first powertrain direction and AI-assisted road awareness and driver support. The AI scope is advisory; the driver retains control. No autonomous vehicle control or certified vehicle performance is claimed.
