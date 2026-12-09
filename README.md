@@ -1,6 +1,10 @@
 # PUI89 — Independent Industrial AI Initiative
 
-[English](README.md) · [ภาษาไทย](README.th.md)
+## Public product portfolio
+
+Browse the [six-product portfolio](products.html) for concise product summaries, key capabilities, preliminary target dimensions and explicit concept/evidence status. Read the [website content and evidence standard](docs/PUI89_WEBSITE_CONTENT_AND_EVIDENCE_STANDARD_V1.0.md) and the [six-product engineering baseline](docs/PUI89_SIX_PRODUCT_CONCEPTS_AND_SHARED_ENGINEERING_BASELINE_V1.0.md). Shared AI Core is common infrastructure, not a seventh product.
+
+[English](README.md) · [ภาษาไทย](README.th.md) · [Products](products.html) · [ผลิตภัณฑ์](products-th.html)
 
 **Founder-led. Independently developed in Thailand. Built progressively for the real world.**
 
@@ -9,6 +13,10 @@ PUI89 is an independent, software-first Industrial AI initiative led by its foun
 PUI89 is open to partnerships and collaboration with technology companies, hardware manufacturers, relevant startups and experienced professionals. It welcomes suitable hardware support, including equipment, components, technical resources and access to platforms for evaluation. Partnerships may be project-specific or ongoing, with clear scope and agreed responsibilities.
 
 PUI89 follows one central principle: **make system behaviour, evidence, uncertainty, limitations, and safety boundaries inspectable.** Project concepts, implemented software, automated test results, simulations, and validated real-world capabilities are described separately.
+
+## Shared engineering baseline
+
+All six product concepts currently remain at the concept, software-architecture and engineering-requirements stages. They share an Offline-First & Evidence-Led Engineering foundation through the Shared AI Core. Human-in-the-loop controls, conservative safe states, and clear non-goals apply across the portfolio. See [Six Product Concepts & Shared Engineering Baseline v1.0](docs/PUI89_SIX_PRODUCT_CONCEPTS_AND_SHARED_ENGINEERING_BASELINE_V1.0.md).
 
 ## Product philosophy
 
@@ -86,7 +94,7 @@ Each project has its own repository, requirements, risks, and validation gates. 
 | **Coconut Harvest AI** | Coconut maturity assessment and a proposed robotic harvesting workflow | [Repository](https://github.com/Pui89/Coconut-Harvest-AI) | [EN](https://pui89.github.io/coconut.html) · [TH](https://pui89.github.io/coconut-th.html) |
 | **PUI89 Sentinel — All-Terrain Inspection Robot Dog** | Human-supervised four-legged inspection and traceable evidence capture in authorised environments | [Repository](https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot) | [EN](https://pui89.github.io/sentinel.html) · [TH](https://pui89.github.io/sentinel-th.html) |
 | **PUI89 AI HOME** | Indoor home-condition awareness and evidence-led assistance | [Repository](https://github.com/Pui89/AI-Home-Safety-Robot) | [EN](https://pui89.github.io/home.html) · [TH](https://pui89.github.io/home-th.html) |
-| **PUI89 AI NOMAD — AI Suitcase Companion & Personal-Safety Robot** | Premium upright suitcase-style body, lockable private compartment, onboard cameras/AI and four powered wheels; proposed envelope 45–50 cm H × 32–35 cm W × 23–27 cm D; 6 kg primary empty target (5 kg stretch; preferred practical range 6–7 kg) + 5 kg maximum belongings payload = 11 kg derived operating mass. All unvalidated design targets. | [Repository](https://github.com/Pui89/AI-Mobile-Assistant-Robot) | [EN](https://pui89.github.io/nomad.html) · [TH](https://pui89.github.io/nomad-th.html) |
+| **PUI89 AI NOMAD — Four-Wheel Mobile Assistant Robot** | Compact dog-inspired four-wheel mobile assistant with integrated handle, user-directed short-range mobility and human oversight; preliminary envelope 600–680 H × 380–420 W × 250–300 D mm. Not a suitcase or travel-luggage product; all dimensions are unvalidated targets. | [Repository](https://github.com/Pui89/AI-Mobile-Assistant-Robot) | [EN](https://pui89.github.io/nomad.html) · [TH](https://pui89.github.io/nomad-th.html) |
 | **PUI89 AI Global SUV** | Medium-size global SUV concept; HEV-first evaluation with powertrain-neutral AI software | [Repository](https://github.com/Pui89/PUI89-AI-Global-SUV) | [EN](https://pui89.github.io/ai-global-suv.html) · [TH](https://pui89.github.io/ai-global-suv-th.html) |
 | **PUI89 AI Step-Through Scooter** | Rider-centred mobility intelligence and road-awareness research | [Repository](https://github.com/Pui89/AI-Step-Through-Scooter) | [EN](https://pui89.github.io/ai-robot-motorcycle.html) · [TH](https://pui89.github.io/ai-robot-motorcycle-th.html) |
 
@@ -211,7 +219,7 @@ PUI89 welcomes partnerships that create practical value. They may be project-spe
 
 PUI89 has **exactly six active products**. [PUI89 Portfolio Source of Truth v1.3](docs/PUI89_PORTFOLIO_SOURCE_OF_TRUTH_V1.3.md) is the canonical record for the six active product names, repository links, bilingual website links, founder-approved requirements and evidence maturity labels. Shared AI Core is common infrastructure, not a seventh product. Flood and road-water awareness may remain advisory requirements within relevant mobility products; they are not a separate product.
 
-The source of truth also records the HOME 4–6 kg target / 10 kg maximum, NOMAD's suitcase-style four-wheel AI companion identity, and the Coconut rights → human labels → held-out CPU evaluation sequence.
+The source of truth also records the HOME 4–6 kg target / 10 kg maximum, NOMAD's compact dog-inspired four-wheel mobile-assistant identity with an integrated handle, and the Coconut rights → human labels → held-out CPU evaluation sequence.
 
 
 ---
@@ -327,7 +335,7 @@ The bilingual [Evidence & Progress pages](https://pui89.github.io/evidence.html)
 
 ### AI NOMAD proposed belongings capacity (5 December 2026)
 
-PUI89 AI NOMAD is being specified as a suitcase-style four-wheel AI companion with a lockable private belongings compartment. Current proposed targets: **6 kg primary empty robot target** (5 kg stretch; preferred practical range 6–7 kg), **3–4 kg recommended everyday belongings** (provisional), **5 kg maximum belongings payload**, and **11 kg derived maximum operating mass** at the 6 kg primary target. Proposed external envelope: **45–50 × 32–35 × 23–27 cm (H × W × D)**. These figures are not measured or validated. See the [NOMAD mass budget and load-safety specification](https://github.com/Pui89/AI-Mobile-Assistant-Robot/blob/docs/nomad-suitcase-payload-spec-20261205/docs/NOMAD_COMPACT_LAYOUT_AND_MASS_BUDGET.md).
+PUI89 AI NOMAD is a compact dog-inspired four-wheel mobile assistant with an integrated handle, user-directed short-range mobility and continuous human oversight. It is distinct from AI HOME and Sentinel and is not a suitcase or travel-luggage product. Preliminary envelope: **600–680 mm H × 380–420 mm W × 250–300 mm D**. These dimensions are unvalidated engineering targets; payload, mass, runtime, speed and operating-surface limits remain to be specified and verified for this revised product definition.
 
 
 ## Coconut Harvest Selection — Four Maturity Stages & Mixed-Bunch Harvest
