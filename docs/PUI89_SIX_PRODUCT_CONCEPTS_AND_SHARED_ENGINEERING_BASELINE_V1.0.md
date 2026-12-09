@@ -109,3 +109,11 @@ products/
 ## 8. Release and claims control
 
 This baseline documents product concepts and engineering requirements. It does not approve hardware procurement, supplier selection, production, deployment, certification or public performance claims. Each product must maintain its own requirements traceability, risk analysis, test evidence and validation boundary. The Shared AI Core is common infrastructure, not a seventh product.
+
+
+## 9. Public portfolio presentation
+
+- English product overview: [products.html](../products.html)
+- Thai product overview: [products-th.html](../products-th.html)
+- Website content and evidence consistency standard: [PUI89_WEBSITE_CONTENT_AND_EVIDENCE_STANDARD_V1.0.md](PUI89_WEBSITE_CONTENT_AND_EVIDENCE_STANDARD_V1.0.md)
+- The overview pages show all six product summaries, differentiating capabilities, preliminary dimensions and concept/evidence notices. Detailed technical content remains on the existing individual project pages.
