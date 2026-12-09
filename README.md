@@ -331,7 +331,7 @@ The bilingual [Evidence & Progress pages](https://pui89.github.io/evidence.html)
 
 ### AI NOMAD proposed belongings capacity (5 December 2026)
 
-PUI89 AI NOMAD is specified as a compact dog-inspired four-wheel mobile assistant with an integrated handle, user-directed short-range mobility and human oversight. It is not a suitcase or travel-luggage product. Preliminary envelope: **600–680 mm H × 380–420 mm W × 250–300 mm D**, **3–4 kg recommended everyday belongings** (provisional), **5 kg maximum belongings payload**, and **11 kg derived maximum operating mass** at the 6 kg primary target. Proposed external envelope: **45–50 × 32–35 × 23–27 cm (H × W × D)**. These figures are not measured or validated. See the [NOMAD mass budget and load-safety specification](https://github.com/Pui89/AI-Mobile-Assistant-Robot/blob/docs/nomad-suitcase-payload-spec-20261205/docs/NOMAD_COMPACT_LAYOUT_AND_MASS_BUDGET.md).
+PUI89 AI NOMAD is a compact dog-inspired four-wheel mobile assistant with an integrated handle, user-directed short-range mobility and continuous human oversight. It is distinct from AI HOME and Sentinel and is not a suitcase or travel-luggage product. Preliminary envelope: **600–680 mm H × 380–420 mm W × 250–300 mm D**. These dimensions are unvalidated engineering targets; payload, mass, runtime, speed and operating-surface limits remain to be specified and verified for this revised product definition.
 
 
 ## Coconut Harvest Selection — Four Maturity Stages & Mixed-Bunch Harvest
