@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">PUI89 AI NOMAD four-wheel mobile assistant concept</title>
+<desc id="desc">Premium upright compact four-wheel mobile assistant robot with integrated human-recovery handle, dog-inspired friendly industrial design, deep navy body and electric cyan accents. Front and side sensor windows, four wheels, and visible camera privacy indicator. Concept illustration, not a built product.</desc>
+<defs>
+<linearGradient id="bg" x2="0" y2="1"><stop stop-color="#132b43"/><stop offset="1" stop-color="#07111f"/></linearGradient>
+<linearGradient id="shell" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#405a73"/><stop offset=".38" stop-color="#203950"/><stop offset="1" stop-color="#0a1b2b"/></linearGradient>
+<linearGradient id="cyan" x2="1" y2="1"><stop stop-color="#b9f7ff"/><stop offset="1" stop-color="#20b9df"/></linearGradient>
+<radialGradient id="lens"><stop stop-color="#d9fbff"/><stop offset=".25" stop-color="#4ee4ff"/><stop offset=".6" stop-color="#0c3851"/><stop offset="1" stop-color="#061421"/></radialGradient>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="820" rx="28" fill="url(#bg)"/><circle cx="540" cy="360" r="310" fill="#1a5770" opacity=".13"/>
+<text x="62" y="64" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="31" font-weight="800" letter-spacing="1">PUI89 AI NOMAD</text>
+<text x="64" y="98" fill="#8cecff" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3">FOUR-WHEEL MOBILE ASSISTANT · CONCEPT STUDY</text>
+<ellipse cx="520" cy="715" rx="260" ry="35" fill="#000" opacity=".45" filter="url(#shadow)"/>
+<g fill="#06111c" stroke="#617f98" stroke-width="8"><rect x="315" y="565" width="72" height="142" rx="30"/><rect x="656" y="565" width="72" height="142" rx="30"/></g>
+<g fill="#18374f" stroke="#44d9f5" stroke-width="4"><circle cx="351" cy="635" r="17"/><circle cx="692" cy="635" r="17"/></g>
+<path d="M350 240Q350 204 389 190L633 190Q678 194 690 238L714 553Q717 590 681 607L376 607Q336 590 339 550Z" fill="url(#shell)" stroke="#8ba5ba" stroke-width="5"/>
+<path d="M372 254Q372 222 405 218L627 218Q658 222 665 254L685 538Q688 566 659 579L394 579Q366 565 368 536Z" fill="none" stroke="#9ab0c2" stroke-opacity=".3" stroke-width="3"/>
+<path d="M350 286Q292 275 280 318Q272 351 311 374L350 365Z" fill="#1b354d" stroke="#718ca4" stroke-width="4"/><path d="M690 286Q748 275 760 318Q768 351 729 374L690 365Z" fill="#1b354d" stroke="#718ca4" stroke-width="4"/>
+<path d="M300 326Q317 338 339 340M740 326Q723 338 701 340" fill="none" stroke="#42d9ff" stroke-width="4" stroke-linecap="round"/>
+<path d="M440 191V151Q440 130 462 130H579Q601 130 601 151V191" fill="none" stroke="#9eb3c5" stroke-width="13" stroke-linecap="round"/><path d="M450 151H591" stroke="#d1e0eb" stroke-width="5" stroke-linecap="round"/><rect x="472" y="177" width="96" height="23" rx="9" fill="#0b1b2a" stroke="#718ca4" stroke-width="3"/>
+<rect x="414" y="268" width="212" height="106" rx="34" fill="#061522" stroke="#7794ad" stroke-width="4"/><path d="M435 288H605" stroke="#29465f" stroke-width="3"/>
+<circle cx="472" cy="320" r="25" fill="url(#lens)" stroke="#6ce8ff" stroke-width="4"/><circle cx="568" cy="320" r="25" fill="url(#lens)" stroke="#6ce8ff" stroke-width="4"/><circle cx="472" cy="320" r="7" fill="#f0fdff"/><circle cx="568" cy="320" r="7" fill="#f0fdff"/>
+<rect x="504" y="353" width="33" height="5" rx="2" fill="#f0c66c"/><text x="520" y="397" text-anchor="middle" fill="#b8cddd" font-family="Arial,sans-serif" font-size="13">CAMERA STATUS + PRIVACY SHUTTER</text>
+<rect x="476" y="425" width="88" height="48" rx="16" fill="#071725" stroke="#48d9f5" stroke-width="3"/><circle cx="502" cy="449" r="10" fill="url(#lens)"/><circle cx="538" cy="449" r="10" fill="url(#lens)"/>
+<path d="M435 502Q520 530 605 502" fill="none" stroke="#42d9ff" stroke-width="5" opacity=".8"/><rect x="477" y="526" width="86" height="24" rx="12" fill="#102b42" stroke="#42d9ff" stroke-width="2"/><text x="520" y="543" text-anchor="middle" fill="#b8f5ff" font-family="Arial,sans-serif" font-size="11" font-weight="700">PUI89</text>
+<g fill="#050d16" stroke="#91a8bc" stroke-width="8"><rect x="355" y="570" width="68" height="148" rx="29"/><rect x="617" y="570" width="68" height="148" rx="29"/></g><g fill="#17374f" stroke="#42d9ff" stroke-width="4"><circle cx="389" cy="643" r="18"/><circle cx="651" cy="643" r="18"/></g><g fill="#83efff"><circle cx="389" cy="643" r="5"/><circle cx="651" cy="643" r="5"/></g>
+<rect x="497" y="185" width="46" height="15" rx="7" fill="#061522" stroke="#8cecff" stroke-width="2"/><path d="M520 184V154" stroke="#42d9ff" stroke-width="2" stroke-dasharray="4 4"/>
+<g fill="none" stroke="#42d9ff" stroke-width="2.5"><path d="M600 320H830V258H875"/><path d="M560 449H830V450H875"/><path d="M545 190H830V170H875"/><path d="M680 630H830V630H875"/></g>
+<g fill="#83efff" font-family="Arial,sans-serif"><text x="890" y="247" font-size="18" font-weight="700">FRONT RGB CAMERAS</text><text x="890" y="272" font-size="14" fill="#b8cddd">Wide scene awareness</text><text x="890" y="439" font-size="18" font-weight="700">DEPTH / NEAR-FIELD</text><text x="890" y="464" font-size="14" fill="#b8cddd">Obstacle and ground sensing</text><text x="890" y="159" font-size="18" font-weight="700">360° LiDAR POD</text><text x="890" y="184" font-size="14" fill="#b8cddd">Proposed, subject to validation</text><text x="890" y="619" font-size="18" font-weight="700">FOUR-WHEEL DRIVE BASE</text><text x="890" y="644" font-size="14" fill="#b8cddd">Compact, serviceable wheel modules</text></g>
+<rect x="65" y="754" width="1070" height="42" rx="12" fill="#10263b" stroke="#35536d"/><text x="86" y="781" fill="#eaf6ff" font-family="Arial,sans-serif" font-size="14" font-weight="700">CONCEPT ONLY</text><text x="220" y="781" fill="#b8cddd" font-family="Arial,sans-serif" font-size="14">600–680 mm target height · 380–420 mm width · 250–300 mm depth · not a built or validated product</text>
+</svg>
