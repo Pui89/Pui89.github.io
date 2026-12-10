@@ -42,6 +42,22 @@ jobs:
           grep -Fq 'https://pui89.github.io/command-centre.html' sitemap.xml
           grep -Fq 'https://pui89.github.io/command-centre-th.html' sitemap.xml
           python3 -m py_compile tools/pui89_command_centre.py
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          for page in ("index.html", "th.html"):
+              html = Path(page).read_text(encoding="utf-8")
+              assert html.count('id="research-topics"') == 1, f"{page}: research section must appear exactly once"
+              section = html.split('id="research-topics"', 1)[1].split('</section>', 1)[0]
+              codes = re.findall(r"\b(?:C01|C02|S01|S02|H01|H02|N01|N02|V01|V02|M01|M02)\s+—", section)
+              assert len(codes) == 12 and len(set(codes)) == 12, f"{page}: expected all 12 unique research topics, found {len(codes)}"
+              assert section.count('<article class="pui89-project-card">') == 6, f"{page}: expected six product topic cards"
+              assert "Shared AI Core" in section, f"{page}: Shared AI Core boundary statement missing"
+          english = Path("index.html").read_text(encoding="utf-8")
+          assert 'href="#research-topics">12 Research Topics</a>' in english, "English homepage research shortcut missing"
+          assert "upright suitcase-form mobile assistant" in english, "English homepage NOMAD suitcase identity missing"
+          print("Bilingual homepage research visibility and product identity: PASS")
+          PY
           python3 -c "import ast; p=ast.parse(open('tools/pui89_command_centre.py', encoding='utf-8').read()); n=next(x for x in p.body if isinstance(x, ast.Assign) and any(isinstance(t, ast.Name) and t.id == 'PROJECTS' for t in x.targets)); assert len(ast.literal_eval(n.value)) == 6, 'Expected exactly six active products'; print('Six-product registry: PASS')"
           while IFS='|' read -r english_page thai_page; do
             grep -Fq "href=\"$english_page\"" index.html || { echo "Missing project landing-page link on English homepage: $english_page"; exit 1; }
