@@ -1,25 +1,121 @@
-/* PUI89 site-wide readability standard — typography/accessibility only; page layouts and content remain page-owned. */
-:root{--pui89-reading-body:clamp(16px,1.05vw,18px);--pui89-reading-line:1.76;--pui89-reading-ink:var(--pui89-ink,var(--pui-text,#f3f7ff))}
-html{scroll-padding-top:5rem}
-body{font-size:var(--pui89-reading-body);line-height:var(--pui89-reading-line);text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
-html[lang="th"] body,body:lang(th){font-family:Tahoma,"Noto Sans Thai",system-ui,sans-serif;line-height:1.86}
-h1,h2,h3,h4,h5,h6{color:var(--pui89-reading-ink);text-wrap:balance;overflow-wrap:break-word}
-h1{font-size:clamp(2.25rem,5.4vw,4.15rem);line-height:1.12;letter-spacing:-.03em}
-h2{font-size:clamp(1.7rem,3.5vw,2.45rem);line-height:1.25}
-h3{font-size:clamp(1.22rem,2.1vw,1.62rem);line-height:1.35}
-h4{font-size:clamp(1.08rem,1.5vw,1.25rem);line-height:1.4}
-p,li,dd,dt,td,th,blockquote,figcaption,summary,label{font-size:1rem;line-height:1.76}
-html[lang="th"] :is(p,li,dd,dt,td,th,blockquote,figcaption,summary,label){line-height:1.86}
-main p{max-width:82ch}
-main :is(.lead,.intro,.description,.section-intro){font-size:1.08rem;line-height:1.8;max-width:76ch}
-nav :is(a,button,summary){font-size:.92rem;line-height:1.45}
-button,.btn,[role="button"]{min-height:42px}
-input,select,textarea{font:inherit;line-height:1.5}
-small,.small,.hint,.footnote,.caption{font-size:.86rem;line-height:1.6}
-.eyebrow,.kicker,.num,.tag,.badge,.status,.meta,.label{font-size:max(.8rem,.86em);line-height:1.45}
-table{max-width:100%}th,td{padding:.7rem .8rem;vertical-align:top}
-a{text-underline-offset:.18em;text-decoration-thickness:.07em}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--pui89-cyan,#42d9ff);outline-offset:3px}
-.pui89-language-switch,.language-switch,.pui89-language-switch a,.pui89-language-switch span,.language-switch a{font-size:.9rem;line-height:1.4}
-@media(max-width:760px){body{font-size:16px;line-height:1.72}html[lang="th"] body{line-height:1.82}h1{font-size:clamp(2rem,9vw,3.15rem);line-height:1.15}h2{font-size:clamp(1.55rem,6vw,2.05rem)}h3{font-size:1.22rem}main p{max-width:none}nav :is(a,button,summary){font-size:.9rem}th,td{padding:.62rem .68rem}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+/* PUI89 LIGHT CORPORATE DESIGN SYSTEM
+   Shared visual layer for the public website. Keeps page content and layout semantics intact. */
+:root{
+  color-scheme:light;
+  --pui89-bg:#f4f7fb;
+  --pui89-surface:#ffffff;
+  --pui89-surface-soft:#f7f9fc;
+  --pui89-ink:#17263b;
+  --pui89-muted:#53657b;
+  --pui89-line:#dce4ee;
+  --pui89-navy:#102b4e;
+  --pui89-cyan:#087eaa;
+  --pui89-cyan-soft:#e6f5fa;
+  --pui89-shadow:0 12px 32px rgba(24,48,78,.08);
+  --pui89-reading-ink:#17263b;
+}
+html{background:var(--pui89-bg)!important;color-scheme:light;scroll-behavior:smooth}
+body{
+  background:var(--pui89-bg)!important;color:var(--pui89-ink)!important;
+  font-family:Inter,"Segoe UI",Roboto,Arial,Tahoma,"Noto Sans Thai",sans-serif!important;
+  font-size:clamp(16px,1.02vw,18px)!important;line-height:1.72!important;
+  text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;
+}
+html[lang="th"] body,body:lang(th){font-family:Tahoma,"Noto Sans Thai","Leelawadee UI",system-ui,sans-serif!important;line-height:1.86!important}
+body :is(p,li,dd,dt,td,th,label,summary,blockquote){color:inherit}
+body :is(.muted,.lead,.intro,.desc,.description,.section-intro,.hint,.caption,.small){color:var(--pui89-muted)!important}
+h1,h2,h3,h4,h5,h6{color:var(--pui89-ink)!important;text-wrap:balance}
+h1{font-size:clamp(2.35rem,5.2vw,4.25rem)!important;line-height:1.1!important;letter-spacing:-.035em}
+h2{font-size:clamp(1.7rem,3.3vw,2.55rem)!important;line-height:1.2!important;letter-spacing:-.02em}
+h3{font-size:clamp(1.22rem,2vw,1.6rem)!important;line-height:1.32!important}
+p,li,td,th{line-height:1.76}
+a{color:#087eaa;text-underline-offset:.2em;text-decoration-thickness:.07em}
+a:hover{color:#075b7c}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #159bc5!important;outline-offset:3px!important}
+header.wrap.nav,header.nav,header.top,body>header,header.wrap{
+  color:var(--pui89-ink)!important;background:rgba(255,255,255,.96)!important;
+  border-bottom:1px solid var(--pui89-line)!important;box-shadow:0 4px 18px rgba(24,48,78,.045);
+  backdrop-filter:blur(14px);
+}
+header :is(a,.brand),.brand{color:var(--pui89-navy)!important}
+header nav a,.navlinks a,.nav a{color:#344a64!important;text-decoration:none}
+header nav a:hover,.navlinks a:hover,.nav a:hover{color:var(--pui89-cyan)!important}
+.pui89-language-switch,.language-switch{
+  background:#f0f5fa!important;border:1px solid #d6e1ec!important;box-shadow:none!important;
+}
+.pui89-language-switch a,.language-switch a,.pui89-language-switch span,.language-switch span{color:#344a64!important}
+.pui89-language-switch .is-current,.language-switch a[aria-current="page"]{
+  color:#fff!important;background:var(--pui89-navy)!important;border-radius:999px;
+}
+.hero{
+  color:var(--pui89-ink)!important;
+  background:linear-gradient(135deg,#fff 0%,#f7fbff 62%,#eaf5fa 100%)!important;
+  border:1px solid var(--pui89-line)!important;border-radius:24px!important;
+  box-shadow:var(--pui89-shadow);padding:clamp(28px,5vw,64px)!important;margin:clamp(20px,3vw,36px) auto!important;
+}
+.hero :is(p,.lead,.intro){color:var(--pui89-muted)!important}
+.hero .eyebrow,.eyebrow,.kicker{color:#087eaa!important}
+.hero-visual,.hero-image,.hero-media{border-radius:18px;overflow:hidden}
+.hero-visual img,.hero-image img,.hero-media img{display:block;width:100%;height:auto;object-fit:contain}
+.pui89-brand-lockup img{max-width:min(100%,390px);height:auto;filter:drop-shadow(0 5px 12px rgba(16,43,78,.08))}
+.btn,.button,button,.pui89-explore-button,.detail,[role="button"]{
+  border-radius:10px!important;transition:background-color .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease;
+}
+.btn.primary,.button.primary,.pui89-explore-button{
+  background:var(--pui89-navy)!important;color:#fff!important;border:1px solid var(--pui89-navy)!important;
+  box-shadow:0 5px 14px rgba(16,43,78,.14);
+}
+.btn.secondary,.button.secondary{background:#fff!important;color:var(--pui89-navy)!important;border:1px solid #cbd8e6!important}
+.btn:hover,.button:hover,.pui89-explore-button:hover{transform:translateY(-1px);box-shadow:0 8px 18px rgba(16,43,78,.12)}
+.notice,.pui89-transparency-note{
+  color:#27425e!important;background:#edf5fb!important;border:1px solid #cbddea!important;
+  border-left:4px solid #168bb5!important;border-radius:12px!important;
+}
+.notice :is(strong,b){color:#183c5d!important}
+.trust-strip,.pui89-quick-explore{
+  background:#fff!important;color:var(--pui89-ink)!important;border:1px solid var(--pui89-line)!important;
+  border-radius:16px!important;box-shadow:0 6px 20px rgba(24,48,78,.045);
+}
+.trust-strip :is(strong,small,span){color:inherit}
+.pui89-quick-explore a{color:#244562!important;background:#f4f8fc!important;border:1px solid #dce5ef!important;border-radius:9px;padding:9px 13px;text-decoration:none}
+.pui89-quick-explore a:hover{background:var(--pui89-cyan-soft)!important;border-color:#9ccfdf!important}
+.pui89-identity,.pui89-progress-compact,.foundation,.section-card{
+  background:#fff!important;color:var(--pui89-ink)!important;border:1px solid var(--pui89-line)!important;
+  border-radius:20px!important;box-shadow:var(--pui89-shadow);padding:clamp(22px,3.5vw,40px)!important;
+}
+.pui89-core-card,.pui89-project-card,.card,.panel,.level,.rule,.step,.pui89-progress-card{
+  color:var(--pui89-ink)!important;background:#fff!important;border:1px solid var(--pui89-line)!important;
+  border-radius:16px!important;box-shadow:0 8px 24px rgba(24,48,78,.065)!important;
+}
+.pui89-project-card,.card{overflow:hidden}
+.pui89-project-card:hover,.card:hover{box-shadow:0 14px 34px rgba(24,48,78,.11)!important;transform:translateY(-2px)}
+.pui89-project-content,.card .content{background:#fff!important;color:var(--pui89-ink)!important}
+.pui89-project-domain,.pui89-project-tags,.num,.tag,.badge,.status,.meta,.label{color:#087eaa!important}
+.pui89-project-tags span,.tag,.badge{background:#edf6fa!important;border:1px solid #d4e8ef!important;border-radius:999px}
+.pui89-project-image{background:#f1f5f9!important}
+.pui89-project-image img,.card>img{display:block;width:100%;object-fit:cover}
+.pui89-project-image img{aspect-ratio:16/10}
+.card>img{background:#f1f5f9!important}
+.pui89-guiding-principle{background:#eef6fb!important;color:#173d5e!important;border:1px solid #d3e4ef!important;border-radius:14px;padding:18px 22px}
+footer,.footer{background:#edf2f7!important;color:#53657b!important;border-top:1px solid var(--pui89-line)!important}
+footer a,.footer a{color:#087eaa!important}
+table{border-collapse:separate;border-spacing:0;width:100%;overflow:hidden;border:1px solid var(--pui89-line);border-radius:12px;background:#fff}
+th{background:#edf3f8!important;color:#203b58!important;font-weight:750}
+td{background:#fff!important;color:#31445b!important}
+th,td{border-color:var(--pui89-line)!important;padding:.72rem .85rem}
+tr:nth-child(even) td{background:#f8fafc!important}
+input,select,textarea{background:#fff!important;color:var(--pui89-ink)!important;border:1px solid #cbd7e4!important;border-radius:9px}
+hr{border:0;border-top:1px solid var(--pui89-line)}
+img{max-width:100%}
+@media(max-width:760px){
+  body{font-size:16px!important;line-height:1.74!important}
+  html[lang="th"] body{line-height:1.84!important}
+  .hero{border-radius:16px!important;padding:24px!important;margin:16px auto!important}
+  h1{font-size:clamp(2rem,9vw,3.1rem)!important}
+  h2{font-size:clamp(1.55rem,6vw,2.1rem)!important}
+  .pui89-project-grid,.grid{grid-template-columns:minmax(0,1fr)!important}
+  header.wrap.nav,header.nav,header.top{gap:12px!important}
+  .pui89-quick-explore{display:flex;flex-wrap:wrap}
+  th,td{padding:.62rem .68rem}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
