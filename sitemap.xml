@@ -141,20 +141,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pui89.github.io/home.html"/>
   </url>
   <url>
-    <loc>https://pui89.github.io/ai-global-suv.html</loc>
-    <lastmod>2026-11-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pui89.github.io/ai-global-suv.html"/>
-    <xhtml:link rel="alternate" hreflang="th" href="https://pui89.github.io/ai-global-suv-th.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pui89.github.io/ai-global-suv.html"/>
-  </url>
-  <url>
-    <loc>https://pui89.github.io/ai-global-suv-th.html</loc>
-    <lastmod>2026-11-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pui89.github.io/ai-global-suv.html"/>
-    <xhtml:link rel="alternate" hreflang="th" href="https://pui89.github.io/ai-global-suv-th.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pui89.github.io/ai-global-suv.html"/>
-  </url>
-  <url>
     <loc>https://pui89.github.io/ai-core.html</loc>
     <lastmod>2026-11-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://pui89.github.io/ai-core.html"/>
@@ -322,11 +308,6 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://pui89.github.io/ai-2030-th.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pui89.github.io/ai-2030.html"/>
   </url>
-  
-  
-  
-  
-  
   <url>
     <loc>https://pui89.github.io/multimodal-console.html</loc>
     <lastmod>2026-11-22</lastmod>
@@ -338,6 +319,11 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://pui89.github.io/founder-th.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pui89.github.io/founder.html"/>
   </url>
+  
+  
+  
+  
+  
   <url>
     <loc>https://pui89.github.io/founder-th.html</loc>
     <lastmod>2026-11-21</lastmod>
@@ -401,4 +387,6 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://pui89.github.io/freecut-th.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pui89.github.io/freecut.html"/>
   </url>
+  undefined
+  undefined
 </urlset>
