@@ -99,6 +99,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pui89.github.io/evidence.html"/>
   </url>
   <url>
+    <loc>https://pui89.github.io/products.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pui89.github.io/products.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pui89.github.io/products-th.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pui89.github.io/products.html"/>
+  </url>
+  <url>
+    <loc>https://pui89.github.io/products-th.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pui89.github.io/products.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pui89.github.io/products-th.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pui89.github.io/products.html"/>
+  </url>
+  <url>
     <loc>https://pui89.github.io/nomad.html</loc>
     <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://pui89.github.io/nomad.html"/>
