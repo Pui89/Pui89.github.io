@@ -119,3 +119,43 @@ img{max-width:100%}
   th,td{padding:.62rem .68rem}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* Additional shared components used by technical, evidence and product-detail pages. */
+.visual,.visual figure,.suv-concept,.hero-visual,.qrrow{
+  background:#fff!important;color:var(--pui89-ink)!important;border:1px solid var(--pui89-line)!important;
+  border-radius:18px!important;box-shadow:var(--pui89-shadow)!important;
+}
+.visual img,.suv-concept img{background:#f7f9fc!important}
+.cta,.callout,.rule{
+  background:#edf5fb!important;color:#24425f!important;border:1px solid #d4e3ef!important;
+  border-left:4px solid #168bb5!important;border-radius:14px!important;
+}
+.cta :is(h2,h3,strong),.callout :is(h2,h3,strong),.rule :is(h2,h3,strong){color:#173d5e!important}
+.panel,.step,.level,.stat,.project-list a,.topic-nav{
+  background:#fff!important;color:var(--pui89-ink)!important;border:1px solid var(--pui89-line)!important;
+  border-radius:14px!important;box-shadow:0 6px 18px rgba(24,48,78,.045)!important;
+}
+.topic-nav a{background:#f2f6fa!important;color:#294762!important;border:1px solid #dce5ef!important}
+.topic-nav a:hover{background:var(--pui89-cyan-soft)!important;color:#075b7c!important}
+.pill,.tag,.status{
+  background:#edf6fa!important;color:#17627f!important;border:1px solid #cfe4ed!important;
+}
+.status{padding:5px 11px;border-radius:999px}
+.status strong{color:#174d68!important}
+.metric,.step b,.level b{color:#087eaa!important}
+.panel p,.panel li,.card p,.card li,.step span,.level span{color:var(--pui89-muted)!important}
+.qrrow img{background:#fff!important}
+.callout a,.cta a,.rule a{color:#087eaa!important}
+#pui89-image-viewer{
+  background:#fff!important;color:var(--pui89-ink)!important;border:1px solid var(--pui89-line)!important;
+  box-shadow:0 24px 90px rgba(24,48,78,.22)!important;
+}
+#pui89-image-viewer::backdrop{background:rgba(16,35,58,.58)!important;backdrop-filter:blur(5px)}
+#pui89-image-viewer button{
+  background:#f0f6fa!important;color:#173d5e!important;border:1px solid #b9d2e2!important;
+}
+#pui89-image-viewer .pui89-viewer-caption{color:#53657b!important}
+.sensor-map{background:radial-gradient(ellipse,#f3f8fb,#e8f0f6 68%)!important;border-color:#cbd9e5!important}
+.robot{background:#e8f1f7!important;color:#244762!important;border-color:#8ca9bc!important}
+footer :is(p,li,span){color:inherit}
