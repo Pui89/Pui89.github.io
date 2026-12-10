@@ -405,4 +405,32 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://pui89.github.io/freecut-th.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pui89.github.io/freecut.html"/>
   </url>
+  <url>
+    <loc>https://pui89.github.io/ai-global-suv.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pui89.github.io/ai-global-suv.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pui89.github.io/ai-global-suv-th.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pui89.github.io/ai-global-suv.html"/>
+  </url>
+  <url>
+    <loc>https://pui89.github.io/ai-global-suv-th.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pui89.github.io/ai-global-suv.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pui89.github.io/ai-global-suv-th.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pui89.github.io/ai-global-suv.html"/>
+  </url>
+  <url>
+    <loc>https://pui89.github.io/ai-robot-motorcycle.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pui89.github.io/ai-robot-motorcycle.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pui89.github.io/ai-robot-motorcycle-th.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pui89.github.io/ai-robot-motorcycle.html"/>
+  </url>
+  <url>
+    <loc>https://pui89.github.io/ai-robot-motorcycle-th.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pui89.github.io/ai-robot-motorcycle.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pui89.github.io/ai-robot-motorcycle-th.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pui89.github.io/ai-robot-motorcycle.html"/>
+  </url>
 </urlset>
