@@ -10,9 +10,17 @@
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 78% 0,rgba(66,217,255,.13),transparent 38%),var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}header{padding:22px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}a{color:var(--cyan)}.hero{padding:64px 0 30px}.eyebrow{color:var(--cyan);font-weight:800;letter-spacing:.14em;font-size:.78rem}.hero h1{font-size:clamp(2.5rem,7vw,4.8rem);line-height:1.05;letter-spacing:-.04em;margin:12px 0}.lead{font-size:1.15rem;color:var(--muted);max-width:850px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:28px 0}.card{background:linear-gradient(145deg,#142b43,#0d1c2d);border:1px solid var(--line);border-radius:16px;padding:22px}.card h2{font-size:1.2rem;margin:0 0 8px}.card p,.card li{color:var(--muted)}.tag{display:inline-block;border:1px solid #34617b;border-radius:30px;padding:3px 10px;color:#d8f7ff;font-size:.78rem}.section{padding:22px 0}.section h2{font-size:1.7rem}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:650px}td,th{border-bottom:1px solid var(--line);padding:12px;text-align:left;vertical-align:top}th{color:#d8f7ff}footer{border-top:1px solid var(--line);margin-top:40px;padding:24px 0;color:var(--muted)}
 </style>
 <link rel="stylesheet" href="/assets/css/pui89-readable-site.css?v=20261211-sitewide-readability">
+<style>
+.language-switch{position:relative;display:inline-grid;grid-template-columns:1fr 1fr;align-items:center;gap:2px;padding:3px;border:1px solid #cbd7e5;border-radius:999px;background:#eaf0f7;isolation:isolate}
+.language-switch:before{content:"";position:absolute;z-index:0;top:3px;bottom:3px;left:3px;width:calc(50% - 2px);border-radius:999px;background:#fff;box-shadow:0 1px 4px rgba(20,45,75,.16);transition:transform .22s ease;pointer-events:none}
+.language-switch[data-active="th"]:before{transform:translateX(100%)}
+.language-switch a{position:relative;z-index:1;min-width:42px;padding:5px 10px;border-radius:999px;text-align:center;text-decoration:none;font-size:.82rem;font-weight:750;color:#52657d}
+.language-switch a[aria-current="page"]{color:#123b5c}
+@media(prefers-reduced-motion:reduce){.language-switch:before{transition:none}}
+</style>
 </head>
 <body>
-<header class="wrap"><a href="index.html">← PUI89 Portfolio</a><nav><a href="global-engineering-th.html">ภาษาไทย</a> · <a href="https://github.com/Pui89/Pui89.github.io">Website Repository</a></nav></header>
+<header class="wrap site-header"><a class="brand" href="index.html">PUI89</a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="global-engineering.html" aria-current="page">Global Engineering</a><div class="language-switch" data-active="en" role="group" aria-label="Choose language"><a href="global-engineering.html" lang="en" aria-current="page">EN</a><a href="global-engineering-th.html" lang="th">ไทย</a></div><a href="https://github.com/Pui89/Pui89.github.io">Website Repository</a></nav></header>
 <main class="wrap">
 <section class="hero"><div class="eyebrow">PUI89 / ENGINEERING / MANUFACTURING</div><h1>Global Engineering<br>& Manufacturing</h1><p class="lead">Six products. One engineering documentation system. Designed for qualified manufacturing partners across countries, with clear specifications, traceable evidence, maintainable components and product-specific validation.</p><span class="tag">Preliminary engineering programme · Not production release</span></section>
 <section class="section"><h2>Six active products</h2><div class="grid">
