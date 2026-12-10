@@ -424,3 +424,26 @@ PUI89 AI Global SUV adds a reference-led design workstream informed by the Thail
 **Evidence status:** DOCUMENTED as a design-research input only. No PUI89 cabin prototype, ride/handling test, NVH measurement, ergonomic validation or production specification is implied.
 
 **References:** [Hyundai Thailand — The new 2026 IONIQ 5 N Line](https://www.hyundai.com/th/en/find-a-car/the-new-2026-ioniq5-n-line/highlights) · [Motor Expo 2026 — Hyundai year-end offer and vehicle highlights (8 Dec 2026)](https://www.motorexpo.co.th/en/news/5658).
+
+
+## Engineering Requirements & Validation Framework — Family SUV Experience
+
+This framework converts the IONIQ 5 N Line benchmark observations into testable PUI89 work packages. It defines **what to measure and how to verify it**; it does not invent numeric targets or claim that tests have been performed.
+
+| Work package | Required engineering evidence | Verification method | Current status |
+|---|---|---|---|
+| Driver cockpit & HMI | Control map, reach envelope, display legibility, warning priority, distraction and task analysis | Static buck review; representative-driver task study; day/night legibility and glance-behaviour assessment | REQUIREMENTS TO DEFINE |
+| Ride, handling & steering | Vehicle-level targets for steering response, stability, body control, ride and braking integration | Instrumented proving-ground tests; defined road profiles; repeatability and safety review by qualified vehicle engineers | TARGETS TBD — NOT TESTED |
+| Second-row flexibility | Seat travel/recline range, access path, adjustment effort, restraint compatibility, fold/restore operation and luggage configurations | Dimensional study; occupant trials across defined body-size ranges; repeated mechanism-cycle and misuse checks | REQUIREMENTS TO DEFINE |
+| Occupant ergonomics & comfort | Seat support, posture, ingress/egress, visibility, reach, climate distribution and occupant accommodation | Ergonomic assessment with documented participant profile, protocol, measurements and limitations | NOT VALIDATED |
+| Cabin NVH | Baseline and target levels for road/wind/powertrain noise, vibration and harshness by operating condition | Calibrated microphone/accelerometer measurements; controlled route, speed, load and environmental records | TARGETS TBD — NOT TESTED |
+| Family AI advisory | Source provenance, confidence/uncertainty, stale-input handling, alert priority, offline behaviour and human override | Scenario-based software tests, fault injection, log review and human-factors evaluation; no control actuation | CONCEPT / NOT VALIDATED |
+
+### Common acceptance and evidence rules
+1. Assign a requirement ID, owner, rationale, measurable acceptance criterion, test method, test conditions and evidence record before testing.
+2. Record vehicle configuration, hardware/software revision, instrumentation calibration, environment, sample/participant profile and deviations for every test.
+3. Separate **PASS**, **FAIL**, **BLOCKED** and **NOT TESTED**. A simulation, design review or literature benchmark is not a physical-vehicle validation result.
+4. Do not publish comfort, safety, reliability, handling, range or performance claims until the corresponding evidence is reviewed and approved.
+5. Vehicle dynamics, braking, restraints, seat anchorage, electrical architecture and functional safety require qualified automotive engineering review and applicable regulatory compliance. AI remains advisory-only and must not command steering, throttle or braking.
+
+**Programme status:** Framework documented. Numeric targets, detailed test protocols, prototype availability, test execution and independent validation remain OPEN / NOT YET VERIFIED. No purchase, paid service, cloud GPU, deployment or main-branch change is authorised by this document.
