@@ -447,3 +447,42 @@ This framework converts the IONIQ 5 N Line benchmark observations into testable 
 5. Vehicle dynamics, braking, restraints, seat anchorage, electrical architecture and functional safety require qualified automotive engineering review and applicable regulatory compliance. AI remains advisory-only and must not command steering, throttle or braking.
 
 **Programme status:** Framework documented. Numeric targets, detailed test protocols, prototype availability, test execution and independent validation remain OPEN / NOT YET VERIFIED. No purchase, paid service, cloud GPU, deployment or main-branch change is authorised by this document.
+
+
+## PUI89 SUV Requirements Matrix & Traceability
+
+**Purpose:** Convert the six SUV engineering work packages into traceable requirements. This matrix is a planning and evidence-control artifact, not a declaration that a vehicle, subsystem or AI model has been built or validated.
+
+| Requirement ID | Work package | Requirement intent | Verification method | Required evidence | Status |
+|---|---|---|---|---|---|
+| SUV-HMI-001 | Driver cockpit & HMI | Driver controls and information must be legible, understandable and designed to limit distraction. | Interface inspection, task-based usability study, controlled simulator evaluation; later vehicle evaluation. | HMI specification, task scripts, participant profile, error/task-completion records, approved screenshots/video. | DOCUMENTED; targets TBD |
+| SUV-DYN-001 | Ride, handling & steering | Define predictable steering response, ride comfort and body-control requirements for the approved vehicle configuration. | Engineering analysis and simulation, then instrumented proving-ground tests by qualified personnel. | Vehicle configuration, calibration, route/surface/weather, instrumentation, objective traces and expert review. | DOCUMENTED; physical test NOT TESTED |
+| SUV-SEAT-001 | Second-row flexibility | Specify safe, usable seat adjustment/recline, access/egress and luggage-space configurations. | Dimensional inspection, operation-cycle checks, occupant usability assessment; restraint/anchorage review by qualified engineers. | Seat geometry, adjustment range, clearance measurements, cycle records, occupant feedback, safety review. | DOCUMENTED; targets TBD |
+| SUV-ERG-001 | Occupant ergonomics | Define comfort and accessibility requirements for seating, ingress/egress, visibility and cabin climate distribution. | Human-factors review, fit assessment across defined occupant samples, controlled climate evaluation. | Sample rationale, posture/fit records, visibility assessment, climate measurements and review sign-off. | DOCUMENTED; samples TBD |
+| SUV-NVH-001 | Cabin NVH | Establish measurable cabin noise, vibration and harshness requirements for relevant operating conditions. | Standardized stationary and road-load measurements with calibrated equipment. | Test protocol, microphone/sensor locations, vehicle state, calibrated raw data, analysis and review. | DOCUMENTED; limits TBD |
+| SUV-AI-001 | Family AI advisory | AI may present contextual information and warnings only; it must not command steering, throttle, braking or safety-critical vehicle functions. | Architecture/interface review, software tests, fault injection in a safe bench/simulation environment, human-factors evaluation. | Data-flow diagram, interface allowlist, test logs, uncertainty/failure behavior, cybersecurity and safety review. | POLICY DOCUMENTED; implementation NOT VERIFIED |
+
+### Shared AI Core traceability
+
+The Shared AI Core is common infrastructure, not a seventh product and not evidence that a model is already trained. Only map a capability to a product requirement when an approved interface and evidence exist.
+
+| Shared AI Core capability | SUV use | Minimum verification artifact |
+|---|---|---|
+| Data provenance & dataset governance | Trace every training/evaluation asset to its source, license, permitted commercial use and approval state. | Dataset manifest, source/license record, approval and exclusion log. |
+| Perception/context integration | Consume only approved vehicle/environment signals; preserve source identity and timestamps. | Interface contract, signal dictionary, replay tests and synchronization report. |
+| Uncertainty & confidence handling | Communicate unknown, stale, conflicting or low-confidence inputs without presenting them as facts. | Scenario matrix, threshold rationale, uncertainty/fallback test results. |
+| Local/edge execution | Define offline behavior, resource limits and graceful degradation for approved hardware. | Hardware/software configuration, latency/resource profile, offline and recovery test logs. |
+| Event logging & evaluation | Record advisory events and evaluation outcomes without unnecessary personal data. | Privacy-reviewed event schema, retention rule, audit and evaluation report. |
+| Advisory HMI boundary | Keep AI output separate from actuator control and preserve driver authority. | Architecture review, interface allowlist, negative tests proving prohibited commands are rejected. |
+
+### Traceability and release gates
+
+Every requirement must have: (1) an approved owner, (2) rationale and source, (3) a measurable acceptance criterion, (4) a controlled test procedure, (5) configuration and calibration records, (6) raw evidence and result, and (7) reviewer approval. Use **PASS / FAIL / BLOCKED / NOT TESTED** only for a specific requirement and test revision. A literature benchmark, desk review or simulation must never be reported as a physical-vehicle PASS.
+
+**Gate 0 — Define:** requirements, owners, target values, applicable standards and test methods approved.  
+**Gate 1 — Design review:** interfaces, hazards, privacy, cybersecurity and safety boundaries reviewed.  
+**Gate 2 — Software/bench:** deterministic tests and safe bench/simulation tests completed with evidence.  
+**Gate 3 — Vehicle verification:** approved prototype and qualified test team available; controlled physical tests completed.  
+**Gate 4 — Release evidence:** independent/qualified review, deviations closed, and public claims matched to evidence.
+
+**Current matrix status:** DOCUMENTED. Numeric acceptance targets, owners, approved test protocols, vehicle prototype, software implementation, physical testing and independent validation are **OPEN / NOT YET VERIFIED**. Do not infer PASS from this matrix. No purchase, paid service, cloud GPU, deployment or main-branch edit is authorised.
