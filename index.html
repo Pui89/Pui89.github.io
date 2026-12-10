@@ -1603,5 +1603,48 @@ a:hover{color:var(--accent2)!important}
   }
 </style>
 
+
+<style id="pui89-compact-single-row-navigation">
+  /* Keep the full desktop navigation on one line by reducing the wordmark and menu spacing. */
+  @media (min-width:1080px) {
+    header.wrap.nav {
+      display:flex !important; flex-direction:row !important; flex-wrap:nowrap !important;
+      align-items:center !important; justify-content:space-between !important;
+      gap:8px !important; width:min(calc(100% - 36px),1080px) !important; min-width:0 !important;
+    }
+    header.wrap.nav > .brand {
+      flex:0 0 138px !important; width:138px !important; min-width:0 !important; margin:0 !important;
+    }
+    header.wrap.nav > .brand img {
+      display:block !important; width:138px !important; max-width:100% !important; height:auto !important;
+    }
+    header.wrap.nav > .navlinks {
+      display:flex !important; flex:1 1 auto !important; flex-wrap:nowrap !important;
+      align-items:center !important; justify-content:flex-end !important; gap:1px !important;
+      width:auto !important; min-width:0 !important; margin:0 !important; padding:0 !important;
+      overflow:visible !important; white-space:nowrap !important;
+    }
+    header.wrap.nav > .navlinks > a {
+      display:inline-flex !important; flex:0 0 auto !important; min-width:0 !important;
+      max-width:none !important; white-space:nowrap !important; font-size:.66rem !important;
+      line-height:1.2 !important; padding:4px 3px !important; letter-spacing:-.025em !important;
+    }
+    header.wrap.nav .pui89-language-switch {
+      display:inline-flex !important; flex:0 0 auto !important; align-items:center !important;
+      gap:2px !important; margin:0 0 0 2px !important; padding:2px !important; white-space:nowrap !important;
+    }
+    header.wrap.nav .pui89-language-switch a,
+    header.wrap.nav .pui89-language-switch span,
+    header.wrap.nav .pui89-language-switch .is-current {
+      min-height:24px !important; padding:3px 5px !important; font-size:.66rem !important;
+      line-height:1.15 !important; white-space:nowrap !important;
+    }
+  }
+  @media (max-width:1079px) {
+    header.wrap.nav { flex-wrap:wrap !important; }
+    header.wrap.nav > .navlinks { flex-wrap:wrap !important; }
+  }
+</style>
+
 </body>
 </html>
