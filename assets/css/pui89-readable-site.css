@@ -1,0 +1,25 @@
+/* PUI89 site-wide readability standard — typography/accessibility only; page layouts and content remain page-owned. */
+:root{--pui89-reading-body:clamp(16px,1.05vw,18px);--pui89-reading-line:1.76;--pui89-reading-ink:var(--pui89-ink,var(--pui-text,#f3f7ff))}
+html{scroll-padding-top:5rem}
+body{font-size:var(--pui89-reading-body);line-height:var(--pui89-reading-line);text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+html[lang="th"] body,body:lang(th){font-family:Tahoma,"Noto Sans Thai",system-ui,sans-serif;line-height:1.86}
+h1,h2,h3,h4,h5,h6{color:var(--pui89-reading-ink);text-wrap:balance;overflow-wrap:break-word}
+h1{font-size:clamp(2.25rem,5.4vw,4.15rem);line-height:1.12;letter-spacing:-.03em}
+h2{font-size:clamp(1.7rem,3.5vw,2.45rem);line-height:1.25}
+h3{font-size:clamp(1.22rem,2.1vw,1.62rem);line-height:1.35}
+h4{font-size:clamp(1.08rem,1.5vw,1.25rem);line-height:1.4}
+p,li,dd,dt,td,th,blockquote,figcaption,summary,label{font-size:1rem;line-height:1.76}
+html[lang="th"] :is(p,li,dd,dt,td,th,blockquote,figcaption,summary,label){line-height:1.86}
+main p{max-width:82ch}
+main :is(.lead,.intro,.description,.section-intro){font-size:1.08rem;line-height:1.8;max-width:76ch}
+nav :is(a,button,summary){font-size:.92rem;line-height:1.45}
+button,.btn,[role="button"]{min-height:42px}
+input,select,textarea{font:inherit;line-height:1.5}
+small,.small,.hint,.footnote,.caption{font-size:.86rem;line-height:1.6}
+.eyebrow,.kicker,.num,.tag,.badge,.status,.meta,.label{font-size:max(.8rem,.86em);line-height:1.45}
+table{max-width:100%}th,td{padding:.7rem .8rem;vertical-align:top}
+a{text-underline-offset:.18em;text-decoration-thickness:.07em}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--pui89-cyan,#42d9ff);outline-offset:3px}
+.pui89-language-switch,.language-switch,.pui89-language-switch a,.pui89-language-switch span,.language-switch a{font-size:.9rem;line-height:1.4}
+@media(max-width:760px){body{font-size:16px;line-height:1.72}html[lang="th"] body{line-height:1.82}h1{font-size:clamp(2rem,9vw,3.15rem);line-height:1.15}h2{font-size:clamp(1.55rem,6vw,2.05rem)}h3{font-size:1.22rem}main p{max-width:none}nav :is(a,button,summary){font-size:.9rem}th,td{padding:.62rem .68rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
