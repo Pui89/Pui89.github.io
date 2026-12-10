@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">PUI89 AI NOMAD compact upright four-wheel mobile assistant concept</title>
+<desc id="desc">A compact upright Deep Navy mobile assistant with a smooth vertical body, integrated top handling grip, four small wheels underneath, restrained Electric Cyan status accents and discreet front perception sensors. It is a concept illustration, not a built or validated robot.</desc>
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#10243a"/><stop offset="1" stop-color="#071426"/></linearGradient>
+ <linearGradient id="shell" x2="1" y2="1"><stop stop-color="#38536d"/><stop offset=".45" stop-color="#172e46"/><stop offset="1" stop-color="#0a1b2d"/></linearGradient>
+ <linearGradient id="cyan" x2="1"><stop stop-color="#a8f5ff"/><stop offset="1" stop-color="#16b9e6"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="760" rx="28" fill="url(#bg)"/>
+<circle cx="875" cy="150" r="250" fill="#0b8fbd" opacity=".10"/>
+<path d="M0 625Q300 580 600 625T1200 610V760H0Z" fill="#0b1b2c"/>
+<ellipse cx="585" cy="665" rx="245" ry="28" fill="#000" opacity=".48" filter="url(#shadow)"/>
+<path d="M500 180V118Q500 96 522 96H650Q672 96 672 118V180" fill="none" stroke="#9ab1c5" stroke-width="17" stroke-linecap="round"/>
+<path d="M526 174V128H646V174" fill="none" stroke="#47627b" stroke-width="8"/>
+<path d="M390 205Q390 178 418 178H705Q733 178 733 205V565Q733 594 704 594H419Q390 594 390 565Z" fill="url(#shell)" stroke="#66829b" stroke-width="5"/>
+<path d="M418 205H705V565H418Z" fill="none" stroke="#9ab1c5" stroke-opacity=".22" stroke-width="3"/>
+<path d="M438 225V544M685 225V544" stroke="#8ca5ba" stroke-opacity=".16" stroke-width="3"/>
+<path d="M404 220Q416 190 442 190L456 218L426 247Z" fill="#263f58" stroke="#59758e" stroke-width="3"/>
+<path d="M681 190Q711 190 724 218L702 247L672 218Z" fill="#263f58" stroke="#59758e" stroke-width="3"/>
+<rect x="493" y="218" width="138" height="58" rx="18" fill="#071522" stroke="#4c6b84" stroke-width="3"/>
+<circle cx="529" cy="247" r="13" fill="#061321" stroke="url(#cyan)" stroke-width="5"/>
+<circle cx="529" cy="247" r="4" fill="#d5fbff"/>
+<circle cx="595" cy="247" r="13" fill="#061321" stroke="#8ca7bf" stroke-width="4"/>
+<circle cx="595" cy="247" r="4" fill="#d5fbff"/>
+<rect x="485" y="315" width="154" height="88" rx="14" fill="#071522" stroke="#31546e" stroke-width="3"/>
+<text x="562" y="347" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#9db6ca" letter-spacing="2">PUI89 AI</text>
+<text x="562" y="378" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#83efff">NOMAD</text>
+<rect x="520" y="430" width="84" height="7" rx="3.5" fill="url(#cyan)" opacity=".9"/>
+<text x="562" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#b7c6d5" letter-spacing="1.5">LOCAL STATUS</text>
+<path d="M433 505H691" stroke="#83efff" stroke-opacity=".22" stroke-width="2"/>
+<rect x="463" y="578" width="66" height="45" rx="16" fill="#061321" stroke="#58738b" stroke-width="5"/>
+<circle cx="496" cy="600" r="12" fill="#1b344b" stroke="#83efff" stroke-width="3"/>
+<rect x="650" y="578" width="66" height="45" rx="16" fill="#061321" stroke="#58738b" stroke-width="5"/>
+<circle cx="683" cy="600" r="12" fill="#1b344b" stroke="#83efff" stroke-width="3"/>
+<rect x="365" y="510" width="48" height="65" rx="15" fill="#061321" stroke="#58738b" stroke-width="5"/>
+<circle cx="389" cy="542" r="11" fill="#1b344b" stroke="#83efff" stroke-width="3"/>
+<rect x="710" y="510" width="48" height="65" rx="15" fill="#061321" stroke="#58738b" stroke-width="5"/>
+<circle cx="734" cy="542" r="11" fill="#1b344b" stroke="#83efff" stroke-width="3"/>
+<g font-family="Arial,sans-serif">
+ <path d="M640 246L840 178H1080" stroke="#69e5ff" stroke-width="2.5" fill="none"/>
+ <text x="850" y="154" fill="#83efff" font-size="20" font-weight="700">LOCAL PERCEPTION</text>
+ <text x="850" y="182" fill="#b7c6d5" font-size="15">Discreet camera / sensor concept</text>
+ <path d="M670 366L850 390H1080" stroke="#69e5ff" stroke-width="2.5" fill="none"/>
+ <text x="860" y="370" fill="#83efff" font-size="20" font-weight="700">USER-DIRECTED</text>
+ <text x="860" y="398" fill="#b7c6d5" font-size="15">Integrated handling interface</text>
+ <path d="M720 600L860 640H1080" stroke="#69e5ff" stroke-width="2.5" fill="none"/>
+ <text x="870" y="620" fill="#83efff" font-size="20" font-weight="700">FOUR SMALL WHEELS</text>
+ <text x="870" y="648" fill="#b7c6d5" font-size="15">Proposed mobility architecture</text>
+</g>
+<text x="70" y="80" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="30" font-weight="800">PUI89 AI NOMAD</text>
+<text x="70" y="116" fill="#b7c6d5" font-family="Arial,sans-serif" font-size="18">COMPACT UPRIGHT MOBILE ASSISTANT · CONCEPT ONLY</text>
+<text x="70" y="718" fill="#91a8bd" font-family="Arial,sans-serif" font-size="15">Illustrative concept artwork — not a CAD drawing, prototype or validated product.</text>
+</svg>
