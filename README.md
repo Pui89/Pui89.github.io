@@ -403,3 +403,24 @@ The following capabilities extend maturity selection into an evidence-led harves
 **Resource policy:** only use tools, models, datasets and assets with verified commercial-use rights, transparent provenance and acceptable origin. No paid services, procurement or deployment without explicit approval. No Kaggle resources.
 
 **Current status:** specification only. No validated model, complete commercial-use dataset, physical harvesting prototype, autonomous cutting, orchard field validation or production readiness is established by this document.
+
+
+## Family Comfort & Driver Experience Benchmark — Hyundai IONIQ 5 N Line
+
+PUI89 AI Global SUV adds a reference-led design workstream informed by the Thailand-assembled **2026 Hyundai IONIQ 5 N Line**. The benchmark is about learning from user-centred vehicle packaging and driving experience—not copying Hyundai styling, components, software, or protected intellectual property.
+
+**Reference observations to translate into PUI89 requirements:**
+- **Driver-centred cockpit:** clear controls, an engaging steering interface, readable displays, and low-distraction interaction.
+- **Confident driving dynamics:** precise steering feel, composed ride, predictable handling, and comfort over varied road surfaces.
+- **Flexible family cabin:** configurable passenger space and practical second-row access, adjustment, recline and comfort.
+- **Passenger-first ergonomics:** seating support, reach, visibility, climate comfort and entry/exit for different occupants.
+- **Quiet, spacious environment:** manage road, wind and powertrain noise while preserving useful storage and luggage space.
+- **Intelligent family mobility:** context-aware, explainable AI advisories that support the driver without taking control of steering, throttle or braking.
+
+**PUI89 engineering translation:** evaluate a five-seat modular cabin, independently adjustable second-row seating, driver-focused HMI, ride/handling targets, cabin NVH targets, serviceable interior modules and an advisory-only AI experience. All dimensions, comfort targets, materials, chassis settings and performance criteria remain **TBD until specified and tested**. Do not assume the IONIQ 5's EV architecture is transferable: PUI89's current direction remains **Full HEV-first, RWD-first with AWD capability under evaluation**, plus all-terrain durability and global serviceability.
+
+**Benchmark reference facts (not PUI89 specifications):** Hyundai identifies the Thailand-assembled 2026 IONIQ 5 N Line as a rear-wheel-drive EV with an 84 kWh battery, 225 PS motor, 800 V architecture and up to 591 km NEDC range; Motor Expo's 8 December 2026 notice describes precise steering, firm suspension and a spacious, quiet cabin. Seating flexibility and second-row comfort are included as qualitative review observations to investigate, not verified comparative test results.
+
+**Evidence status:** DOCUMENTED as a design-research input only. No PUI89 cabin prototype, ride/handling test, NVH measurement, ergonomic validation or production specification is implied.
+
+**References:** [Hyundai Thailand — The new 2026 IONIQ 5 N Line](https://www.hyundai.com/th/en/find-a-car/the-new-2026-ioniq5-n-line/highlights) · [Motor Expo 2026 — Hyundai year-end offer and vehicle highlights (8 Dec 2026)](https://www.motorexpo.co.th/en/news/5658).
