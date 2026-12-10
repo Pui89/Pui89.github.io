@@ -28,8 +28,20 @@ h2{margin-top:38px}
 @media(max-width:600px){main{padding:28px 15px}}
 </style>
 <link rel="stylesheet" href="/assets/css/pui89-readable-site.css?v=20261211-sitewide-readability">
+<style>
+.pui89-site-header{max-width:1100px;margin:0 auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;background:#fff;border:1px solid #dce4ee;border-radius:0 0 16px 16px;box-shadow:0 4px 18px rgba(24,48,78,.045)}
+.pui89-site-header .brand{font-weight:850;font-size:1.25rem;letter-spacing:.02em;color:#102b4e;text-decoration:none}
+.pui89-site-header nav{display:flex;align-items:center;justify-content:flex-end;gap:8px 18px;flex-wrap:wrap}
+.pui89-site-header nav>a{color:#344a64;text-decoration:none;font-weight:650}
+.pui89-site-header nav>a[aria-current="page"]{color:#087eaa}
+.pui89-site-header .language-switch{display:inline-flex;align-items:center;gap:3px;padding:3px;border:1px solid #d6e1ec;border-radius:999px;background:#f0f5fa}
+.pui89-site-header .language-switch a{padding:5px 12px;border-radius:999px;color:#344a64;text-decoration:none;font-size:.9rem;font-weight:750}
+.pui89-site-header .language-switch a[aria-current="page"]{background:#102b4e;color:#fff}
+@media(max-width:600px){.pui89-site-header{padding:13px 15px;border-radius:0 0 12px 12px}.pui89-site-header nav{justify-content:flex-start;gap:8px 13px}}
+</style>
 </head>
 <body>
+<header class="pui89-site-header"><a class="brand" href="index.html">PUI89</a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="ai-core.html">Shared AI Core</a><a href="technical-visual-standard.html" aria-current="page">Technical Visual Standard</a><div class="language-switch" data-active="en" role="group" aria-label="Choose language"><a href="technical-visual-standard.html" lang="en" aria-current="page">EN</a><a href="technical-visual-standard-th.html" lang="th">ไทย</a></div></nav></header>
 <main>
 <p class="eyebrow">PUI89 / ENGINEERING GOVERNANCE</p>
 <h1>Technical Visual Standard v1.0</h1>
@@ -60,7 +72,7 @@ h2{margin-top:38px}
 </ul></div>
 <h2>Evidence before claims</h2>
 <p class="muted">Every visual must distinguish concept design, proposed architecture, simulation, implementation, software testing, physical validation and certification. A concept diagram is not proof of a built or validated product. Simulation results do not establish real-world performance. AI recommendations do not override human authority or product-specific safety limits.</p>
-<p><a href="ai-core.html">Explore PUI89 Shared AI Core →</a> · <a href="index.html">PUI89 Home</a> · <a href="technical-visual-standard-th.html">ภาษาไทย</a></p>
+
 </main>
 </body>
 </html>
