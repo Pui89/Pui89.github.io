@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07111f">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f7fb">
 <title>PUI89 Work Intelligence | Operating Model</title>
 <meta name="description" content="PUI89's focused operating model for building, testing and verifying real-world AI engineering work.">
 <link rel="canonical" href="https://pui89.github.io/work-intelligence.html">
@@ -10,10 +10,26 @@
 :root{color-scheme:dark;--bg:#07111f;--panel:#102039;--panel2:#142a43;--text:#f2f7ff;--muted:#afc0d4;--line:#304762;--cyan:#42d9ff;--amber:#ffd18a}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,rgba(66,217,255,.16),transparent 36%),var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}.wrap{width:min(960px,calc(100% - 36px));margin:auto}a{color:var(--cyan);text-underline-offset:3px}header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:20px 0;border-bottom:1px solid var(--line)}.brand{color:var(--text);font-weight:850;letter-spacing:.1em;text-decoration:none}.nav{display:flex;gap:15px;flex-wrap:wrap;align-items:center;font-size:.9rem}.hero{padding:64px 0 30px}.eyebrow,.tag{color:var(--cyan);font-size:.76rem;font-weight:850;letter-spacing:.14em}.hero h1{font-size:clamp(2.5rem,6vw,4.5rem);line-height:1.08;letter-spacing:-.04em;margin:14px 0}.lead{color:var(--muted);font-size:1.12rem;max-width:760px}.notice{border:1px solid rgba(255,209,138,.35);background:rgba(80,57,22,.25);border-radius:13px;padding:13px 17px;color:#f6e7c8;margin:22px 0}.section{padding:25px 0 32px}.section h2{font-size:clamp(1.55rem,4vw,2.1rem);line-height:1.25;margin:0 0 12px}.intro{color:var(--muted);max-width:760px;margin:0 0 18px}.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}.step{border:1px solid var(--line);border-radius:14px;background:linear-gradient(150deg,var(--panel2),var(--panel));padding:17px}.step strong{display:block;margin:7px 0}.step p,.muted{color:var(--muted);font-size:.92rem;margin:4px 0}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.panel{border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:17px}.panel h3{margin:5px 0 8px}.links{display:flex;gap:16px;flex-wrap:wrap;margin:18px 0 28px}.foot{border-top:1px solid var(--line);padding:22px 0 38px;color:var(--muted);font-size:.86rem}
 @media(max-width:700px){.flow,.two{grid-template-columns:1fr}.hero{padding-top:42px}}
+
+/* Light Corporate page treatment */
+:root{color-scheme:light;--bg:#f4f7fb;--panel:#ffffff;--panel2:#eef3f9;--text:#172b46;--muted:#52657d;--line:#d8e1ec;--cyan:#087eaa;--amber:#8a5a12}
+body{background:var(--bg);color:var(--text)}
+a{color:#087eaa}
+.brand{color:var(--text)}
+.notice{border-color:#e8d6b5;background:#fff8e9;color:#684b1b}
+.step{background:linear-gradient(150deg,#fff,#f0f5fa)}
+.panel{background:#fff;box-shadow:0 5px 18px rgba(28,54,86,.05)}
+.language-switch{position:relative;display:inline-grid;grid-template-columns:1fr 1fr;align-items:center;gap:2px;padding:3px;border:1px solid #cbd7e5;border-radius:999px;background:#eaf0f7;isolation:isolate}
+.language-switch:before{content:"";position:absolute;z-index:-1;top:3px;bottom:3px;left:3px;width:calc(50% - 2px);border-radius:999px;background:#fff;box-shadow:0 1px 4px rgba(20,45,75,.16);transition:transform .22s ease}
+.language-switch[data-active="th"]:before{transform:translateX(100%)}
+.language-option{min-width:42px;padding:5px 10px;border-radius:999px;text-align:center;text-decoration:none;font-size:.82rem;font-weight:750;color:#52657d}
+.language-option[aria-current="page"]{color:#123b5c}
+@media(prefers-reduced-motion:reduce){.language-switch:before{transition:none}}
+
 </style><link rel="stylesheet" href="/assets/css/pui89-readable-site.css?v=20261211-sitewide-readability">
 </head>
 <body><div class="wrap">
-<header><a class="brand" href="/">PUI89</a><nav class="nav" aria-label="Main navigation"><a href="/">Home</a><a href="command-centre.html">Dashboard</a><a href="ai-core.html">Shared AI Core</a><a href="evidence.html">Evidence</a><a href="work-intelligence-th.html" lang="th">ไทย</a></nav></header>
+<header><a class="brand" href="/">PUI89</a><nav class="nav" aria-label="Main navigation"><a href="/">Home</a><a href="command-centre.html">Dashboard</a><a href="ai-core.html">Shared AI Core</a><a href="evidence.html">Evidence</a><div class="language-switch" data-active="en" role="group" aria-label="Language"><a class="language-option" href="work-intelligence.html" lang="en" aria-current="page">EN</a><a class="language-option" href="work-intelligence-th.html" lang="th">ไทย</a></div></nav></header>
 <main>
 <section class="hero"><div class="eyebrow">PUI89 · WORK INTELLIGENCE</div><h1>Increase work capacity.<br><span style="color:var(--cyan)">Keep standards high.</span></h1><p class="lead">A focused operating model for turning PUI89 ideas into AI research and products through disciplined engineering, testing and traceable evidence.</p><div class="notice"><strong>Status:</strong> This is an operating model under development, not a claim that a complete autonomous agent system is deployed and running.</div></section>
 <section class="section"><h2>One simple workflow</h2><p class="intro">Every task follows the same cycle, from defining the problem to reviewing the result. Humans approve consequential changes.</p><div class="flow">
