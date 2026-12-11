@@ -103,8 +103,7 @@ details>summary{cursor:pointer}
   -webkit-overflow-scrolling:touch;
 }
 :where(header nav,header .navlinks,header .top-nav)::-webkit-scrollbar{display:none}
-:where(header nav a,header .nav a,header .navlinks a,header .top-nav a)
-  :not(.pui89-language-switch a):not(.language-switch a){
+:where(header nav > a,header .nav > a,header .navlinks > a,header .top-nav > a){
   flex:0 0 auto;
   padding:7px 2px;
   border:0;
@@ -115,12 +114,12 @@ details>summary{cursor:pointer}
   text-decoration:none;
   text-underline-offset:5px;
 }
-:where(header nav a,header .nav a,header .navlinks a,header .top-nav a):hover{
+:where(header nav > a,header .nav > a,header .navlinks > a,header .top-nav > a):hover{
   background:transparent;
   color:var(--pui89-cyan,#42d9ff);
   text-decoration:underline;
 }
-:where(header nav a,header .nav a,header .navlinks a,header .top-nav a):focus-visible{
+:where(header nav > a,header .nav > a,header .navlinks > a,header .top-nav > a):focus-visible{
   background:transparent;
 }
 @media(max-width:760px){
@@ -129,4 +128,3 @@ details>summary{cursor:pointer}
     gap:12px;
   }
 }
-
