@@ -1764,5 +1764,34 @@ header.wrap.nav > .navlinks > .pui89-language-switch.language-switch > a:focus-v
   header.wrap.nav > .navlinks > .pui89-language-switch.language-switch::before{transition:none!important}
 }
 </style>
+
+<style id="pui89-research-topics-single-row">
+  /* Keep all six product research cards in one horizontal row; scroll rather than wrap. */
+  #research-topics .pui89-project-grid {
+    display:grid !important;
+    grid-auto-flow:column !important;
+    grid-template-columns:repeat(6,minmax(260px,1fr)) !important;
+    grid-auto-columns:minmax(260px,1fr) !important;
+    gap:16px !important;
+    overflow-x:auto !important;
+    overflow-y:hidden !important;
+    overscroll-behavior-x:contain !important;
+    scroll-snap-type:x proximity !important;
+    padding:2px 2px 14px !important;
+    scrollbar-width:thin;
+    -webkit-overflow-scrolling:touch;
+  }
+  #research-topics .pui89-project-card {
+    min-width:260px !important;
+    scroll-snap-align:start;
+  }
+  @media(max-width:760px) {
+    #research-topics .pui89-project-grid {
+      grid-template-columns:repeat(6,minmax(270px,82vw)) !important;
+      grid-auto-columns:minmax(270px,82vw) !important;
+    }
+  }
+</style>
+
 </body>
 </html>
