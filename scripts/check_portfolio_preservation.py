@@ -63,7 +63,7 @@ def main() -> int:
         for product, pages in PRODUCTS.items():
             # Both language homepages must link to the matching language product page.
             target = pages[0] if home == "index.html" else pages[1]
-            if not re.search(r'href=["\\\'](?:\\./)?' + re.escape(target) + r'["\\\']', html):
+            if not re.search(r'href="(?:\./)?' + re.escape(target) + '"', html):
                 errors.append(f"{home}: missing visible/navigation link to {product} ({target})")
 
     if errors:
