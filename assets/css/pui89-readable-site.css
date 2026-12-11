@@ -83,3 +83,50 @@ details>summary{cursor:pointer}
   nav,.nav,.language-switch,.pui89-language-switch,button,.btn{display:none!important}
   :where(.card,.panel,.service-card,.contact-card){break-inside:avoid;box-shadow:none!important}
 }
+
+/* PUI89 site-wide navigation refinement.
+   Keep navigation editorial and lightweight: plain text links, not boxed buttons.
+   Language selectors retain their own intentional segmented-control styling. */
+:where(header nav,header .nav,header .navlinks,header .top-nav){
+  display:flex;
+  align-items:center;
+  gap:clamp(10px,1.35vw,18px);
+  min-width:0;
+}
+:where(header nav,header .navlinks,header .top-nav){
+  flex-wrap:nowrap;
+  max-width:100%;
+  overflow-x:auto;
+  overflow-y:hidden;
+  white-space:nowrap;
+  scrollbar-width:none;
+  -webkit-overflow-scrolling:touch;
+}
+:where(header nav,header .navlinks,header .top-nav)::-webkit-scrollbar{display:none}
+:where(header nav a,header .nav a,header .navlinks a,header .top-nav a)
+  :not(.pui89-language-switch a):not(.language-switch a){
+  flex:0 0 auto;
+  padding:7px 2px;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+  background:transparent;
+  color:var(--pui89-muted,#b8c7da);
+  text-decoration:none;
+  text-underline-offset:5px;
+}
+:where(header nav a,header .nav a,header .navlinks a,header .top-nav a):hover{
+  background:transparent;
+  color:var(--pui89-cyan,#42d9ff);
+  text-decoration:underline;
+}
+:where(header nav a,header .nav a,header .navlinks a,header .top-nav a):focus-visible{
+  background:transparent;
+}
+@media(max-width:760px){
+  :where(header nav,header .navlinks,header .top-nav){
+    justify-content:flex-start;
+    gap:12px;
+  }
+}
+
