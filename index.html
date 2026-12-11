@@ -1793,5 +1793,72 @@ header.wrap.nav > .navlinks > .pui89-language-switch.language-switch > a:focus-v
   }
 </style>
 
+
+  <style id="pui89-single-row-main-navigation">
+    /* One continuous row: all nine navigation links plus EN / ไทย. */
+    header.wrap.nav > nav.navlinks {
+      display:flex !important;
+      flex-direction:row !important;
+      flex-wrap:nowrap !important;
+      align-items:center !important;
+      justify-content:flex-start !important;
+      gap:clamp(2px,.28vw,5px) !important;
+      width:100% !important;
+      min-width:0 !important;
+      max-width:100% !important;
+      white-space:nowrap !important;
+      overflow-x:auto !important;
+      overflow-y:hidden !important;
+      scrollbar-width:thin;
+      -webkit-overflow-scrolling:touch;
+    }
+    header.wrap.nav > nav.navlinks > a {
+      display:inline-flex !important;
+      flex:0 0 auto !important;
+      width:max-content !important;
+      max-width:none !important;
+      white-space:nowrap !important;
+      overflow:visible !important;
+      font-size:clamp(.68rem,.76vw,.82rem) !important;
+      line-height:1.25 !important;
+      padding:6px 5px !important;
+    }
+    header.wrap.nav > nav.navlinks > .pui89-language-switch {
+      display:inline-flex !important;
+      flex:0 0 auto !important;
+      flex-direction:row !important;
+      align-items:center !important;
+      flex-wrap:nowrap !important;
+      gap:2px !important;
+      margin:0 0 0 3px !important;
+      white-space:nowrap !important;
+    }
+    header.wrap.nav > nav.navlinks > .pui89-language-switch > a,
+    header.wrap.nav > nav.navlinks > .pui89-language-switch > .is-current {
+      display:inline-flex !important;
+      flex:0 0 auto !important;
+      white-space:nowrap !important;
+      font-size:clamp(.68rem,.76vw,.82rem) !important;
+      padding:5px 7px !important;
+    }
+    @media (max-width:800px) {
+      header.wrap.nav > nav.navlinks {
+        width:100% !important;
+        max-width:100% !important;
+        justify-content:flex-start !important;
+        gap:2px !important;
+      }
+      header.wrap.nav > nav.navlinks > a {
+        font-size:.74rem !important;
+        padding:6px 5px !important;
+      }
+      header.wrap.nav > nav.navlinks > .pui89-language-switch > a,
+      header.wrap.nav > nav.navlinks > .pui89-language-switch > .is-current {
+        font-size:.74rem !important;
+        padding:5px 6px !important;
+      }
+    }
+  </style>
+
 </body>
 </html>
