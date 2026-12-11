@@ -71,7 +71,7 @@ footer{border-top:1px solid var(--pui-line)}
 .pui89-evidence-overview p{margin:0;color:var(--pui-muted)}
 @media(max-width:760px){.pui89-evidence-overview{grid-template-columns:1fr}}
 
-/* Homepage identity and seven equal-weight project showcase. */
+/* Homepage identity and six-product showcase. */
 .pui89-brand-lockup{display:flex;align-items:center;gap:14px;margin:0 0 25px}
 .pui89-brand-word{font-size:clamp(2.6rem,6vw,4.3rem);font-weight:900;line-height:.88;letter-spacing:-.09em;color:#f5f8fc;text-shadow:0 0 24px rgba(66,217,255,.12)}
 .pui89-brand-rule{width:2px;height:43px;background:linear-gradient(180deg,transparent,var(--pui-cyan),transparent);box-shadow:0 0 12px rgba(66,217,255,.45)}
@@ -100,7 +100,7 @@ footer{border-top:1px solid var(--pui-line)}
 .pui89-explore-button span{color:var(--pui-cyan);font-size:1.1rem}
 .pui89-project-footnote{max-width:90ch;margin:18px 0 0;color:var(--pui-muted);font-size:.82rem;line-height:1.6}
 .pui89-project-showcase .pui89-quick-explore{margin:24px 0}
-@media(min-width:1120px){.pui89-project-grid{grid-template-columns:repeat(3,minmax(0,1fr))}/* Keep Project 07 in natural reading order, left-aligned on the final row. */}
+@media(min-width:1120px){.pui89-project-grid{grid-template-columns:repeat(3,minmax(0,1fr))}/* Six products form two balanced rows of three on wide screens. */}
 @media(max-width:900px){.pui89-project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pui89-section-heading{grid-template-columns:1fr;gap:12px}}
 @media(max-width:600px){.pui89-project-grid{grid-template-columns:1fr;gap:14px}.pui89-project-image{aspect-ratio:16/9}.pui89-project-content{padding:17px}.pui89-brand-lockup{margin-bottom:19px}.pui89-project-showcase{padding-top:42px}}
 @media(hover:none){.pui89-project-card:hover{transform:none}.pui89-project-card:hover .pui89-project-image img{transform:none}}
