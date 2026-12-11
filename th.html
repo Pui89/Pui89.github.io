@@ -1657,5 +1657,96 @@ a:hover{color:var(--accent2)!important}
   }
 </style>
 
+
+<style id="pui89-thai-homepage-navigation-readable-v2">
+  /* Keep every Thai homepage destination visible, comfortably sized, and wrapped.
+     This final override intentionally supersedes the old compact single-row rules. */
+  header.wrap.nav {
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:stretch !important;
+    justify-content:flex-start !important;
+    flex-wrap:wrap !important;
+    gap:14px !important;
+    width:min(calc(100% - 36px),1160px) !important;
+    min-width:0 !important;
+    padding-block:20px !important;
+  }
+  header.wrap.nav > .brand { align-self:flex-start !important; }
+  header.wrap.nav > .navlinks {
+    display:flex !important;
+    flex:0 1 auto !important;
+    width:100% !important;
+    max-width:100% !important;
+    min-width:0 !important;
+    flex-direction:row !important;
+    flex-wrap:wrap !important;
+    justify-content:flex-start !important;
+    align-items:center !important;
+    gap:8px 10px !important;
+    overflow:visible !important;
+    white-space:normal !important;
+  }
+  header.wrap.nav > .navlinks > a {
+    display:inline-flex !important;
+    flex:0 1 auto !important;
+    align-items:center !important;
+    min-height:42px !important;
+    max-width:100% !important;
+    padding:9px 12px !important;
+    font-size:clamp(1rem,1.12vw,1.1rem) !important;
+    font-weight:700 !important;
+    line-height:1.5 !important;
+    letter-spacing:0 !important;
+    white-space:normal !important;
+    word-break:keep-all !important;
+    overflow-wrap:normal !important;
+    border:1px solid rgba(120,165,198,.22) !important;
+    border-radius:10px !important;
+    color:#DCEAF7 !important;
+    background:rgba(16,35,58,.58) !important;
+  }
+  header.wrap.nav > .navlinks > a:hover {
+    color:#FFFFFF !important;
+    border-color:rgba(66,217,255,.55) !important;
+    background:rgba(66,217,255,.10) !important;
+  }
+  header.wrap.nav .pui89-language-switch {
+    display:inline-flex !important;
+    flex:0 0 auto !important;
+    align-items:center !important;
+    flex-wrap:nowrap !important;
+    gap:8px !important;
+    min-height:42px !important;
+    margin:0 0 0 2px !important;
+    padding:5px 10px !important;
+    border:1px solid rgba(120,165,198,.3) !important;
+    border-radius:10px !important;
+    background:rgba(16,35,58,.72) !important;
+    white-space:nowrap !important;
+  }
+  header.wrap.nav .pui89-language-switch a,
+  header.wrap.nav .pui89-language-switch span,
+  header.wrap.nav .pui89-language-switch .is-current {
+    display:inline-flex !important;
+    align-items:center !important;
+    min-height:32px !important;
+    padding:5px 9px !important;
+    font-size:1rem !important;
+    font-weight:750 !important;
+    line-height:1.4 !important;
+    white-space:nowrap !important;
+  }
+  @media(max-width:620px) {
+    header.wrap.nav { padding-block:16px !important; gap:12px !important; }
+    header.wrap.nav > .navlinks { gap:7px !important; }
+    header.wrap.nav > .navlinks > a {
+      min-height:40px !important;
+      padding:8px 10px !important;
+      font-size:1rem !important;
+    }
+  }
+</style>
+
 </body>
 </html>
