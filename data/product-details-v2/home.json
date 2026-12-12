@@ -14,7 +14,7 @@
       },
       "value": {
         "en": "250–280 × 300–330 × 300–350 mm (W × D × H)",
-        "th": "250–280 × 300–330 × 300–350 mm (W × D × H)"
+        "th": "250–280 × 300–330 × 300–350 มม. (กว้าง × ลึก × สูง)"
       },
       "kind": "Preliminary target"
     },
@@ -25,7 +25,7 @@
       },
       "value": {
         "en": "Edge/local-first processing for essential functions",
-        "th": "Edge/local-first processing for essential functions"
+        "th": "ประมวลผลใน Edge/เครื่องเป็นหลักสำหรับฟังก์ชันสำคัญ"
       },
       "kind": "Architecture requirement"
     },
@@ -36,7 +36,7 @@
       },
       "value": {
         "en": "RGB / depth / thermal and environmental sensors as appropriate",
-        "th": "RGB / depth / thermal and environmental sensors as appropriate"
+        "th": "RGB / Depth / Thermal และเซ็นเซอร์สภาพแวดล้อมตามความเหมาะสม"
       },
       "kind": "Candidate interfaces"
     },
@@ -47,7 +47,7 @@
       },
       "value": {
         "en": "Fall, smoke/heat and abnormal-condition assistance",
-        "th": "Fall, smoke/heat and abnormal-condition assistance"
+        "th": "ช่วยสังเกตการหกล้ม ควัน/ความร้อน และสภาพผิดปกติ"
       },
       "kind": "Not a certified alarm"
     },
@@ -58,7 +58,7 @@
       },
       "value": {
         "en": "No face identification; no remote camera activation by default",
-        "th": "No face identification; no remote camera activation by default"
+        "th": "ไม่มีการระบุใบหน้า; ไม่เปิดกล้องจากระยะไกลเป็นค่าเริ่มต้น"
       },
       "kind": "Mandatory design constraint"
     },
@@ -69,7 +69,7 @@
       },
       "value": {
         "en": "Indoor operation; ingress rating and runtime TBD",
-        "th": "Indoor operation; ingress rating and runtime TBD"
+        "th": "ใช้งานภายในอาคาร; ระดับ IP และเวลาทำงานยัง TBD"
       },
       "kind": "Not specified"
     }
