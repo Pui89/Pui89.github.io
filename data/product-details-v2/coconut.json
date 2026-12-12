@@ -1,0 +1,271 @@
+{
+  "schema_version": "2.0",
+  "product_id": "PRODUCT-01",
+  "slug": "coconut",
+  "name": "Coconut Harvest AI",
+  "product_status": "SPECIFIED",
+  "hardware_status": "NOT YET VERIFIED",
+  "repository_url": "https://github.com/Pui89/Coconut-Harvest-AI",
+  "specifications": [
+    {
+      "label": {
+        "en": "Overall envelope",
+        "th": "ขนาดโดยรวม"
+      },
+      "value": {
+        "en": "2,400–2,800 × 1,350–1,600 × 1,650–1,950 mm (L × W × H; boom stowed)",
+        "th": "2,400–2,800 × 1,350–1,600 × 1,650–1,950 mm (L × W × H; boom stowed)"
+      },
+      "kind": "Preliminary target"
+    },
+    {
+      "label": {
+        "en": "Working reach",
+        "th": "ระยะเอื้อมทำงาน"
+      },
+      "value": {
+        "en": "0–30 m ground-based reach target; no tree climbing",
+        "th": "0–30 m ground-based reach target; no tree climbing"
+      },
+      "kind": "Engineering target"
+    },
+    {
+      "label": {
+        "en": "Maturity classes",
+        "th": "ระดับความสุก"
+      },
+      "value": {
+        "en": "Young Green · Mature Green · Yellow · Brown",
+        "th": "Young Green · Mature Green · Yellow · Brown"
+      },
+      "kind": "Four-stage classification"
+    },
+    {
+      "label": {
+        "en": "Spatial sensing",
+        "th": "การรับรู้เชิงพื้นที่"
+      },
+      "value": {
+        "en": "RGB / RGB-D candidate; calibrated 3D localization required",
+        "th": "RGB / RGB-D candidate; calibrated 3D localization required"
+      },
+      "kind": "Not hardware-verified"
+    },
+    {
+      "label": {
+        "en": "Payload / load rating",
+        "th": "น้ำหนักบรรทุก"
+      },
+      "value": {
+        "en": "TBD after structural and stability analysis",
+        "th": "TBD after structural and stability analysis"
+      },
+      "kind": "Not specified"
+    },
+    {
+      "label": {
+        "en": "Environment / ingress",
+        "th": "สภาพแวดล้อม / การป้องกัน"
+      },
+      "value": {
+        "en": "Orchard operation; IP rating TBD",
+        "th": "Orchard operation; IP rating TBD"
+      },
+      "kind": "Not specified"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": {
+        "en": "Product Overview & Value Proposition",
+        "th": "ภาพรวมผลิตภัณฑ์และคุณค่าที่นำเสนอ"
+      },
+      "summary": {
+        "en": "Ground-based AI-assisted coconut maturity assessment and a proposed harvesting workflow for tall palms.",
+        "th": "ระบบ AI ประเมินความสุกของมะพร้าวและสนับสนุนกระบวนการเก็บเกี่ยวจากพื้นดินสำหรับสวนมะพร้าวต้นสูง"
+      },
+      "evidence": {
+        "en": "Designed to reduce climbing exposure and improve traceable harvest decisions; user and worker studies remain required.",
+        "th": "มุ่งลดความเสี่ยงจากการปีนต้นและทำให้การตัดสินใจเก็บเกี่ยวตรวจสอบย้อนหลังได้ แต่ยังต้องศึกษาผู้ใช้และแรงงานจริง"
+      },
+      "status": "PROPOSED"
+    },
+    {
+      "id": "engineering",
+      "title": {
+        "en": "Current Engineering Status",
+        "th": "สถานะวิศวกรรมปัจจุบัน"
+      },
+      "summary": {
+        "en": "SPECIFIED — concept, software architecture and preliminary engineering requirements; no verified physical harvesting machine.",
+        "th": "SPECIFIED — มีแนวคิด สถาปัตยกรรมซอฟต์แวร์ และข้อกำหนดวิศวกรรมเบื้องต้น ยังไม่มีเครื่องเก็บเกี่ยวจริงที่ผ่านการยืนยัน"
+      },
+      "evidence": {
+        "en": "A software prototype or simulation claim must cite its exact repository artifact and test record.",
+        "th": "การอ้างว่ามีซอฟต์แวร์ต้นแบบหรือ Simulation ต้องอ้างอิงไฟล์และรายงานทดสอบจริง"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "hardware",
+      "title": {
+        "en": "Key Hardware & Physical Specifications",
+        "th": "ฮาร์ดแวร์และข้อกำหนดทางกายภาพ"
+      },
+      "summary": {
+        "en": "Ground-based mobile platform, articulated boom/arm, stabilisation, guarded tool interface and collection workflow are proposed.",
+        "th": "เสนอแพลตฟอร์มทำงานจากพื้นดิน บูม/แขนกล ระบบทรงตัว จุดต่อเครื่องมือตัดที่มีการ์ด และกระบวนการรับผล"
+      },
+      "evidence": {
+        "en": "0–30 m reach is a target, not a demonstrated operating envelope; payload, stability, wind limits and IP rating are TBD.",
+        "th": "ระยะเอื้อม 0–30 เมตรเป็นเป้าหมาย ยังไม่ใช่ความสามารถที่พิสูจน์แล้ว; น้ำหนักบรรทุก เสถียรภาพ ขีดจำกัดลม และ IP Rating ยังไม่กำหนด"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "ai",
+      "title": {
+        "en": "AI & Perception Capabilities",
+        "th": "ความสามารถ AI และการรับรู้"
+      },
+      "summary": {
+        "en": "Proposed coconut/bunch detection, four-stage maturity assessment, target tracking, RGB-D depth, 3D localization and uncertainty estimation.",
+        "th": "เสนอการตรวจจับผล/ทะลายมะพร้าว ประเมินความสุก 4 ระยะ ติดตามเป้าหมาย ประเมิน Depth ด้วย RGB-D ระบุตำแหน่ง 3 มิติ และประเมินความไม่แน่นอน"
+      },
+      "evidence": {
+        "en": "Colour is an observation cue, not a stand-alone harvest decision; maturity, readiness and operator selection must remain distinct.",
+        "th": "สีเป็นเพียงข้อมูลประกอบ ไม่ใช่เกณฑ์ตัดสินใจเพียงอย่างเดียว ต้องแยกความสุก ความพร้อมเก็บเกี่ยว และการเลือกของผู้ปฏิบัติงาน"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "core",
+      "title": {
+        "en": "Shared AI Core Integration",
+        "th": "การเชื่อมต่อ Shared AI Core"
+      },
+      "summary": {
+        "en": "Reuse Shared AI Core video/image, segmentation, depth/3D, temporal tracking, uncertainty and evidence contracts where task fit is demonstrated.",
+        "th": "ใช้ความสามารถกลางด้านภาพ/วิดีโอ Segmentation, Depth/3D, Temporal Tracking, Uncertainty และ Evidence Contract เมื่อพิสูจน์ความเหมาะสมกับงาน"
+      },
+      "evidence": {
+        "en": "Model IDs, checkpoint hashes, licences and task-level readiness must resolve from the central registry; no model is implied approved by this page.",
+        "th": "รหัสโมเดล Hash ของ Checkpoint ใบอนุญาต และความพร้อมรายงานต้องอ้างจากทะเบียนกลาง หน้านี้ไม่ได้อนุมัติโมเดลใด"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "architecture",
+      "title": {
+        "en": "System Architecture & Interfaces",
+        "th": "สถาปัตยกรรมระบบและอินเทอร์เฟซ"
+      },
+      "summary": {
+        "en": "Camera/sensor inputs → quality and calibration checks → detection/maturity → 3D target and uncertainty → operator review → separately controlled machine interface.",
+        "th": "ข้อมูลกล้อง/เซ็นเซอร์ → ตรวจคุณภาพและ Calibration → ตรวจจับ/ประเมินความสุก → เป้าหมาย 3 มิติและความไม่แน่นอน → ผู้ปฏิบัติงานตรวจสอบ → อินเทอร์เฟซเครื่องจักรที่แยกการควบคุม"
+      },
+      "evidence": {
+        "en": "AI output is an Action Proposal only; no direct model-to-cutter or actuator command path.",
+        "th": "ผล AI เป็นเพียงข้อเสนอการดำเนินการ ไม่มีเส้นทางสั่งใบมีดหรือ Actuator โดยตรงจากโมเดล"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "safety",
+      "title": {
+        "en": "Safety Architecture & Human-in-the-Loop",
+        "th": "สถาปัตยกรรมความปลอดภัยและมนุษย์ควบคุม"
+      },
+      "summary": {
+        "en": "Deterministic gates cover confidence, calibration, target occlusion, reachability, stability, wind, people-in-zone, tool guard and emergency stop.",
+        "th": "Safety Gate แบบกำหนดแน่นอนครอบคลุมความมั่นใจ Calibration การบังเป้าหมาย ระยะเอื้อม เสถียรภาพ ลม บุคคลในเขตทำงาน การ์ดเครื่องมือตัด และ Emergency Stop"
+      },
+      "evidence": {
+        "en": "Operator authorises each consequential cut; any failed gate blocks the proposal and requires safe stop/manual recovery.",
+        "th": "ผู้ปฏิบัติงานอนุมัติการตัดทุกครั้ง หาก Gate ใดไม่ผ่านต้องระงับข้อเสนอและเข้าสู่ Safe Stop/กู้คืนด้วยคน"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "testing",
+      "title": {
+        "en": "Testing, Benchmarking & Validation",
+        "th": "การทดสอบ Benchmark และการตรวจสอบยืนยัน"
+      },
+      "summary": {
+        "en": "Define class-wise precision/recall, maturity agreement, localization error, uncertainty calibration, reachability and safety-gate tests.",
+        "th": "กำหนดการวัด Precision/Recall รายคลาส ความสอดคล้องการประเมินความสุก ความคลาดเคลื่อนตำแหน่ง การ Calibration ความไม่แน่นอน Reachability และ Safety Gate"
+      },
+      "evidence": {
+        "en": "No field accuracy, cut success rate or safe reach performance is claimed without a retained test report.",
+        "th": "ยังไม่กล่าวอ้างความแม่นยำภาคสนาม อัตราตัดสำเร็จ หรือระยะเอื้อมที่ปลอดภัยหากไม่มีรายงานทดสอบ"
+      },
+      "status": "NOT YET VERIFIED"
+    },
+    {
+      "id": "governance",
+      "title": {
+        "en": "Dataset, Model & IP Governance",
+        "th": "การกำกับดูแล Dataset โมเดล และทรัพย์สินทางปัญญา"
+      },
+      "summary": {
+        "en": "Record image/video provenance, commercial AI-training rights, orchard consent, personal-data minimisation, annotation QA and group-based splits.",
+        "th": "บันทึกแหล่งที่มาภาพ/วิดีโอ สิทธิฝึก AI เชิงพาณิชย์ ความยินยอมสวน การลดข้อมูลส่วนบุคคล คุณภาพ Annotation และการแบ่งชุดข้อมูลตามกลุ่ม"
+      },
+      "evidence": {
+        "en": "Unknown licence, unclear provenance or prohibited origin/control remains HOLD/REJECT under PUI89 policy.",
+        "th": "ใบอนุญาตหรือแหล่งที่มาไม่ชัดเจน หรือทรัพยากรที่ขัดนโยบายแหล่งกำเนิด/การควบคุม ให้ HOLD/REJECT"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "use",
+      "title": {
+        "en": "Target Use Cases & Operating Environments",
+        "th": "กรณีใช้งานและสภาพแวดล้อมเป้าหมาย"
+      },
+      "summary": {
+        "en": "Coconut plantations, orchard surveys, harvest planning and supervised harvesting trials after machine and site safety approval.",
+        "th": "สวนมะพร้าว การสำรวจสวน วางแผนเก็บเกี่ยว และทดลองเก็บเกี่ยวภายใต้การควบคุมหลังอนุมัติความปลอดภัยเครื่องจักรและพื้นที่"
+      },
+      "evidence": {
+        "en": "No tree climbing by the robot; no operation near people without a controlled exclusion zone.",
+        "th": "หุ่นยนต์ไม่ปีนต้นไม้ และห้ามทำงานใกล้บุคคลโดยไม่มีเขตกั้นควบคุม"
+      },
+      "status": "PROPOSED"
+    },
+    {
+      "id": "roadmap",
+      "title": {
+        "en": "Development Roadmap & Readiness",
+        "th": "แผนพัฒนาและความพร้อม"
+      },
+      "summary": {
+        "en": "Requirements and data rights → offline perception baseline → synthetic/simulation evaluation → calibrated sensor and arm integration → supervised orchard trials → independent validation.",
+        "th": "ข้อกำหนดและสิทธิข้อมูล → โมเดลรับรู้ Offline → ประเมินด้วยข้อมูลสังเคราะห์/Simulation → เชื่อมเซ็นเซอร์และแขนกลที่ Calibration แล้ว → ทดลองสวนแบบมีผู้ควบคุม → ตรวจสอบอิสระ"
+      },
+      "evidence": {
+        "en": "Hardware build, field trials and certification are future gates, not completed milestones.",
+        "th": "การสร้างฮาร์ดแวร์ ทดลองภาคสนาม และรับรองมาตรฐานเป็นขั้นตอนอนาคต ไม่ใช่ผลงานที่เสร็จแล้ว"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "docs",
+      "title": {
+        "en": "Technical Documentation & Resources",
+        "th": "เอกสารทางเทคนิคและแหล่งข้อมูล"
+      },
+      "summary": {
+        "en": "See the Coconut Harvest AI repository and the approved product architecture, requirements, dataset manifests and test evidence.",
+        "th": "ดู Repository ของ Coconut Harvest AI และเอกสารสถาปัตยกรรม ข้อกำหนด Manifest ชุดข้อมูล และหลักฐานทดสอบที่ผ่านอนุมัติ"
+      },
+      "evidence": {
+        "en": "Only published, versioned artefacts with evidence references should be linked as completed work.",
+        "th": "เชื่อมเฉพาะเอกสารที่เผยแพร่ มีเวอร์ชัน และมีหลักฐานอ้างอิง"
+      },
+      "status": "SPECIFIED"
+    }
+  ]
+}
