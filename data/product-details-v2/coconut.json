@@ -14,7 +14,7 @@
       },
       "value": {
         "en": "2,400–2,800 × 1,350–1,600 × 1,650–1,950 mm (L × W × H; boom stowed)",
-        "th": "2,400–2,800 × 1,350–1,600 × 1,650–1,950 mm (L × W × H; boom stowed)"
+        "th": "2,400–2,800 × 1,350–1,600 × 1,650–1,950 มม. (ยาว × กว้าง × สูง; พับบูม)"
       },
       "kind": "Preliminary target"
     },
@@ -25,7 +25,7 @@
       },
       "value": {
         "en": "0–30 m ground-based reach target; no tree climbing",
-        "th": "0–30 m ground-based reach target; no tree climbing"
+        "th": "เป้าหมายระยะเอื้อมจากพื้น 0–30 เมตร; ไม่ปีนต้นไม้"
       },
       "kind": "Engineering target"
     },
@@ -36,7 +36,7 @@
       },
       "value": {
         "en": "Young Green · Mature Green · Yellow · Brown",
-        "th": "Young Green · Mature Green · Yellow · Brown"
+        "th": "เขียวอ่อน · เขียวแก่ · เหลือง · น้ำตาล"
       },
       "kind": "Four-stage classification"
     },
@@ -47,7 +47,7 @@
       },
       "value": {
         "en": "RGB / RGB-D candidate; calibrated 3D localization required",
-        "th": "RGB / RGB-D candidate; calibrated 3D localization required"
+        "th": "RGB / RGB-D เป็นตัวเลือก; ต้อง Calibration ตำแหน่ง 3 มิติ"
       },
       "kind": "Not hardware-verified"
     },
@@ -58,7 +58,7 @@
       },
       "value": {
         "en": "TBD after structural and stability analysis",
-        "th": "TBD after structural and stability analysis"
+        "th": "TBD หลังวิเคราะห์โครงสร้างและเสถียรภาพ"
       },
       "kind": "Not specified"
     },
@@ -69,7 +69,7 @@
       },
       "value": {
         "en": "Orchard operation; IP rating TBD",
-        "th": "Orchard operation; IP rating TBD"
+        "th": "การทำงานในสวน; ระดับ IP ยัง TBD"
       },
       "kind": "Not specified"
     }
