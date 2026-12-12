@@ -1,0 +1,271 @@
+{
+  "schema_version": "2.0",
+  "product_id": "PRODUCT-04",
+  "slug": "nomad",
+  "name": "PUI89 AI NOMAD",
+  "product_status": "SPECIFIED",
+  "hardware_status": "NOT YET VERIFIED",
+  "repository_url": "https://github.com/Pui89/AI-Mobile-Assistant-Robot",
+  "specifications": [
+    {
+      "label": {
+        "en": "Form factor",
+        "th": "รูปแบบโครงสร้าง"
+      },
+      "value": {
+        "en": "Upright four-wheel mobile assistant with integrated handle",
+        "th": "ผู้ช่วยเคลื่อนที่สี่ล้อทรงตั้ง พร้อมมือจับในตัว"
+      },
+      "kind": "Specified concept"
+    },
+    {
+      "label": {
+        "en": "Envelope",
+        "th": "ขนาด"
+      },
+      "value": {
+        "en": "600–680 mm H × 380–420 mm W × 250–300 mm D",
+        "th": "สูง 600–680 มม. × กว้าง 380–420 มม. × ลึก 250–300 มม."
+      },
+      "kind": "Preliminary target"
+    },
+    {
+      "label": {
+        "en": "Storage / empty mass",
+        "th": "พื้นที่จัดเก็บ / น้ำหนักเปล่า"
+      },
+      "value": {
+        "en": "TBD; do not reuse superseded volume or mass estimates",
+        "th": "TBD; ไม่ใช้ค่าปริมาตรหรือน้ำหนักประมาณการรุ่นก่อน"
+      },
+      "kind": "Not specified"
+    },
+    {
+      "label": {
+        "en": "Mobility modes",
+        "th": "โหมดการเคลื่อนที่"
+      },
+      "value": {
+        "en": "Side-by-side primary; follow secondary; crowd/constrained, manual and safe-stop modes",
+        "th": "เคลื่อนที่ข้างผู้ใช้เป็นหลัก; ติดตามเป็นโหมดรอง; โหมดฝูงชน/พื้นที่จำกัด เข็นมือ และหยุดปลอดภัย"
+      },
+      "kind": "Proposed behaviour"
+    },
+    {
+      "label": {
+        "en": "Sensing",
+        "th": "เซ็นเซอร์"
+      },
+      "value": {
+        "en": "Camera and depth perception; exact camera count and LiDAR integration TBD",
+        "th": "กล้องและการรับรู้ความลึก; จำนวนกล้องและการติดตั้ง LiDAR ยัง TBD"
+      },
+      "kind": "Candidate interfaces"
+    },
+    {
+      "label": {
+        "en": "Environment",
+        "th": "สภาพแวดล้อม"
+      },
+      "value": {
+        "en": "Supervised short-range public and semi-public environments",
+        "th": "พื้นที่สาธารณะและกึ่งสาธารณะระยะใกล้ภายใต้การกำกับ"
+      },
+      "kind": "Operating envelope unvalidated"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": {
+        "en": "Product Overview & Value Proposition",
+        "th": "ภาพรวมผลิตภัณฑ์และคุณค่าที่นำเสนอ"
+      },
+      "summary": {
+        "en": "An upright four-wheel mobile assistant with an integrated handle, practical storage and user-directed personal assistance.",
+        "th": "หุ่นยนต์ผู้ช่วยเคลื่อนที่สี่ล้อทรงตั้ง มีมือจับในตัว พื้นที่จัดเก็บ และการช่วยเหลือส่วนบุคคลตามการกำกับของผู้ใช้"
+      },
+      "evidence": {
+        "en": "NOMAD is a mobile assistant robot, not a quadruped and not an autonomous travel companion operating without supervision.",
+        "th": "NOMAD เป็นหุ่นยนต์ผู้ช่วยเคลื่อนที่ ไม่ใช่หุ่นยนต์สี่ขา และไม่ใช่เพื่อนเดินทางอัตโนมัติที่ทำงานโดยไม่มีผู้กำกับ"
+      },
+      "status": "PROPOSED"
+    },
+    {
+      "id": "engineering",
+      "title": {
+        "en": "Current Engineering Status",
+        "th": "สถานะวิศวกรรมปัจจุบัน"
+      },
+      "summary": {
+        "en": "SPECIFIED — upright four-wheel form, integrated handle, user-led mobility modes and safety requirements; hardware is NOT YET VERIFIED.",
+        "th": "SPECIFIED — กำหนดรูปทรงสี่ล้อทรงตั้ง มือจับในตัว รูปแบบเคลื่อนที่ตามผู้ใช้ และข้อกำหนดความปลอดภัยแล้ว ฮาร์ดแวร์ยัง NOT YET VERIFIED"
+      },
+      "evidence": {
+        "en": "Camera count, storage capacity, empty mass, battery and autonomous following performance remain unverified/TBD.",
+        "th": "จำนวนกล้อง ความจุจัดเก็บ น้ำหนักเปล่า แบตเตอรี่ และสมรรถนะการติดตามอัตโนมัติยังไม่ยืนยัน/TBD"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "hardware",
+      "title": {
+        "en": "Key Hardware & Physical Specifications",
+        "th": "ฮาร์ดแวร์และข้อกำหนดทางกายภาพ"
+      },
+      "summary": {
+        "en": "Four small wheels underneath, upright enclosure, integrated handle, storage, local compute, battery and guarded drive modules.",
+        "th": "สี่ล้อขนาดเล็กด้านล่าง ตัวถังทรงตั้ง มือจับในตัว พื้นที่จัดเก็บ ระบบประมวลผลในเครื่อง แบตเตอรี่ และชุดขับเคลื่อนที่มีการป้องกัน"
+      },
+      "evidence": {
+        "en": "Exact wheelbase, centre of gravity, payload, braking, tip stability, ingress and runtime require engineering tests.",
+        "th": "ระยะฐานล้อ จุดศูนย์ถ่วง Payload เบรก เสถียรภาพการคว่ำ IP Rating และระยะเวลาทำงานต้องทดสอบทางวิศวกรรม"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "ai",
+      "title": {
+        "en": "AI & Perception Capabilities",
+        "th": "ความสามารถ AI และการรับรู้"
+      },
+      "summary": {
+        "en": "Candidate capabilities include user-relative perception, obstacle/crowd awareness, safe path proposals, proximity alerts and owner-separation alerts.",
+        "th": "ความสามารถที่เสนอ ได้แก่ รับรู้ตำแหน่งเทียบกับผู้ใช้ รับรู้สิ่งกีดขวาง/ฝูงชน เสนอเส้นทางปลอดภัย แจ้งเตือนระยะใกล้ และแจ้งเตือนเมื่อแยกจากเจ้าของ"
+      },
+      "evidence": {
+        "en": "Person following is secondary to side-by-side assistance and must remain supervised; no biometric identity recognition is required.",
+        "th": "การติดตามบุคคลเป็นโหมดรองจากการเคลื่อนที่ข้างผู้ใช้และต้องมีผู้กำกับ ไม่จำเป็นต้องใช้การจดจำอัตลักษณ์ชีวมิติ"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "core",
+      "title": {
+        "en": "Shared AI Core Integration",
+        "th": "การเชื่อมต่อ Shared AI Core"
+      },
+      "summary": {
+        "en": "Reuse Shared AI Core video, detection, depth, tracking, temporal prediction, crowd/obstacle reasoning and uncertainty contracts.",
+        "th": "ใช้ Video, Detection, Depth, Tracking, Temporal Prediction, การรับรู้ฝูงชน/สิ่งกีดขวาง และ Uncertainty Contract จาก Shared AI Core"
+      },
+      "evidence": {
+        "en": "Exact model/task routing and approved checkpoints must come from the central registry and resource qualification.",
+        "th": "การ Route โมเดล/งานและ Checkpoint ที่อนุมัติต้องมาจากทะเบียนกลางและผ่านการตรวจทรัพยากร"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "architecture",
+      "title": {
+        "en": "System Architecture & Interfaces",
+        "th": "สถาปัตยกรรมระบบและอินเทอร์เฟซ"
+      },
+      "summary": {
+        "en": "On-device sensors → person-relative and obstacle perception → motion proposal → deterministic mobility gate → supervised motor controller.",
+        "th": "เซ็นเซอร์บนอุปกรณ์ → รับรู้ผู้ใช้และสิ่งกีดขวาง → ข้อเสนอการเคลื่อนที่ → Deterministic Mobility Gate → ตัวควบคุมมอเตอร์ภายใต้การกำกับ"
+      },
+      "evidence": {
+        "en": "AI proposes movement; the safety controller independently limits speed, clearance and stopping behaviour.",
+        "th": "AI เสนอการเคลื่อนที่ ส่วน Safety Controller จำกัดความเร็ว ระยะปลอดภัย และการหยุดอย่างอิสระ"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "safety",
+      "title": {
+        "en": "Safety Architecture & Human-in-the-Loop",
+        "th": "สถาปัตยกรรมความปลอดภัยและมนุษย์ควบคุม"
+      },
+      "summary": {
+        "en": "Gates cover crowd density, obstacle clearance, localization confidence, wheel slip, tilt, speed, braking, battery, lost-user state and manual stop.",
+        "th": "Gate ครอบคลุมความหนาแน่นฝูงชน ระยะสิ่งกีดขวาง ความมั่นใจ Localization การลื่นของล้อ การเอียง ความเร็ว เบรก แบตเตอรี่ สถานะแยกจากผู้ใช้ และ Manual Stop"
+      },
+      "evidence": {
+        "en": "Manual handling and accessible emergency stop must remain available; loss of confidence causes controlled stop, not pursuit.",
+        "th": "ต้องยก/เข็นด้วยมือและหยุดฉุกเฉินได้ เมื่อความมั่นใจลดลงให้หยุดอย่างควบคุม ไม่ไล่ติดตามผู้ใช้"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "testing",
+      "title": {
+        "en": "Testing, Benchmarking & Validation",
+        "th": "การทดสอบ Benchmark และการตรวจสอบยืนยัน"
+      },
+      "summary": {
+        "en": "Measure person-relative tracking error, obstacle/crowd clearance, stopping distance, false separation alerts, tip stability and battery/runtime.",
+        "th": "วัดความคลาดเคลื่อนการติดตามผู้ใช้ ระยะหลบสิ่งกีดขวาง/ฝูงชน ระยะหยุด False Alert การแยกจากผู้ใช้ เสถียรภาพการคว่ำ และแบตเตอรี่"
+      },
+      "evidence": {
+        "en": "Public-space performance and safe crowd operation are NOT YET VERIFIED.",
+        "th": "สมรรถนะในพื้นที่สาธารณะและการทำงานในฝูงชนอย่างปลอดภัยยัง NOT YET VERIFIED"
+      },
+      "status": "NOT YET VERIFIED"
+    },
+    {
+      "id": "governance",
+      "title": {
+        "en": "Dataset, Model & IP Governance",
+        "th": "การกำกับดูแล Dataset โมเดล และทรัพย์สินทางปัญญา"
+      },
+      "summary": {
+        "en": "Use privacy-by-design, visible sensor state, local processing, minimal event data and commercial rights for all model/data/software components.",
+        "th": "ใช้ Privacy-by-Design แสดงสถานะเซ็นเซอร์ ประมวลผลในเครื่อง เก็บข้อมูลเหตุการณ์เท่าที่จำเป็น และตรวจสิทธิการค้าโมเดล/ข้อมูล/ซอฟต์แวร์"
+      },
+      "evidence": {
+        "en": "No remote camera activation by default; avoid face identification and unnecessary cloud uploads.",
+        "th": "ไม่มีการเปิดกล้องจากระยะไกลเป็นค่าเริ่มต้น หลีกเลี่ยงการระบุตัวบุคคลและอัปโหลด Cloud ที่ไม่จำเป็น"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "use",
+      "title": {
+        "en": "Target Use Cases & Operating Environments",
+        "th": "กรณีใช้งานและสภาพแวดล้อมเป้าหมาย"
+      },
+      "summary": {
+        "en": "Airports, stations, campuses, hotels, malls and pedestrian areas only within a defined supervised operating envelope and venue permission.",
+        "th": "สนามบิน สถานี มหาวิทยาลัย โรงแรม ศูนย์การค้า และทางเดินคน เฉพาะในขอบเขตที่กำหนด มีผู้กำกับ และได้รับอนุญาตจากสถานที่"
+      },
+      "evidence": {
+        "en": "No unsupervised road crossing, stairs or dense-crowd operation until specifically engineered and validated.",
+        "th": "ห้ามข้ามถนน ใช้บันได หรือทำงานในฝูงชนหนาแน่นโดยไร้ผู้กำกับ จนกว่าจะออกแบบและตรวจสอบเฉพาะด้าน"
+      },
+      "status": "PROPOSED"
+    },
+    {
+      "id": "roadmap",
+      "title": {
+        "en": "Development Roadmap & Readiness",
+        "th": "แผนพัฒนาและความพร้อม"
+      },
+      "summary": {
+        "en": "Freeze envelope and UX → perception/synthetic crowd tests → drive-base simulation → supervised prototype integration → indoor mobility trials → public-space safety validation.",
+        "th": "กำหนดขนาดและ UX → ทดสอบ Perception/ฝูงชนสังเคราะห์ → Simulation ฐานขับเคลื่อน → เชื่อมต้นแบบภายใต้การกำกับ → ทดลองในอาคาร → ตรวจสอบความปลอดภัยพื้นที่สาธารณะ"
+      },
+      "evidence": {
+        "en": "Manufacturing, airline baggage compliance and public deployment remain separate future gates.",
+        "th": "การผลิต การผ่านข้อกำหนดสัมภาระสายการบิน และการใช้งานสาธารณะเป็นขั้นตอนอนาคตแยกต่างหาก"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "docs",
+      "title": {
+        "en": "Technical Documentation & Resources",
+        "th": "เอกสารทางเทคนิคและแหล่งข้อมูล"
+      },
+      "summary": {
+        "en": "See the NOMAD repository and current product page for the upright four-wheel design, user-led modes, sensor proposal and safety requirements.",
+        "th": "ดู Repository ของ NOMAD และหน้า Product ปัจจุบัน สำหรับรูปแบบสี่ล้อทรงตั้ง โหมดตามผู้ใช้ ข้อเสนอเซ็นเซอร์ และข้อกำหนดความปลอดภัย"
+      },
+      "evidence": {
+        "en": "Superseded suitcase-volume and mass targets must not be presented as current approved specifications.",
+        "th": "ห้ามนำเป้าหมายปริมาตรและน้ำหนักกระเป๋ารุ่นเก่าที่ถูกแทนที่มาแสดงเป็นสเปกปัจจุบัน"
+      },
+      "status": "SPECIFIED"
+    }
+  ]
+}
