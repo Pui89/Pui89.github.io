@@ -14,18 +14,18 @@
       },
       "value": {
         "en": "Five-seat, medium-size SUV concept",
-        "th": "Five-seat, medium-size SUV concept"
+        "th": "แนวคิด SUV ขนาดกลาง 5 ที่นั่ง"
       },
       "kind": "Design direction"
     },
     {
       "label": {
         "en": "Envelope",
-        "th": "ขนาด"
+        "th": "ขนาดโดยรวม"
       },
       "value": {
         "en": "4,800–4,950 × 1,900–1,980 × 1,750–1,850 mm (L × W × H; mirrors excluded)",
-        "th": "4,800–4,950 × 1,900–1,980 × 1,750–1,850 mm (L × W × H; mirrors excluded)"
+        "th": "4,800–4,950 × 1,900–1,980 × 1,750–1,850 มม. (ยาว × กว้าง × สูง; ไม่รวมกระจก)"
       },
       "kind": "Preliminary target"
     },
@@ -36,7 +36,7 @@
       },
       "value": {
         "en": "Full Hybrid (HEV) first evaluation; RWD-first direction",
-        "th": "Full Hybrid (HEV) first evaluation; RWD-first direction"
+        "th": "ประเมิน Full Hybrid (HEV) เป็นลำดับแรก; แนวทางขับเคลื่อนล้อหลัง"
       },
       "kind": "Not selected/validated"
     },
@@ -47,7 +47,7 @@
       },
       "value": {
         "en": "700 mm preliminary engineering target",
-        "th": "700 mm preliminary engineering target"
+        "th": "เป้าหมายวิศวกรรมเบื้องต้น 700 มม."
       },
       "kind": "Not validated"
     },
@@ -58,7 +58,7 @@
       },
       "value": {
         "en": "Advisory only; no steering, throttle or brake command",
-        "th": "Advisory only; no steering, throttle or brake command"
+        "th": "ให้คำแนะนำเท่านั้น; ไม่มีคำสั่งพวงมาลัย คันเร่ง หรือเบรก"
       },
       "kind": "Mandatory safety boundary"
     },
@@ -69,7 +69,7 @@
       },
       "value": {
         "en": "TBD after vehicle architecture and regulatory analysis",
-        "th": "TBD after vehicle architecture and regulatory analysis"
+        "th": "TBD หลังวิเคราะห์สถาปัตยกรรมรถและข้อกำหนด"
       },
       "kind": "Not specified"
     }
