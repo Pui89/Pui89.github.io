@@ -21,7 +21,7 @@
     },
     "product_id": {
       "type": "string",
-      "pattern": "^PUI89-P0[1-6]$"
+      "pattern": "^PRODUCT-0[1-6]$"
     },
     "slug": {
       "type": "string"
