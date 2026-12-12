@@ -433,4 +433,18 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://pui89.github.io/hardware-readiness-th.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pui89.github.io/hardware-readiness.html"/>
   </url>
+  <url>
+    <loc>https://pui89.github.io/qr-center.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pui89.github.io/qr-center.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pui89.github.io/qr-center-th.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pui89.github.io/qr-center.html"/>
+  </url>
+  <url>
+    <loc>https://pui89.github.io/qr-center-th.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pui89.github.io/qr-center.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pui89.github.io/qr-center-th.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pui89.github.io/qr-center.html"/>
+  </url>
 </urlset>
