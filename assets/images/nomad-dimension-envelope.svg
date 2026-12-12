@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 980" role="img" aria-labelledby="title desc">
 <title id="title">PUI89 AI NOMAD proposed suitcase dimensions and load targets</title>
-<desc id="desc">Concept dimension sheet for an upright suitcase-style four-wheel AI companion. Proposed envelope 45 to 50 centimetres high, 32 to 35 centimetres wide and 23 to 27 centimetres deep. Proposed empty mass: 6 kg primary target (5 kg stretch; preferred practical range 6–7 kg); recommended belongings 3–4 kg; maximum payload 5 kg; derived maximum operating mass 11 kg at the 6 kg primary target. Not to scale; unmeasured targets only.</desc>
+<desc id="desc">Concept dimension sheet for an upright suitcase-style four-wheel AI companion. Preliminary overall envelope 55 cm high × 35 cm wide × 25 cm deep, including wheels with handle retracted. Usable storage target 35–40 L; external geometric envelope approximately 48 L. Empty-mass target 8–9 kg; preliminary complete-mass design ceiling 10 kg. Payload and final packaging remain subject to engineering. Unmeasured targets only.</desc>
 <defs>
  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#10243a"/><stop offset="1" stop-color="#071426"/></linearGradient>
  <linearGradient id="body" x2="1" y2="1"><stop stop-color="#294761"/><stop offset=".55" stop-color="#10263c"/><stop offset="1" stop-color="#091626"/></linearGradient>
@@ -25,9 +25,9 @@
 <rect x="255" y="735" width="72" height="55" rx="18" class="wheel"/>
 <rect x="393" y="735" width="72" height="55" rx="18" class="wheel"/>
 <path d="M160 250H190M160 750H190M175 250V750" class="line"/>
-<text x="135" y="510" class="dim" transform="rotate(-90 135 510)">45–50 cm H</text>
+<text x="135" y="510" class="dim" transform="rotate(-90 135 510)">55 cm H</text>
 <path d="M210 820V845M510 820V845M210 835H510" class="line"/>
-<text x="360" y="875" text-anchor="middle" class="dim">32–35 cm W</text>
+<text x="360" y="875" text-anchor="middle" class="dim">35 cm W</text>
 <!-- Side view -->
 <text x="720" y="190" class="label">SIDE VIEW</text>
 <rect x="700" y="250" width="235" height="500" rx="34" fill="url(#body)" stroke="#58728b" stroke-width="5"/>
@@ -35,19 +35,19 @@
 <rect x="745" y="735" width="65" height="55" rx="18" class="wheel"/>
 <rect x="830" y="735" width="65" height="55" rx="18" class="wheel"/>
 <path d="M700 820V845M935 820V845M700 835H935" class="line"/>
-<text x="818" y="875" text-anchor="middle" class="dim">23–27 cm D</text>
+<text x="818" y="875" text-anchor="middle" class="dim">25 cm D</text>
 <!-- top view -->
 <text x="1090" y="190" class="label">TOP VIEW</text>
 <rect x="1070" y="260" width="250" height="190" rx="30" fill="url(#body)" stroke="#58728b" stroke-width="5"/>
 <rect x="1095" y="285" width="200" height="140" rx="20" fill="none" stroke="#83efff" stroke-opacity=".5" stroke-width="3"/>
 <path d="M1070 490V515M1320 490V515M1070 505H1320" class="line"/>
-<text x="1195" y="545" text-anchor="middle" class="dim">32–35 cm W</text>
+<text x="1195" y="545" text-anchor="middle" class="dim">35 cm W</text>
 <!-- load panel -->
 <rect x="1010" y="610" width="340" height="240" rx="22" fill="#10283d" stroke="#35516a" stroke-width="2"/>
-<text x="1040" y="655" class="label">MASS &amp; BELONGINGS</text>
-<text x="1040" y="700" class="dim">6 kg empty target</text>
-<text x="1040" y="740" class="dim">3–4 kg everyday</text>
-<text x="1040" y="780" class="dim">5 kg max payload</text>
-<text x="1040" y="820" class="dim">11 kg max loaded</text>
+<text x="1040" y="655" class="label">STORAGE &amp; MASS TARGETS</text>
+<text x="1040" y="700" class="dim">8–9 kg empty target</text>
+<text x="1040" y="740" class="dim">35–40 L usable storage</text>
+<text x="1040" y="780" class="dim">Payload TBD</text>
+<text x="1040" y="820" class="dim">10 kg complete-mass ceiling</text>
 <text x="70" y="930" class="small">All dimensions and mass figures are proposed targets, not measured prototype specifications or a certified payload rating.</text>
 </svg>

@@ -13,8 +13,8 @@
         "th": "รูปแบบโครงสร้าง"
       },
       "value": {
-        "en": "Upright four-wheel mobile assistant with integrated handle",
-        "th": "ผู้ช่วยเคลื่อนที่สี่ล้อทรงตั้ง พร้อมมือจับในตัว"
+        "en": "Upright smart-suitcase AI companion with practical storage, four integrated wheels and retractable handle",
+        "th": "กระเป๋าอัจฉริยะผู้ช่วยเดินทางทรงตั้งตรง มีพื้นที่เก็บของ ล้อ 4 ล้อ และด้ามจับยืดหด"
       },
       "kind": "Specified concept"
     },
@@ -24,8 +24,8 @@
         "th": "ขนาด"
       },
       "value": {
-        "en": "600–680 mm H × 380–420 mm W × 250–300 mm D",
-        "th": "สูง 600–680 มม. × กว้าง 380–420 มม. × ลึก 250–300 มม."
+        "en": "550 mm H × 350 mm W × 250 mm D (55 × 35 × 25 cm, including wheels)",
+        "th": "สูง 550 มม. × กว้าง 350 มม. × ลึก 250 มม. (55 × 35 × 25 ซม. รวมล้อ)"
       },
       "kind": "Preliminary target"
     },
@@ -35,10 +35,10 @@
         "th": "พื้นที่จัดเก็บ / น้ำหนักเปล่า"
       },
       "value": {
-        "en": "TBD; do not reuse superseded volume or mass estimates",
-        "th": "TBD; ไม่ใช้ค่าปริมาตรหรือน้ำหนักประมาณการรุ่นก่อน"
+        "en": "35–40 L usable-storage target; 8–9 kg empty-mass target; preliminary complete-mass ceiling 10 kg. All are unvalidated engineering targets.",
+        "th": "พื้นที่เก็บของใช้งานจริงเป้าหมาย 35–40 ลิตร; น้ำหนักตัวเปล่าเป้าหมาย 8–9 กก.; เพดานน้ำหนักรวมเบื้องต้น 10 กก. ทั้งหมดเป็นเป้าหมายทางวิศวกรรมที่ยังไม่ผ่านการยืนยัน"
       },
-      "kind": "Not specified"
+      "kind": "Preliminary target"
     },
     {
       "label": {
@@ -86,8 +86,8 @@
         "th": "หุ่นยนต์ผู้ช่วยเคลื่อนที่สี่ล้อทรงตั้ง มีมือจับในตัว พื้นที่จัดเก็บ และการช่วยเหลือส่วนบุคคลตามการกำกับของผู้ใช้"
       },
       "evidence": {
-        "en": "NOMAD is a mobile assistant robot, not a quadruped and not an autonomous travel companion operating without supervision.",
-        "th": "NOMAD เป็นหุ่นยนต์ผู้ช่วยเคลื่อนที่ ไม่ใช่หุ่นยนต์สี่ขา และไม่ใช่เพื่อนเดินทางอัตโนมัติที่ทำงานโดยไม่มีผู้กำกับ"
+        "en": "NOMAD is an upright smart-suitcase AI companion with practical storage and four wheels; it is not a quadruped, and autonomous mobility is not validated.",
+        "th": "NOMAD เป็นกระเป๋าอัจฉริยะผู้ช่วยเดินทางด้วย AI ทรงตั้งตรง มีพื้นที่เก็บของและล้อ 4 ล้อ ไม่ใช่หุ่นยนต์สี่ขา และการเคลื่อนที่อัตโนมัติยังไม่ผ่านการยืนยัน"
       },
       "status": "PROPOSED"
     },
