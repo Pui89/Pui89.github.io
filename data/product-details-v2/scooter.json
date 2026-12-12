@@ -14,18 +14,18 @@
       },
       "value": {
         "en": "Step-through scooter; petrol-primary Mild Hybrid",
-        "th": "Step-through scooter; petrol-primary Mild Hybrid"
+        "th": "สกูตเตอร์ Step-Through; Mild Hybrid ใช้น้ำมันเป็นหลัก"
       },
       "kind": "Design direction"
     },
     {
       "label": {
         "en": "Envelope",
-        "th": "ขนาด"
+        "th": "ขนาดโดยรวม"
       },
       "value": {
         "en": "1,950–2,050 × 700–760 × 1,150–1,250 mm (L × handlebar W × H)",
-        "th": "1,950–2,050 × 700–760 × 1,150–1,250 mm (L × handlebar W × H)"
+        "th": "1,950–2,050 × 700–760 × 1,150–1,250 มม. (ยาว × กว้างแฮนด์ × สูง)"
       },
       "kind": "Preliminary target"
     },
@@ -36,7 +36,7 @@
       },
       "value": {
         "en": "190 kg target",
-        "th": "190 kg target"
+        "th": "เป้าหมาย 190 กก."
       },
       "kind": "Not validated"
     },
@@ -47,7 +47,7 @@
       },
       "value": {
         "en": "20 cm water-depth awareness target",
-        "th": "20 cm water-depth awareness target"
+        "th": "เป้าหมายการรับรู้ระดับน้ำ 20 ซม."
       },
       "kind": "Warning concept; not wading certification"
     },
@@ -58,7 +58,7 @@
       },
       "value": {
         "en": "Advisory only; rider controls steering, throttle and braking",
-        "th": "Advisory only; rider controls steering, throttle and braking"
+        "th": "ให้คำแนะนำเท่านั้น; ผู้ขี่ควบคุมพวงมาลัย คันเร่ง และเบรก"
       },
       "kind": "Mandatory safety boundary"
     },
@@ -69,7 +69,7 @@
       },
       "value": {
         "en": "IP rating, braking, stability and water limits TBD",
-        "th": "IP rating, braking, stability and water limits TBD"
+        "th": "ระดับ IP เบรก เสถียรภาพ และขีดจำกัดน้ำยัง TBD"
       },
       "kind": "Not specified"
     }
