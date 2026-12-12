@@ -14,7 +14,7 @@
       },
       "value": {
         "en": "Upright four-wheel mobile assistant with integrated handle",
-        "th": "Upright four-wheel mobile assistant with integrated handle"
+        "th": "ผู้ช่วยเคลื่อนที่สี่ล้อทรงตั้ง พร้อมมือจับในตัว"
       },
       "kind": "Specified concept"
     },
@@ -25,7 +25,7 @@
       },
       "value": {
         "en": "600–680 mm H × 380–420 mm W × 250–300 mm D",
-        "th": "600–680 mm H × 380–420 mm W × 250–300 mm D"
+        "th": "สูง 600–680 มม. × กว้าง 380–420 มม. × ลึก 250–300 มม."
       },
       "kind": "Preliminary target"
     },
@@ -36,7 +36,7 @@
       },
       "value": {
         "en": "TBD; do not reuse superseded volume or mass estimates",
-        "th": "TBD; do not reuse superseded volume or mass estimates"
+        "th": "TBD; ไม่ใช้ค่าปริมาตรหรือน้ำหนักประมาณการรุ่นก่อน"
       },
       "kind": "Not specified"
     },
@@ -47,7 +47,7 @@
       },
       "value": {
         "en": "Side-by-side primary; follow secondary; crowd/constrained, manual and safe-stop modes",
-        "th": "Side-by-side primary; follow secondary; crowd/constrained, manual and safe-stop modes"
+        "th": "เคลื่อนที่ข้างผู้ใช้เป็นหลัก; ติดตามเป็นโหมดรอง; โหมดฝูงชน/พื้นที่จำกัด เข็นมือ และหยุดปลอดภัย"
       },
       "kind": "Proposed behaviour"
     },
@@ -58,7 +58,7 @@
       },
       "value": {
         "en": "Camera and depth perception; exact camera count and LiDAR integration TBD",
-        "th": "Camera and depth perception; exact camera count and LiDAR integration TBD"
+        "th": "กล้องและการรับรู้ความลึก; จำนวนกล้องและการติดตั้ง LiDAR ยัง TBD"
       },
       "kind": "Candidate interfaces"
     },
@@ -69,7 +69,7 @@
       },
       "value": {
         "en": "Supervised short-range public and semi-public environments",
-        "th": "Supervised short-range public and semi-public environments"
+        "th": "พื้นที่สาธารณะและกึ่งสาธารณะระยะใกล้ภายใต้การกำกับ"
       },
       "kind": "Operating envelope unvalidated"
     }
