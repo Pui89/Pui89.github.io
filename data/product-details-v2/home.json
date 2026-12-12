@@ -1,0 +1,271 @@
+{
+  "schema_version": "2.0",
+  "product_id": "PRODUCT-03",
+  "slug": "home",
+  "name": "PUI89 AI HOME",
+  "product_status": "SPECIFIED",
+  "hardware_status": "NOT YET VERIFIED",
+  "repository_url": "https://github.com/Pui89/AI-Home-Safety-Robot",
+  "specifications": [
+    {
+      "label": {
+        "en": "Envelope",
+        "th": "ขนาด"
+      },
+      "value": {
+        "en": "250–280 × 300–330 × 300–350 mm (W × D × H)",
+        "th": "250–280 × 300–330 × 300–350 mm (W × D × H)"
+      },
+      "kind": "Preliminary target"
+    },
+    {
+      "label": {
+        "en": "Processing",
+        "th": "การประมวลผล"
+      },
+      "value": {
+        "en": "Edge/local-first processing for essential functions",
+        "th": "Edge/local-first processing for essential functions"
+      },
+      "kind": "Architecture requirement"
+    },
+    {
+      "label": {
+        "en": "Sensors",
+        "th": "เซ็นเซอร์"
+      },
+      "value": {
+        "en": "RGB / depth / thermal and environmental sensors as appropriate",
+        "th": "RGB / depth / thermal and environmental sensors as appropriate"
+      },
+      "kind": "Candidate interfaces"
+    },
+    {
+      "label": {
+        "en": "Alerts",
+        "th": "การแจ้งเตือน"
+      },
+      "value": {
+        "en": "Fall, smoke/heat and abnormal-condition assistance",
+        "th": "Fall, smoke/heat and abnormal-condition assistance"
+      },
+      "kind": "Not a certified alarm"
+    },
+    {
+      "label": {
+        "en": "Privacy",
+        "th": "ความเป็นส่วนตัว"
+      },
+      "value": {
+        "en": "No face identification; no remote camera activation by default",
+        "th": "No face identification; no remote camera activation by default"
+      },
+      "kind": "Mandatory design constraint"
+    },
+    {
+      "label": {
+        "en": "Ingress / endurance",
+        "th": "การป้องกัน / ระยะเวลาทำงาน"
+      },
+      "value": {
+        "en": "Indoor operation; ingress rating and runtime TBD",
+        "th": "Indoor operation; ingress rating and runtime TBD"
+      },
+      "kind": "Not specified"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": {
+        "en": "Product Overview & Value Proposition",
+        "th": "ภาพรวมผลิตภัณฑ์และคุณค่าที่นำเสนอ"
+      },
+      "summary": {
+        "en": "A privacy-first indoor assistant concept for household-condition awareness and human-reviewed safety alerts.",
+        "th": "แนวคิดหุ่นยนต์ภายในบ้านที่ให้ความสำคัญกับความเป็นส่วนตัว สำหรับรับรู้สภาพแวดล้อมและแจ้งเตือนความปลอดภัยให้มนุษย์ตรวจสอบ"
+      },
+      "evidence": {
+        "en": "Designed for shared/common home areas; it is not a replacement for certified alarms or care professionals.",
+        "th": "ออกแบบสำหรับพื้นที่ส่วนกลางในบ้าน ไม่ทดแทนอุปกรณ์เตือนภัยที่ได้รับรองหรือผู้เชี่ยวชาญด้านการดูแล"
+      },
+      "status": "PROPOSED"
+    },
+    {
+      "id": "engineering",
+      "title": {
+        "en": "Current Engineering Status",
+        "th": "สถานะวิศวกรรมปัจจุบัน"
+      },
+      "summary": {
+        "en": "SPECIFIED — indoor robot concept, privacy requirements and software architecture; physical prototype and safety performance are NOT YET VERIFIED.",
+        "th": "SPECIFIED — กำหนดแนวคิดหุ่นยนต์ภายในบ้าน ข้อกำหนดความเป็นส่วนตัว และสถาปัตยกรรมซอฟต์แวร์แล้ว ต้นแบบจริงและสมรรถนะความปลอดภัยยัง NOT YET VERIFIED"
+      },
+      "evidence": {
+        "en": "Any implemented software must be linked to a named repository version and test evidence.",
+        "th": "ซอฟต์แวร์ที่พัฒนาแล้วต้องเชื่อมกับเวอร์ชัน Repository และหลักฐานทดสอบที่ระบุชัด"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "hardware",
+      "title": {
+        "en": "Key Hardware & Physical Specifications",
+        "th": "ฮาร์ดแวร์และข้อกำหนดทางกายภาพ"
+      },
+      "summary": {
+        "en": "Compact indoor mobile base, local compute, RGB/depth/thermal and selected environmental sensors are candidate elements.",
+        "th": "องค์ประกอบที่เสนอ ได้แก่ ฐานเคลื่อนที่ขนาดกะทัดรัด ระบบประมวลผลในเครื่อง กล้อง RGB/Depth/Thermal และเซ็นเซอร์สภาพแวดล้อมที่เหมาะสม"
+      },
+      "evidence": {
+        "en": "Sensor selection, battery runtime, docking, payload, ingress and collision-force limits remain TBD.",
+        "th": "การเลือกเซ็นเซอร์ ระยะเวลาทำงาน แท่นชาร์จ Payload ระดับ IP และแรงชนที่ยอมรับได้ยัง TBD"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "ai",
+      "title": {
+        "en": "AI & Perception Capabilities",
+        "th": "ความสามารถ AI และการรับรู้"
+      },
+      "summary": {
+        "en": "Candidate functions include fall-event cues, smoke/heat cues, water/moisture anomalies, unusual environmental changes and explainable alerts.",
+        "th": "ฟังก์ชันที่เสนอ ได้แก่ สัญญาณเหตุหกล้ม ควัน/ความร้อน ความผิดปกติของน้ำ/ความชื้น การเปลี่ยนแปลงสภาพแวดล้อม และการแจ้งเตือนที่อธิบายได้"
+      },
+      "evidence": {
+        "en": "Fall and fire cues are assistive indicators only; dedicated certified detectors remain necessary where required.",
+        "th": "สัญญาณหกล้มและไฟไหม้เป็นเพียงข้อมูลช่วยเหลือ ยังจำเป็นต้องใช้อุปกรณ์ตรวจจับที่ได้รับรองตามข้อกำหนด"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "core",
+      "title": {
+        "en": "Shared AI Core Integration",
+        "th": "การเชื่อมต่อ Shared AI Core"
+      },
+      "summary": {
+        "en": "Reuse Shared AI Core edge inference, video, segmentation, temporal event detection, uncertainty, sensor-health and privacy-aware evidence contracts.",
+        "th": "ใช้ Edge Inference, Video, Segmentation, Temporal Event Detection, Uncertainty, Sensor Health และ Privacy-aware Evidence Contract จาก Shared AI Core"
+      },
+      "evidence": {
+        "en": "No model is approved for household deployment until licence, privacy, robustness and device-resource checks pass.",
+        "th": "ยังไม่มีโมเดลใดได้รับอนุมัติใช้งานในบ้านจนกว่าจะผ่านการตรวจใบอนุญาต ความเป็นส่วนตัว ความทนทาน และทรัพยากรอุปกรณ์"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "architecture",
+      "title": {
+        "en": "System Architecture & Interfaces",
+        "th": "สถาปัตยกรรมระบบและอินเทอร์เฟซ"
+      },
+      "summary": {
+        "en": "Local sensors → local processing and quality checks → event confidence/uncertainty → local alert → optional user-authorised escalation.",
+        "th": "เซ็นเซอร์ในบ้าน → ประมวลผลและตรวจคุณภาพในเครื่อง → ความมั่นใจ/ความไม่แน่นอนของเหตุการณ์ → แจ้งเตือนในเครื่อง → ส่งต่อเมื่อผู้ใช้อนุญาต"
+      },
+      "evidence": {
+        "en": "Essential alerts and safe stop must work without cloud or internet; cloud upload is not the default path.",
+        "th": "การแจ้งเตือนหลักและ Safe Stop ต้องทำงานได้โดยไม่พึ่ง Cloud หรืออินเทอร์เน็ต การอัปโหลด Cloud ไม่ใช่เส้นทางเริ่มต้น"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "safety",
+      "title": {
+        "en": "Safety Architecture & Human-in-the-Loop",
+        "th": "สถาปัตยกรรมความปลอดภัยและมนุษย์ควบคุม"
+      },
+      "summary": {
+        "en": "Gates cover sensor health, confidence, lighting/occlusion, event persistence, mobility clearance, battery and manual stop.",
+        "th": "Gate ครอบคลุมสุขภาพเซ็นเซอร์ ความมั่นใจ แสง/การบัง ความต่อเนื่องของเหตุการณ์ ระยะปลอดภัยในการเคลื่อนที่ แบตเตอรี่ และปุ่มหยุดด้วยคน"
+      },
+      "evidence": {
+        "en": "No face recognition, identity inference, private-room surveillance or remote camera activation by default; user can mute/stop assistance.",
+        "th": "ไม่มี Face Recognition การอนุมานตัวตน การเฝ้าระวังห้องส่วนตัว หรือการเปิดกล้องจากระยะไกลเป็นค่าเริ่มต้น ผู้ใช้ปิด/หยุดระบบช่วยเหลือได้"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "testing",
+      "title": {
+        "en": "Testing, Benchmarking & Validation",
+        "th": "การทดสอบ Benchmark และการตรวจสอบยืนยัน"
+      },
+      "summary": {
+        "en": "Evaluate event precision/recall, false-alert rate, missed-event rate, latency, privacy leakage, offline behaviour and battery endurance.",
+        "th": "ประเมิน Precision/Recall ของเหตุการณ์ อัตราแจ้งเตือนผิด พลาดการตรวจจับ Latency การรั่วไหลข้อมูลส่วนตัว การทำงาน Offline และแบตเตอรี่"
+      },
+      "evidence": {
+        "en": "No clinical, emergency-response or certified alarm performance is claimed.",
+        "th": "ไม่กล่าวอ้างสมรรถนะทางคลินิก การตอบสนองฉุกเฉิน หรือการเป็นอุปกรณ์เตือนภัยที่ได้รับรอง"
+      },
+      "status": "NOT YET VERIFIED"
+    },
+    {
+      "id": "governance",
+      "title": {
+        "en": "Dataset, Model & IP Governance",
+        "th": "การกำกับดูแล Dataset โมเดล และทรัพย์สินทางปัญญา"
+      },
+      "summary": {
+        "en": "Minimise personal data; document household consent, purpose, retention, access, local processing, commercial data/model rights and deletion rules.",
+        "th": "ลดข้อมูลส่วนบุคคล บันทึกความยินยอม วัตถุประสงค์ ระยะเก็บรักษา การเข้าถึง การประมวลผลในเครื่อง และสิทธิข้อมูล/โมเดลเชิงพาณิชย์"
+      },
+      "evidence": {
+        "en": "Default to local-only processing and minimal event metadata; no personal imagery is publicly displayed.",
+        "th": "กำหนดค่าเริ่มต้นเป็นประมวลผลในเครื่องและเก็บ Metadata เท่าที่จำเป็น ไม่เผยแพร่ภาพส่วนบุคคล"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "use",
+      "title": {
+        "en": "Target Use Cases & Operating Environments",
+        "th": "กรณีใช้งานและสภาพแวดล้อมเป้าหมาย"
+      },
+      "summary": {
+        "en": "Homes, condominiums and shared residential areas with explicit household consent and defined operating zones.",
+        "th": "บ้าน คอนโดมิเนียม และพื้นที่พักอาศัยส่วนกลาง โดยได้รับความยินยอมและกำหนดพื้นที่ทำงานชัดเจน"
+      },
+      "evidence": {
+        "en": "Do not use as private CCTV, access enforcement or a substitute for human care.",
+        "th": "ไม่ใช้เป็นกล้องวงจรปิดส่วนตัว ระบบบังคับการเข้าออก หรือสิ่งทดแทนการดูแลโดยมนุษย์"
+      },
+      "status": "PROPOSED"
+    },
+    {
+      "id": "roadmap",
+      "title": {
+        "en": "Development Roadmap & Readiness",
+        "th": "แผนพัฒนาและความพร้อม"
+      },
+      "summary": {
+        "en": "Privacy threat model → local event-detection baseline → false-alert and offline tests → enclosure/mobility prototype → supervised household usability and safety evaluation.",
+        "th": "วิเคราะห์ภัยคุกคามความเป็นส่วนตัว → โมเดลตรวจจับเหตุการณ์ในเครื่อง → ทดสอบ False Alert และ Offline → ต้นแบบตัวถัง/การเคลื่อนที่ → ประเมินการใช้งานและความปลอดภัยในบ้านภายใต้การกำกับ"
+      },
+      "evidence": {
+        "en": "Regulatory review and any medical/emergency claims require separate evidence and approvals.",
+        "th": "การทบทวนข้อกำกับและการกล่าวอ้างทางการแพทย์/ฉุกเฉินต้องมีหลักฐานและการอนุมัติแยกต่างหาก"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "docs",
+      "title": {
+        "en": "Technical Documentation & Resources",
+        "th": "เอกสารทางเทคนิคและแหล่งข้อมูล"
+      },
+      "summary": {
+        "en": "See the AI HOME repository for privacy architecture, sensor requirements, event definitions, local-processing tests and retention policy.",
+        "th": "ดู Repository ของ AI HOME สำหรับสถาปัตยกรรมความเป็นส่วนตัว ข้อกำหนดเซ็นเซอร์ นิยามเหตุการณ์ การทดสอบ Local Processing และนโยบายเก็บข้อมูล"
+      },
+      "evidence": {
+        "en": "Public documents must not expose private household data or unapproved recordings.",
+        "th": "เอกสารสาธารณะต้องไม่เปิดเผยข้อมูลในบ้านหรือไฟล์บันทึกที่ยังไม่ได้รับอนุญาต"
+      },
+      "status": "SPECIFIED"
+    }
+  ]
+}
