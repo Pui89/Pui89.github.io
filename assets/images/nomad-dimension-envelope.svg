@@ -41,7 +41,7 @@
 <rect x="1070" y="260" width="250" height="190" rx="30" fill="url(#body)" stroke="#58728b" stroke-width="5"/>
 <rect x="1095" y="285" width="200" height="140" rx="20" fill="none" stroke="#83efff" stroke-opacity=".5" stroke-width="3"/>
 <path d="M1070 490V515M1320 490V515M1070 505H1320" class="line"/>
-<text x="1195" y="545" text-anchor="middle" class="dim">32–35 cm W</text>
+<text x="1195" y="545" text-anchor="middle" class="dim">35 cm W</text>
 <!-- load panel -->
 <rect x="1010" y="610" width="340" height="240" rx="22" fill="#10283d" stroke="#35516a" stroke-width="2"/>
 <text x="1040" y="655" class="label">STORAGE &amp; MASS TARGETS</text>
