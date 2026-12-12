@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pui89.github.io/data/product-details-v2/schema.json",
+  "title": "PUI89 Product Detail Record v2.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "product_id",
+    "slug",
+    "name",
+    "product_status",
+    "hardware_status",
+    "repository_url",
+    "specifications",
+    "sections"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "2.0"
+    },
+    "product_id": {
+      "type": "string",
+      "pattern": "^PUI89-P0[1-6]$"
+    },
+    "slug": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "product_status": {
+      "enum": [
+        "PROPOSED",
+        "SPECIFIED",
+        "IMPLEMENTED",
+        "TESTED",
+        "SIMULATED",
+        "VALIDATED",
+        "CERTIFIED",
+        "NOT YET VERIFIED"
+      ]
+    },
+    "hardware_status": {
+      "enum": [
+        "NOT YET VERIFIED",
+        "HARDWARE-PROTOTYPED",
+        "HARDWARE-TESTED",
+        "FIELD-TESTED",
+        "VALIDATED",
+        "CERTIFIED"
+      ]
+    },
+    "repository_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "specifications": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/localizedSpec"
+      }
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "items": {
+        "$ref": "#/$defs/section"
+      }
+    }
+  },
+  "$defs": {
+    "localized": {
+      "type": "object",
+      "required": [
+        "en",
+        "th"
+      ],
+      "properties": {
+        "en": {
+          "type": "string"
+        },
+        "th": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "localizedSpec": {
+      "type": "object",
+      "required": [
+        "label",
+        "value"
+      ],
+      "properties": {
+        "label": {
+          "$ref": "#/$defs/localized"
+        },
+        "value": {
+          "$ref": "#/$defs/localized"
+        },
+        "kind": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "section": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "summary",
+        "evidence",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "summary": {
+          "$ref": "#/$defs/localized"
+        },
+        "evidence": {
+          "$ref": "#/$defs/localized"
+        },
+        "status": {
+          "enum": [
+            "PROPOSED",
+            "SPECIFIED",
+            "IMPLEMENTED",
+            "TESTED",
+            "SIMULATED",
+            "VALIDATED",
+            "NOT YET VERIFIED"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
