@@ -121,6 +121,7 @@ def acquire_one(item, execute):
     sha256 = hashlib.sha256()
     sha1 = hashlib.sha1()
     total = 0
+    header = b""
     try:
         with open_url(url, 90) as response, temp.open("wb") as output:
             content_type = response.headers.get_content_type()
@@ -133,14 +134,11 @@ def acquire_one(item, execute):
                 total += len(chunk)
                 if total > DEFAULT_MAX_BYTES or total > size:
                     raise RuntimeError("Download exceeded the publisher size or 20 MiB limit")
-                if total <= 32:
-                    header = (getattr(acquire_one, "_header", b"") + chunk)[:32]
-                    acquire_one._header = header
+                if len(header) < 32:
+                    header = (header + chunk)[:32]
                 sha256.update(chunk)
                 sha1.update(chunk)
                 output.write(chunk)
-        header = getattr(acquire_one, "_header", b"")
-        acquire_one._header = b""
         if total != size:
             raise RuntimeError("Downloaded byte count does not match Commons metadata")
         detected = image_signature(header)
