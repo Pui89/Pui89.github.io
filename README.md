@@ -219,7 +219,7 @@ PUI89 welcomes partnerships that create practical value. They may be project-spe
 
 PUI89 has **exactly six active products**. [PUI89 Portfolio Source of Truth v1.3](docs/PUI89_PORTFOLIO_SOURCE_OF_TRUTH_V1.3.md) is the canonical record for the six active product names, repository links, bilingual website links, founder-approved requirements and evidence maturity labels. Shared AI Core is common infrastructure, not a seventh product. Flood and road-water awareness may remain advisory requirements within relevant mobility products; they are not a separate product.
 
-The source of truth also records the HOME 4–6 kg target / 10 kg maximum, NOMAD's upright smart-suitcase companion form and 550 × 350 × 250 mm (H × W × D) preliminary envelope with 35–40 L usable-storage target, and the Coconut rights → human labels → held-out CPU evaluation sequence.
+The source of truth also records the HOME 4–6 kg target / 10 kg maximum, NOMAD's upright smart-suitcase companion form and 550 × 350 × 250 mm (H × W × D) preliminary envelope with 35–40 L usable-storage target, and the Coconut rights → automatic deterministic labels (no human annotation or pseudo-labels) → held-out CPU evaluation sequence.
 
 
 ---
@@ -274,7 +274,7 @@ PUI89's active portfolio contains **six products**. Shared AI Core is platform i
 
 | Active product | Current maturity | Next evidence gate |
 |---|---|---|
-| Coconut Harvest AI | Implemented — software and evaluation-preparation foundation | Rights-cleared real images, human-reviewed labels, leakage-safe split and reproducible CPU evaluation with per-class metrics. |
+| Coconut Harvest AI | Implemented — software and evaluation-preparation foundation | Rights-cleared real images, automatic deterministic labels from permitted evidence sources (no human annotation or pseudo-labels), leakage-safe split and reproducible CPU evaluation against independent references where available. |
 | PUI89 Sentinel | Specified — supervised quadruped inspection requirements | One authorised mission, site/hazard baseline, operating envelope and measurable acceptance criteria. |
 | PUI89 AI HOME | Implemented — early requirements, architecture and software foundations | Software-only home-awareness demonstrator with traceable observations and repeatable tests; no live sensor or robot claim. |
 | PUI89 AI NOMAD | Implemented — early software foundation | Validate the compact four-wheel assistant user journey, body/handle ergonomics, stability, mobility layout, mass and power budgets. |
@@ -315,14 +315,14 @@ At the current Responsible Product Design baseline, requirements are **DOCUMENTE
 
 PUI89 is organizing product evidence around a reproducible, reviewable sequence:
 
-**Approved data and rights → provenance review → human-reviewed labels (where applicable) → leakage-safe dataset split → training → evaluation → documented results.**
+**Approved data and rights → provenance review → automatic labels from sensor measurements, calibrated geometry, deterministic rules, physics and traceable metadata → leakage-safe dataset split → training → evaluation → documented results.**
 
 This is an evidence workflow and development target, not a claim that the pipeline has completed for all six products. Each product advances independently, and only product-specific source records can establish its current status.
 
 Minimum evidence record for each stage:
 
 - **Data approval:** source, licence/permission, commercial-use suitability, provenance, and approval decision.
-- **Review and labels:** annotation instructions, reviewer record, label quality checks, and unresolved cases.
+- **Review and labels:** label-generation rule/version, sensor calibration, provenance, uncertainty, UNKNOWN handling and independent-reference checks; no manual annotation.
 - **Dataset split:** documented method, split manifest, and leakage checks; keep evaluation data held out.
 - **Training:** code/configuration, dependency and model licences, environment, seed where applicable, and run identifier.
 - **Evaluation:** fixed test set, metrics appropriate to the task, per-class or subgroup results where relevant, failure cases, and limitations.
@@ -369,7 +369,7 @@ The following capabilities extend maturity selection into an evidence-led harves
 - Bunch detection and bunch-level composition estimation.
 - Four-stage maturity classification: Young Green, Mature Green, Yellow and Brown.
 - Occlusion detection, image-quality assessment and uncertainty estimation.
-- Harvest-readiness assessment kept distinct from maturity classification; readiness requires separately defined agronomic criteria and expert-labelled evidence.
+- Harvest-readiness assessment kept distinct from maturity classification; readiness requires separately defined agronomic criteria and independent agronomic measurements and traceable physical references.
 
 ### C. Intelligent harvest planning
 - Estimate bunch location, height and geometric reachability.
@@ -392,7 +392,7 @@ The following capabilities extend maturity selection into an evidence-led harves
 ### Implementation gates
 | Gate | Required evidence |
 |---|---|
-| Dataset | Commercial-use rights, provenance, orchard coverage and expert labels for all four classes |
+| Dataset | Commercial-use rights, provenance, orchard coverage and calibrated colour/physical references and traceable metadata; no human labels or pseudo-labels |
 | Perception | Per-class precision/recall, counting/segmentation metrics, calibration and external validation |
 | Bunch reasoning | Fruit-to-bunch association accuracy and mixed-bunch composition error |
 | Readiness | Agronomist-approved criteria and independent labels; not inferred from colour alone |
@@ -491,3 +491,13 @@ Every requirement must have: (1) an approved owner, (2) rationale and source, (3
 ## Automatic Flood Assessment — AUTO MODE
 
 The [PUI89 Shared AI Core page](https://pui89.github.io/ai-core.html#automatic-flood-assessment) documents automatic flood perception and preliminary assessment in English and Thai. The system is specified to avoid manual labelling of every frame, while retaining calibrated ground truth, independent evaluation, uncertainty and conservative safety abstention. This is a documented design direction, not a claim of trained or field-validated flood AI.
+
+
+## PUI89 Automatic Label Generation — 12 Research Topics
+
+The current Founder-approved policy applies to all 12 research topics (C01–M02): **automatic labels only; no human annotation, manual correction or pseudo-labels.** Permitted sources are direct sensor measurements, calibrated geometry, deterministic rules, physics-based constraints and traceable metadata. Insufficient evidence must be recorded as UNKNOWN/abstain. Independent ground truth must come from separately measured, traceable references; without it, report repeatability/consistency only.
+
+- [English standard and topic-by-topic matrix](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_AUTOMATIC_LABEL_GENERATION_STANDARD_12_TOPICS_V1.0.md)
+- [มาตรฐานและเมทริกซ์ภาษาไทย](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_AUTOMATIC_LABEL_GENERATION_STANDARD_12_TOPICS_V1.0.th.md)
+- [12-topic research framework — English](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_12_TOPIC_Q1_RESEARCH_AND_COLLABORATION_FRAMEWORK_2026-12-05.md)
+- [กรอบวิจัย 12 หัวข้อ — ภาษาไทย](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_12_TOPIC_Q1_RESEARCH_AND_COLLABORATION_FRAMEWORK_2026-12-05.th.md)
