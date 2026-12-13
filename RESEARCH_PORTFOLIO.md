@@ -76,6 +76,10 @@ Use these labels precisely:
 A project card, illustration, passing unit test, or dataset-format check alone does not establish model accuracy or real-world readiness.
 
 
+## Sentinel research topic S01
+
+**S01 — Automatic Terrain Perception and Uncertainty-Aware Traversability Assessment for Quadruped Inspection Robots.** The study uses sensor-derived measurements, calibrated terrain geometry, deterministic rules, physics-based constraints and traceable metadata. Traversability claims require independent instrumented trial outcomes; simulation and hardware evidence remain separate.
+
 ## Automatic label-generation policy — all 12 topics
 
 PUI89 uses automatic labels only, with no human annotation, manual correction or pseudo-labels. The only permitted label sources are sensor-derived measurements, calibrated geometry, deterministic rules, physics-based constraints and traceable metadata. Missing/insufficient evidence is UNKNOWN. Independent ground truth must be separately measured and traceable; otherwise evaluation is limited to repeatability and consistency.
