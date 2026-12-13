@@ -486,3 +486,8 @@ Every requirement must have: (1) an approved owner, (2) rationale and source, (3
 **Gate 4 — Release evidence:** independent/qualified review, deviations closed, and public claims matched to evidence.
 
 **Current matrix status:** DOCUMENTED. Numeric acceptance targets, owners, approved test protocols, vehicle prototype, software implementation, physical testing and independent validation are **OPEN / NOT YET VERIFIED**. Do not infer PASS from this matrix. No purchase, paid service, cloud GPU, deployment or main-branch edit is authorised.
+
+
+## Automatic Flood Assessment — AUTO MODE
+
+The [PUI89 Shared AI Core page](https://pui89.github.io/ai-core.html#automatic-flood-assessment) documents automatic flood perception and preliminary assessment in English and Thai. The system is specified to avoid manual labelling of every frame, while retaining calibrated ground truth, independent evaluation, uncertainty and conservative safety abstention. This is a documented design direction, not a claim of trained or field-validated flood AI.
