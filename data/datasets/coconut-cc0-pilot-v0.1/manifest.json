@@ -1,0 +1,73 @@
+{
+  "dataset_id": "PUI89-COCONUT-CC0-PILOT",
+  "version": "0.1.0",
+  "status": "SOURCE_SCREENED_BINARY_DOWNLOAD_PENDING",
+  "product": "Coconut Harvest AI",
+  "purpose": "Exploratory coconut imagery intake; not a validated four-stage maturity dataset.",
+  "license_policy": "Only files whose Wikimedia Commons file pages explicitly state CC0 1.0 are included.",
+  "commercial_use": "CC0 permits commercial reuse to the extent of rights waived by the dedicator; non-copyright rights remain subject to review.",
+  "ai_training_rights": "CC0 copyright waiver supports reuse for AI training; labels and model suitability are not established.",
+  "assets": [
+    {
+      "filename": "immature_coconut_fruit.jpg",
+      "creator": "Obsidian Soul",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Immature_coconut_fruit.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Immature_coconut_fruit.jpg",
+      "license": "CC0-1.0",
+      "source_page_size_bytes": 2390753,
+      "download_status": "NOT_DOWNLOADED",
+      "file_size_bytes": null,
+      "sha256": null,
+      "label_status": "source-description-only; not expert-verified"
+    },
+    {
+      "filename": "coconut_in_ground.jpg",
+      "creator": "Iswaryadhamodharan2001",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Coconut_in_ground.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Coconut_in_ground.jpg",
+      "license": "CC0-1.0",
+      "source_page_size_bytes": 2084352,
+      "download_status": "NOT_DOWNLOADED",
+      "file_size_bytes": null,
+      "sha256": null,
+      "label_status": "unlabelled"
+    },
+    {
+      "filename": "coconut_trees_picture.jpg",
+      "creator": "Mohanraj55",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Coconut_trees_picture.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Coconut_trees_picture.jpg",
+      "license": "CC0-1.0",
+      "source_page_size_bytes": 1416725,
+      "download_status": "NOT_DOWNLOADED",
+      "file_size_bytes": null,
+      "sha256": null,
+      "label_status": "unlabelled"
+    },
+    {
+      "filename": "coconutsfruits.jpg",
+      "creator": "Judgefloro",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Coconutsfruits.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Coconutsfruits.jpg",
+      "license": "CC0-1.0",
+      "source_page_size_bytes": 91928,
+      "download_status": "NOT_DOWNLOADED",
+      "file_size_bytes": null,
+      "sha256": null,
+      "label_status": "unlabelled"
+    }
+  ],
+  "summary": {
+    "source_candidates": 4,
+    "downloaded_files": 0,
+    "sha256_verified_files": 0,
+    "original_videos": 0,
+    "extracted_frames": 0,
+    "rights_screened_candidates": 4,
+    "training_ready_assets": 0,
+    "model_checkpoints": 0,
+    "training_runs": 0,
+    "metrics": null
+  },
+  "evidence_note": "Source-page license and dimensions were inspected. No binary has been downloaded in this execution environment; source-page sizes are not local file measurements. The acquisition script writes measured file sizes and SHA-256 after successful download."
+}
