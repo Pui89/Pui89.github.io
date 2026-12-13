@@ -33,9 +33,9 @@ def allowed_https_url(url):
     return parsed.scheme == "https" and (parsed.hostname or "").lower() in ALLOWED_HOSTS
 
 def image_signature(header):
-    if header.startswith(b"\\xff\\xd8\\xff"):
+    if header.startswith(b"\xff\xd8\xff"):
         return "image/jpeg"
-    if header.startswith(b"\\x89PNG\\r\\n\\x1a\\n"):
+    if header.startswith(b"\x89PNG\r\n\x1a\n"):
         return "image/png"
     if header.startswith((b"RIFF",)) and header[8:12] == b"WEBP":
         return "image/webp"
