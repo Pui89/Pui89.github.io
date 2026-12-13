@@ -491,3 +491,8 @@ Every requirement must have: (1) an approved owner, (2) rationale and source, (3
 ## Automatic Flood Assessment — AUTO MODE
 
 The [PUI89 Shared AI Core page](https://pui89.github.io/ai-core.html#automatic-flood-assessment) documents automatic flood perception and preliminary assessment in English and Thai. The system is specified to avoid manual labelling of every frame, while retaining calibrated ground truth, independent evaluation, uncertainty and conservative safety abstention. This is a documented design direction, not a claim of trained or field-validated flood AI.
+
+
+## Founder directive — ZERO HUMAN LABELING (2026-12-13)
+
+PUI89 applies zero manual image/video annotation to all six products × 12 research topics (72 workstreams). AI-generated labels remain distinct from independent ground truth; uncertainty is reported as UNKNOWN. This does not waive rights, privacy, safety or evaluation gates.
