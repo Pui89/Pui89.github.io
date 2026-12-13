@@ -1,6 +1,6 @@
 # Global coconut image acquisition — CC0-only pilot
 
-This is an executable acquisition pipeline, not a manually assembled image upload. It queries Wikimedia Commons' file metadata API, checks each individual file's license is CC0 1.0, downloads the original, validates the image response, and computes a local SHA-256 digest.
+This is a standard-library acquisition utility. It checks each individual Wikimedia Commons file's license metadata and exact HTTPS host before any binary transfer.
 
 ## Source records screened
 
@@ -10,18 +10,24 @@ This is an executable acquisition pipeline, not a manually assembled image uploa
 | [Coconut trees picture.jpg](https://commons.wikimedia.org/wiki/File:Coconut_trees_picture.jpg) | Mohanraj55 | CC0 1.0 | 4,000 × 1,844 | 1,416,725 bytes | Tree/orchard context |
 | [Coconut trees images.jpg](https://commons.wikimedia.org/wiki/File:Coconut_trees_images.jpg) | Renukarenu1861 | CC0 1.0 | 1,156 × 520 | 104,765 bytes | Tree/orchard context |
 
-Each file page states CC0 1.0 and explicitly permits commercial reuse. See the linked source pages for the creator's declaration. This is a source-rights screen, not a guarantee concerning third-party rights, privacy, or scientific suitability.
+Each file page is a candidate source-rights record. The utility rechecks the current per-file CC0 metadata at execution time. CC0 is not a privacy, publicity, trademark, consent, or scientific-suitability clearance.
 
-## Execute
+## Safe operation
 
 From the repository root:
 
 ```bash
+# Metadata-only dry run; does not download image binaries.
 python3 tools/acquire_coconut_commons_cc0.py
+
+# Only after separate Founder approval for binary acquisition:
+python3 tools/acquire_coconut_commons_cc0.py --execute
 ```
 
-No third-party Python packages, paid API, GPU, Kaggle, or GitHub Actions are required. The script creates the original image files and a measured manifest under `data/datasets/coconut-commons-cc0-v0.1/`.
+The runner uses Python's standard library only. It permits HTTPS requests and redirects only to the exact Wikimedia hosts `commons.wikimedia.org` and `upload.wikimedia.org`; limits each file to 20 MiB; checks the HTTP content type, file signature, publisher byte count and SHA-1; computes a local SHA-256; refuses to overwrite existing files; and writes acquired binaries to a quarantine directory.
+
+No paid API, GPU, Kaggle, third-party Python package, or GitHub Actions is required. The default mode is dry-run. Do not add `--execute` without separate Founder approval.
 
 ## Evidence boundary
 
-At commit time, the files are source-screened candidates. Do not claim they are already downloaded, SHA-256 verified, maturity-labelled, or training-ready. The script changes each asset's status only after it has successfully fetched and hashed the original binary. These three sources are not sufficient to validate a four-stage maturity classifier.
+A successful acquisition means only that an exact source binary was downloaded to quarantine and its integrity checks passed. It does not establish privacy clearance, product relevance, maturity-stage labels, training eligibility, or model performance. No human annotation, pseudo-labels, or model-generated ground truth are permitted. The manifest always reports `training_ready: 0` until independent downstream gates are completed.
