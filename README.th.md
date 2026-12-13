@@ -299,3 +299,11 @@ Shared AI Core เป็นโครงสร้างพื้นฐานร�
 - **Gate 4 — Release evidence:** ผ่านการทบทวนโดยผู้มีคุณสมบัติ ปิดประเด็นคงค้าง และให้คำกล่าวอ้างสาธารณะตรงกับหลักฐาน
 
 **สถานะ Matrix ปัจจุบัน:** DOCUMENTED ส่วนค่าเป้าหมาย ผู้รับผิดชอบ ขั้นตอนทดสอบที่อนุมัติ รถต้นแบบ การ Implement ซอฟต์แวร์ การทดสอบรถจริง และการตรวจสอบอิสระยังเป็น **OPEN / NOT YET VERIFIED** ห้ามตีความว่า PASS จากการมีเอกสารนี้ และเอกสารนี้ไม่ได้อนุมัติการซื้อ บริการแบบชำระเงิน Cloud GPU การ Deploy หรือการแก้ไข Main branch
+
+
+## มาตรฐาน Automatic Label Generation — งานวิจัย 12 หัวข้อ
+
+นโยบายล่าสุดที่ผู้ก่อตั้งอนุมัติใช้กับทั้ง 12 หัวข้อ (C01–M02): **สร้าง label อัตโนมัติเท่านั้น ไม่ใช้ Human Annotation, Manual Correction หรือ Pseudo-Labels** ใช้เฉพาะค่าจากเซนเซอร์ เรขาคณิตที่สอบเทียบ กฎ deterministic สมการฟิสิกส์ และ metadata ที่ตรวจสอบที่มาได้ หากหลักฐานไม่พอให้เป็น UNKNOWN/abstain ส่วน independent ground truth ต้องมาจาก reference ที่วัดแยกและตรวจสอบที่มาได้
+
+- [มาตรฐานและเมทริกซ์ภาษาไทย](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_AUTOMATIC_LABEL_GENERATION_STANDARD_12_TOPICS_V1.0.th.md)
+- [English standard and topic matrix](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_AUTOMATIC_LABEL_GENERATION_STANDARD_12_TOPICS_V1.0.md)
