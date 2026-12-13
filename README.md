@@ -496,3 +496,14 @@ The [PUI89 Shared AI Core page](https://pui89.github.io/ai-core.html#automatic-f
 ## Founder directive — ZERO HUMAN LABELING (2026-12-13)
 
 PUI89 applies zero manual image/video annotation to all six products × 12 research topics (72 workstreams). AI-generated labels remain distinct from independent ground truth; uncertainty is reported as UNKNOWN. This does not waive rights, privacy, safety or evaluation gates.
+
+
+## PUI89 AI & Automation Philosophy
+
+**Make Work Easier. Reduce Human Labor. Improve Productivity and Safety.**
+
+PUI89 products are designed to automate repetitive, physically demanding, time-consuming and hazardous work where reliable automation is feasible. The goal is greater convenience and productivity, safer working conditions, and reduced unnecessary manual effort.
+
+Measure actual outcomes against documented baselines: labor-hours saved, task completion time, manual interventions, errors, safety events, uptime, energy use and lifecycle cost. Keep people in control of critical safety-sensitive decisions. Provide safe-stop, fallback and UNKNOWN states when evidence is insufficient.
+
+ZERO HUMAN LABELING applies across all six products × 12 topics. AI-generated labels require provenance and are not independent ground truth. This is a design philosophy, not a claim of completed implementation or validation.
