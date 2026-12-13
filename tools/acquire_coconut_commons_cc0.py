@@ -193,7 +193,7 @@ def main():
     }
     OUT.mkdir(parents=True, exist_ok=True)
     manifest_path = OUT / "manifest.json"
-    manifest_path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\\n", encoding="utf-8")
+    manifest_path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps(manifest["summary"], indent=2))
     print("Manifest:", manifest_path)
     print("No asset is training-ready; training requires separate rights, privacy, relevance and evidence gates.")
