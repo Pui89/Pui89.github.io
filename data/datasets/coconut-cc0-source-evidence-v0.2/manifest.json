@@ -1,0 +1,52 @@
+{
+  "dataset_id": "PUI89-COCONUT-CC0-SOURCE-EVIDENCE",
+  "version": "0.2.0",
+  "product": "Coconut Harvest AI",
+  "status": "SOURCE_AND_LICENSE_VERIFIED_REMOTE_BINARY_NOT_MIRRORED",
+  "assets": [
+    {
+      "filename": "Cocos_Nucifera.jpg",
+      "creator": "Aldrina A Manashe",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cocos_Nucifera.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Cocos_Nucifera.jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Cocos_Nucifera.jpg/500px-Cocos_Nucifera.jpg",
+      "license": "CC0-1.0",
+      "source_file_size_bytes": 2764090,
+      "dimensions": "3024x4032",
+      "source_checksum": {
+        "algorithm": "SHA-1",
+        "value": "70fe3805b2f6fdfbc66e467741497b835791d36",
+        "provided_by": "Wikimedia Commons structured metadata"
+      },
+      "downloaded_to_repository": false,
+      "local_sha256": null,
+      "label_status": "unlabelled; depicts coconut palm trees, not a maturity-stage label"
+    },
+    {
+      "filename": "Coconut_Trees_w.jpg",
+      "creator": "VAISHNU",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Coconut_Trees_w.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Coconut_Trees_w.jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Coconut_Trees_w.jpg/500px-Coconut_Trees_w.jpg",
+      "license": "CC0-1.0",
+      "source_file_size_display": "2.02 MB",
+      "dimensions": "2268x4032",
+      "source_checksum": null,
+      "downloaded_to_repository": false,
+      "local_sha256": null,
+      "label_status": "unlabelled; orchard scene, not a maturity-stage label"
+    }
+  ],
+  "summary": {
+    "license_verified_source_files": 2,
+    "original_image_files_committed_to_github": 0,
+    "remote_image_previews_verified": 2,
+    "local_sha256_verified_files": 0,
+    "expert_verified_maturity_labels": 0,
+    "training_ready_assets": 0,
+    "training_runs": 0,
+    "model_checkpoints": 0
+  },
+  "rights_note": "Both Commons file pages explicitly state CC0 1.0. CC0 allows commercial reuse to the extent rights are waived by the dedicator. Non-copyright rights and downstream suitability must still be assessed.",
+  "integrity_note": "The SHA-1 value above is source metadata for Cocos_Nucifera.jpg, not a locally computed SHA-256. This repository does not yet contain either original binary. SHA-256 must be computed after downloading the exact original file."
+}
