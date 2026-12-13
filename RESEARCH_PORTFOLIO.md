@@ -22,13 +22,13 @@ The repositories are the authoritative source for implementation details, depend
 - What additional sensing, calibration, reachability checks, and independent safeguards would be required before any physical harvesting workflow could be considered?
 
 **Evidence plan**
-- Document dataset provenance, licences, annotation definitions, and split strategy.
+- Document dataset provenance, licences, deterministic label-generation rules and split strategy; no human annotation or pseudo-labels.
 - Validate dataset structure and label syntax before training or evaluation.
 - Establish a fixed held-out evaluation set and compare a documented baseline.
 - Report sample counts, precision/recall or other task-appropriate metrics, latency, and representative failure cases only when actually measured.
 - Keep perception experiments separate from physical cutting or actuation.
 
-**Current boundary:** a software/prototype research effort. Dataset validation is not proof of annotation correctness, model accuracy, orchard robustness, or physical-robot safety.
+**Current boundary:** a software/prototype research effort. Dataset validation is not proof of label correctness, model accuracy, orchard robustness, or physical-robot safety.
 
 Repository: [Coconut Harvest AI](https://github.com/Pui89/Coconut-Harvest-AI)
 
@@ -74,3 +74,10 @@ Use these labels precisely:
 - **Planned:** not yet implemented or verified.
 
 A project card, illustration, passing unit test, or dataset-format check alone does not establish model accuracy or real-world readiness.
+
+
+## Automatic label-generation policy — all 12 topics
+
+PUI89 uses automatic labels only, with no human annotation, manual correction or pseudo-labels. The only permitted label sources are sensor-derived measurements, calibrated geometry, deterministic rules, physics-based constraints and traceable metadata. Missing/insufficient evidence is UNKNOWN. Independent ground truth must be separately measured and traceable; otherwise evaluation is limited to repeatability and consistency.
+
+See the [PUI89 Automatic Label Generation Standard — English](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_AUTOMATIC_LABEL_GENERATION_STANDARD_12_TOPICS_V1.0.md) and [Thai edition](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_AUTOMATIC_LABEL_GENERATION_STANDARD_12_TOPICS_V1.0.th.md).
