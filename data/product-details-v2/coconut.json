@@ -162,7 +162,7 @@
         "th": "สถาปัตยกรรมระบบและอินเทอร์เฟซ"
       },
       "summary": {
-        "en": "Camera/sensor inputs → quality and calibration checks → detection/maturity → 3D target and uncertainty → operator review → separately controlled machine interface.",
+        "en": "Camera/sensor inputs → quality and calibration checks → detection/appearance-group classification → 3D target and uncertainty → operator review → separately controlled machine interface.",
         "th": "ข้อมูลกล้อง/เซ็นเซอร์ → ตรวจคุณภาพและ Calibration → ตรวจจับ/ประเมินความสุก → เป้าหมาย 3 มิติและความไม่แน่นอน → ผู้ปฏิบัติงานตรวจสอบ → อินเทอร์เฟซเครื่องจักรที่แยกการควบคุม"
       },
       "evidence": {
