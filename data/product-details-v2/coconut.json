@@ -31,14 +31,14 @@
     },
     {
       "label": {
-        "en": "Maturity classes",
-        "th": "ระดับความสุก"
+        "en": "Observable appearance groups",
+        "th": "กลุ่มรูปลักษณ์ภายนอกที่สังเกตได้"
       },
       "value": {
-        "en": "Young Green · Mature Green · Yellow · Brown",
-        "th": "เขียวอ่อน · เขียวแก่ · เหลือง · น้ำตาล"
+        "en": "Four externally observable appearance groups; visual descriptors only, not biological maturity or harvest readiness.",
+        "th": "กลุ่มรูปลักษณ์ภายนอก 4 กลุ่มที่สังเกตได้ เป็นคำอธิบายลักษณะภาพเท่านั้น ไม่ใช่ความแก่ทางชีวภาพหรือความพร้อมเก็บเกี่ยว"
       },
-      "kind": "Four-stage classification"
+      "kind": "Observable visual grouping only"
     },
     {
       "label": {
@@ -82,8 +82,8 @@
         "th": "ภาพรวมผลิตภัณฑ์และคุณค่าที่นำเสนอ"
       },
       "summary": {
-        "en": "Ground-based AI-assisted coconut maturity assessment and a proposed harvesting workflow for tall palms.",
-        "th": "ระบบ AI ประเมินความสุกของมะพร้าวและสนับสนุนกระบวนการเก็บเกี่ยวจากพื้นดินสำหรับสวนมะพร้าวต้นสูง"
+        "en": "Ground-based AI-assisted coconut appearance-group assessment and a proposed harvesting workflow for tall palms.",
+        "th": "ระบบ AI จำแนกกลุ่มรูปลักษณ์ภายนอกของมะพร้าวและสนับสนุนกระบวนการเก็บเกี่ยวจากพื้นดินสำหรับสวนมะพร้าวต้นสูง"
       },
       "evidence": {
         "en": "Designed to reduce climbing exposure and improve traceable harvest decisions; user and worker studies remain required.",
@@ -130,8 +130,8 @@
         "th": "ความสามารถ AI และการรับรู้"
       },
       "summary": {
-        "en": "Proposed coconut/bunch detection, four-stage maturity assessment, target tracking, RGB-D depth, 3D localization and uncertainty estimation.",
-        "th": "เสนอการตรวจจับผล/ทะลายมะพร้าว ประเมินความสุก 4 ระยะ ติดตามเป้าหมาย ประเมิน Depth ด้วย RGB-D ระบุตำแหน่ง 3 มิติ และประเมินความไม่แน่นอน"
+        "en": "Proposed coconut/bunch detection, observable appearance-group classification, target tracking, RGB-D depth, 3D localization and uncertainty estimation.",
+        "th": "เสนอการตรวจจับผล/ทะลายมะพร้าว ประเมินกลุ่มรูปลักษณ์ภายนอกที่สังเกตได้ ติดตามเป้าหมาย ประเมิน Depth ด้วย RGB-D ระบุตำแหน่ง 3 มิติ และประเมินความไม่แน่นอน"
       },
       "evidence": {
         "en": "Colour is an observation cue, not a stand-alone harvest decision; maturity, readiness and operator selection must remain distinct.",
