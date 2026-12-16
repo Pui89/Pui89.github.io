@@ -132,10 +132,10 @@ Each project reports its own test count and commit SHA. Do not sum test counts i
 6. **Cross-project snapshot:** publish per-project PASS / FAIL / NOT_RUN / NOT_CONFIRMED with commit and workflow evidence.
 7. **Model evaluation:** only after the conformance gate, select one small, licensed, non-Chinese checkpoint for a single project-specific offline test on a reviewed dataset.
 
-Acceptance requires all seven repositories to publish the contract version, a reproducible test command, a machine-readable result, a commit SHA and explicit limitations. No automatic merge or release is permitted.
+Acceptance requires all six product repositories to publish the contract version, a reproducible test command, a machine-readable result, a commit SHA and explicit limitations. No automatic merge or release is permitted.
 
 ## 9. What Level 12 does not claim
 
-Level 12 does not mean a single shared runtime has already been deployed, all seven repositories are conformant, any model has been downloaded or run, or any robot/vehicle has been built, field-tested, certified or made autonomous. It is the next controlled engineering gate toward those future capabilities.
+Level 12 does not mean a single shared runtime has already been deployed, all six product repositories are conformant, any model has been downloaded or run, or any robot/vehicle has been built, field-tested, certified or made autonomous. It is the next controlled engineering gate toward those future capabilities.
 
 **PUI89 — Intelligent Systems. Verifiable Decisions. Safer Outcomes.**
