@@ -1,9 +1,11 @@
 # PUI89 AI Core — Level 12 Cross-Project Conformance
 
 **Version:** 1.0  
-**Date:** 6 November 2026  
-**Status:** Engineering specification and rollout gate; implementation is not yet certified across all seven projects.  
+**Date:** 17 December 2026  
+**Status:** Engineering specification and rollout gate; implementation is not yet certified across all six products.  
 **Cost boundary:** zero-cost, dependency-light, offline-first. No paid APIs, subscriptions, cloud GPUs, metered inference, automatic model downloads, or unapproved packages.
+
+**Research topic identity:** use the [PUI89 Canonical 12-Topic Registry](https://github.com/Pui89/PUI89-Research/blob/feat/master-gap-execution-control-20261216/docs/q1-publication/PUI89_CANONICAL_12_TOPIC_REGISTRY_20261217.md) for active IDs and scopes. Historical P01–P12 mappings are not canonical research topic IDs. C01 concerns observable coconut appearance groups only; AI NOMAD N01/N02 concern luggage handling events and privacy-preserving travel perception.
 
 ## 1. Level 12 objective
 
@@ -13,20 +15,20 @@ Move PUI89 from several project-local AI foundations toward one consistent, vers
 
 ## 2. Portfolio scope
 
-The first rollout covers these seven repositories:
+The first rollout covers these six active products (Shared AI Core is infrastructure, not a seventh product):
 
 1. [Coconut Harvest AI](https://github.com/Pui89/Coconut-Harvest-AI)
-3. [All-Terrain Inspection Robot Dog](https://github.com/Pui89/All-Terrain-Inspection-Robot)
-4. [PUI89 AI HOME](https://github.com/Pui89/AI-HOME)
-5. [PUI89 AI NOMAD](https://github.com/Pui89/AI-NOMAD)
-6. [PUI89 AI Robot Car](https://github.com/Pui89/ai-robot-car)
-7. [PUI89 AI Robot Motorcycle — EasyRide](https://github.com/Pui89/ai-robot-motorcycle)
+2. [PUI89 Sentinel](https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot)
+3. [PUI89 AI HOME](https://github.com/Pui89/AI-HOME)
+4. [PUI89 AI NOMAD](https://github.com/Pui89/AI-NOMAD)
+5. [PUI89 AI Global SUV](https://github.com/Pui89/PUI89-AI-Global-SUV)
+6. [PUI89 AI Step-Through Scooter](https://github.com/Pui89/AI-Step-Through-Scooter)
 
 The portfolio website is the documentation and status surface, not the canonical runtime library. No standalone shared-core repository is currently recorded in this rollout. Until a separately reviewed core package exists, project adapters must declare their local implementation and contract version rather than pretending that they import one central runtime.
 
 ## 3. Canonical contracts
 
-All seven adapters must support these four top-level records:
+All six product adapters must support these four top-level records:
 
 ### Observation
 Required fields:
@@ -97,12 +99,12 @@ Rules for every future model:
 
 | Project | Domain-specific evidence to preserve | Required boundary |
 |---|---|---|
-| Coconut | tree/source identity, four maturity labels, image provenance, bounding boxes, reachability evidence | no harvest action; no maturity or 0–30 m claim without held-out evidence |
-| Sentinel inspection robot dog | RGB/depth/LiDAR/IMU and joint-foot state, calibration, terrain and localisation uncertainty, operator authority | AI proposals cannot override motion safety limits or authorize unsupervised physical action |
+| Coconut Harvest AI | observable external appearance-group labels, image provenance, geometry and localization evidence | appearance groups are not biological maturity or harvest readiness; no harvest action or 0–30 m capability claim without held-out evidence |
+| PUI89 Sentinel | RGB/depth/LiDAR/IMU and joint-foot state, calibration, terrain and localisation uncertainty, operator authority | AI proposals cannot override motion safety limits or authorize unsupervised physical action |
 | HOME | building/floor/room, sensor placement, calibration, time-series baseline | not a certified fire/electrical/structural alarm or diagnosis |
-| NOMAD | terrain, localization, gait/sensor state, battery reserve, owner-supervision state | no autonomous roaming, unsafe terrain entry or physical locomotion claim |
-| AI Car | road-scene source, weather/visibility, vehicle-health evidence, driver advisory context | driver retains control; no steering/braking/throttle authority or road-certified ADAS claim |
-| AI Motorcycle | rider-facing context, road/obstacle observations, vehicle-health evidence, alert burden | rider retains control; no autonomous riding or physical actuation |
+| AI NOMAD | luggage handling-event telemetry, impact/contact evidence, travel free-space and dynamic-obstacle perception, privacy leakage, battery and owner-supervision state | upright smart-suitcase concept; no quadruped/gait or wheel–terrain research claim under N01/N02; no autonomous mobility or damage diagnosis claim |
+| PUI89 AI Global SUV | road/water scene geometry, asynchronous sensor timestamps, vehicle-state and sensor-health evidence | driver retains control; no steering/braking/throttle authority, safe-wading guarantee or road-certified ADAS claim |
+| AI Step-Through Scooter | rider-view road/water geometry, two-wheel hazard context, vehicle-state, stability and sensor-fault evidence | rider retains control; no autonomous riding, safe-floodwater claim or physical actuation |
 
 ## 7. Conformance test pack
 
@@ -130,10 +132,10 @@ Each project reports its own test count and commit SHA. Do not sum test counts i
 6. **Cross-project snapshot:** publish per-project PASS / FAIL / NOT_RUN / NOT_CONFIRMED with commit and workflow evidence.
 7. **Model evaluation:** only after the conformance gate, select one small, licensed, non-Chinese checkpoint for a single project-specific offline test on a reviewed dataset.
 
-Acceptance requires all seven repositories to publish the contract version, a reproducible test command, a machine-readable result, a commit SHA and explicit limitations. No automatic merge or release is permitted.
+Acceptance requires all six product repositories to publish the contract version, a reproducible test command, a machine-readable result, a commit SHA and explicit limitations. No automatic merge or release is permitted.
 
 ## 9. What Level 12 does not claim
 
-Level 12 does not mean a single shared runtime has already been deployed, all seven repositories are conformant, any model has been downloaded or run, or any robot/vehicle has been built, field-tested, certified or made autonomous. It is the next controlled engineering gate toward those future capabilities.
+Level 12 does not mean a single shared runtime has already been deployed, all six product repositories are conformant, any model has been downloaded or run, or any robot/vehicle has been built, field-tested, certified or made autonomous. It is the next controlled engineering gate toward those future capabilities.
 
 **PUI89 — Intelligent Systems. Verifiable Decisions. Safer Outcomes.**

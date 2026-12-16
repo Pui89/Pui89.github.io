@@ -31,14 +31,14 @@
     },
     {
       "label": {
-        "en": "Maturity classes",
-        "th": "ระดับความสุก"
+        "en": "Observable appearance groups",
+        "th": "กลุ่มรูปลักษณ์ภายนอกที่สังเกตได้"
       },
       "value": {
-        "en": "Young Green · Mature Green · Yellow · Brown",
-        "th": "เขียวอ่อน · เขียวแก่ · เหลือง · น้ำตาล"
+        "en": "Four externally observable appearance groups; visual descriptors only, not biological maturity or harvest readiness.",
+        "th": "กลุ่มรูปลักษณ์ภายนอก 4 กลุ่มที่สังเกตได้ เป็นคำอธิบายลักษณะภาพเท่านั้น ไม่ใช่ความแก่ทางชีวภาพหรือความพร้อมเก็บเกี่ยว"
       },
-      "kind": "Four-stage classification"
+      "kind": "Observable visual grouping only"
     },
     {
       "label": {
@@ -82,8 +82,8 @@
         "th": "ภาพรวมผลิตภัณฑ์และคุณค่าที่นำเสนอ"
       },
       "summary": {
-        "en": "Ground-based AI-assisted coconut maturity assessment and a proposed harvesting workflow for tall palms.",
-        "th": "ระบบ AI ประเมินความสุกของมะพร้าวและสนับสนุนกระบวนการเก็บเกี่ยวจากพื้นดินสำหรับสวนมะพร้าวต้นสูง"
+        "en": "Ground-based AI-assisted coconut appearance-group assessment and a proposed harvesting workflow for tall palms.",
+        "th": "ระบบ AI จำแนกกลุ่มรูปลักษณ์ภายนอกของมะพร้าวและสนับสนุนกระบวนการเก็บเกี่ยวจากพื้นดินสำหรับสวนมะพร้าวต้นสูง"
       },
       "evidence": {
         "en": "Designed to reduce climbing exposure and improve traceable harvest decisions; user and worker studies remain required.",
@@ -130,11 +130,11 @@
         "th": "ความสามารถ AI และการรับรู้"
       },
       "summary": {
-        "en": "Proposed coconut/bunch detection, four-stage maturity assessment, target tracking, RGB-D depth, 3D localization and uncertainty estimation.",
-        "th": "เสนอการตรวจจับผล/ทะลายมะพร้าว ประเมินความสุก 4 ระยะ ติดตามเป้าหมาย ประเมิน Depth ด้วย RGB-D ระบุตำแหน่ง 3 มิติ และประเมินความไม่แน่นอน"
+        "en": "Proposed coconut/bunch detection, observable appearance-group classification, target tracking, RGB-D depth, 3D localization and uncertainty estimation.",
+        "th": "เสนอการตรวจจับผล/ทะลายมะพร้าว ประเมินกลุ่มรูปลักษณ์ภายนอกที่สังเกตได้ ติดตามเป้าหมาย ประเมิน Depth ด้วย RGB-D ระบุตำแหน่ง 3 มิติ และประเมินความไม่แน่นอน"
       },
       "evidence": {
-        "en": "Colour is an observation cue, not a stand-alone harvest decision; maturity, readiness and operator selection must remain distinct.",
+        "en": "Colour is an observation cue, not a stand-alone harvest decision; observable appearance, biological maturity and harvest readiness must remain distinct; appearance groups do not establish biological maturity.",
         "th": "สีเป็นเพียงข้อมูลประกอบ ไม่ใช่เกณฑ์ตัดสินใจเพียงอย่างเดียว ต้องแยกความสุก ความพร้อมเก็บเกี่ยว และการเลือกของผู้ปฏิบัติงาน"
       },
       "status": "SPECIFIED"
@@ -162,7 +162,7 @@
         "th": "สถาปัตยกรรมระบบและอินเทอร์เฟซ"
       },
       "summary": {
-        "en": "Camera/sensor inputs → quality and calibration checks → detection/maturity → 3D target and uncertainty → operator review → separately controlled machine interface.",
+        "en": "Camera/sensor inputs → quality and calibration checks → detection/appearance-group classification → 3D target and uncertainty → operator review → separately controlled machine interface.",
         "th": "ข้อมูลกล้อง/เซ็นเซอร์ → ตรวจคุณภาพและ Calibration → ตรวจจับ/ประเมินความสุก → เป้าหมาย 3 มิติและความไม่แน่นอน → ผู้ปฏิบัติงานตรวจสอบ → อินเทอร์เฟซเครื่องจักรที่แยกการควบคุม"
       },
       "evidence": {
@@ -194,7 +194,7 @@
         "th": "การทดสอบ Benchmark และการตรวจสอบยืนยัน"
       },
       "summary": {
-        "en": "Define class-wise precision/recall, maturity agreement, localization error, uncertainty calibration, reachability and safety-gate tests.",
+        "en": "Define class-wise precision/recall, appearance-group consistency, localization error, uncertainty calibration, reachability and safety-gate tests.",
         "th": "กำหนดการวัด Precision/Recall รายคลาส ความสอดคล้องการประเมินความสุก ความคลาดเคลื่อนตำแหน่ง การ Calibration ความไม่แน่นอน Reachability และ Safety Gate"
       },
       "evidence": {
@@ -210,8 +210,8 @@
         "th": "การกำกับดูแล Dataset โมเดล และทรัพย์สินทางปัญญา"
       },
       "summary": {
-        "en": "Record image/video provenance, commercial AI-training rights, orchard consent, personal-data minimisation, annotation QA and group-based splits.",
-        "th": "บันทึกแหล่งที่มาภาพ/วิดีโอ สิทธิฝึก AI เชิงพาณิชย์ ความยินยอมสวน การลดข้อมูลส่วนบุคคล คุณภาพ Annotation และการแบ่งชุดข้อมูลตามกลุ่ม"
+        "en": "Record image/video provenance, commercial AI-training rights, orchard consent, personal-data minimisation, deterministic automatic-GT validation and group-based splits.",
+        "th": "บันทึกแหล่งที่มาภาพ/วิดีโอ สิทธิฝึก AI เชิงพาณิชย์ ความยินยอมสวน การลดข้อมูลส่วนบุคคล การตรวจสอบ Ground Truth แบบ deterministic และการแบ่งชุดข้อมูลตามกลุ่ม"
       },
       "evidence": {
         "en": "Unknown licence, unclear provenance or prohibited origin/control remains HOLD/REJECT under PUI89 policy.",

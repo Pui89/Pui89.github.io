@@ -49,3 +49,14 @@ The canonical portfolio baseline is `docs/PUI89_SIX_PRODUCT_CONCEPTS_AND_SHARED_
 
 ## 7. Release control
 Website changes are proposed through a Draft PR. No main-branch edits, merge, GitHub Actions run or deployment is authorized by this document.
+
+## Canonical research portfolio synchronization — 17 December 2026
+
+- The active portfolio contains six products and twelve research topics. Shared AI Core is infrastructure, not product seven.
+- The only source of truth for research topic IDs, product ownership, titles and scope boundaries is the [PUI89 Canonical 12-Topic Registry](https://github.com/Pui89/PUI89-Research/blob/feat/master-gap-execution-control-20261216/docs/q1-publication/PUI89_CANONICAL_12_TOPIC_REGISTRY_20261217.md).
+- Public pages must use the active C01/C02/S01/S02/H01/H02/N01/N02/V01/V02/M01/M02 IDs and current canonical titles. Historical P01–P12 IDs must not be shown as current topic IDs.
+- Coconut C01 describes observable external appearance groups only. Do not publish biological maturity or harvest-readiness claims from appearance-group classification.
+- AI NOMAD N01 is luggage handling-event reconstruction; N02 is privacy-preserving travel environment perception. Do not describe them as active wheel–terrain or traversability papers.
+- No human annotation, manual label correction or pseudo-labels. AI predictions are never ground truth. Unsupported claims must be UNKNOWN.
+- Research topics are candidates until their literature, rights, GT, experiment and independent-verification gates pass. Website text must not imply trained, tested, validated or published results without linked evidence.
+- Shared AI Core public pages should list all 12 topics and link to the canonical registry; EN/TH pages must preserve equivalent scope and limitations.
