@@ -210,8 +210,8 @@
         "th": "การกำกับดูแล Dataset โมเดล และทรัพย์สินทางปัญญา"
       },
       "summary": {
-        "en": "Record image/video provenance, commercial AI-training rights, orchard consent, personal-data minimisation, annotation QA and group-based splits.",
-        "th": "บันทึกแหล่งที่มาภาพ/วิดีโอ สิทธิฝึก AI เชิงพาณิชย์ ความยินยอมสวน การลดข้อมูลส่วนบุคคล คุณภาพ Annotation และการแบ่งชุดข้อมูลตามกลุ่ม"
+        "en": "Record image/video provenance, commercial AI-training rights, orchard consent, personal-data minimisation, deterministic automatic-GT validation and group-based splits.",
+        "th": "บันทึกแหล่งที่มาภาพ/วิดีโอ สิทธิฝึก AI เชิงพาณิชย์ ความยินยอมสวน การลดข้อมูลส่วนบุคคล การตรวจสอบ Ground Truth แบบ deterministic และการแบ่งชุดข้อมูลตามกลุ่ม"
       },
       "evidence": {
         "en": "Unknown licence, unclear provenance or prohibited origin/control remains HOLD/REJECT under PUI89 policy.",
