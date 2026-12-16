@@ -134,7 +134,7 @@
         "th": "เสนอการตรวจจับผล/ทะลายมะพร้าว ประเมินกลุ่มรูปลักษณ์ภายนอกที่สังเกตได้ ติดตามเป้าหมาย ประเมิน Depth ด้วย RGB-D ระบุตำแหน่ง 3 มิติ และประเมินความไม่แน่นอน"
       },
       "evidence": {
-        "en": "Colour is an observation cue, not a stand-alone harvest decision; maturity, readiness and operator selection must remain distinct.",
+        "en": "Colour is an observation cue, not a stand-alone harvest decision; observable appearance, biological maturity and harvest readiness must remain distinct; appearance groups do not establish biological maturity.",
         "th": "สีเป็นเพียงข้อมูลประกอบ ไม่ใช่เกณฑ์ตัดสินใจเพียงอย่างเดียว ต้องแยกความสุก ความพร้อมเก็บเกี่ยว และการเลือกของผู้ปฏิบัติงาน"
       },
       "status": "SPECIFIED"
