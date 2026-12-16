@@ -52,7 +52,7 @@
  <rect x="692" y="557" width="351" height="196" rx="12" fill="url(#panel)"/>
  <rect x="692" y="557" width="351" height="196" rx="12" fill="url(#grid)"/>
  <text x="715" y="585" fill="#8cecff" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2">PUI89 / COCONUT AI</text>
- <text x="715" y="611" fill="#f1f7ff" font-family="Arial,sans-serif" font-size="13">VISUAL MATURITY REVIEW</text>
+ <text x="715" y="611" fill="#f1f7ff" font-family="Arial,sans-serif" font-size="13">APPEARANCE GROUP REVIEW</text>
  <g font-family="Arial,sans-serif" font-size="11" fill="#d8e8f5">
   <rect x="710" y="625" width="75" height="82" rx="8" fill="#193c4d" stroke="#42d9ff"/>
   <ellipse cx="748" cy="657" rx="17" ry="24" fill="#5aa95d"/><text x="719" y="693">YOUNG</text>
