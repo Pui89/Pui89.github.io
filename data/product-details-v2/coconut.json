@@ -194,7 +194,7 @@
         "th": "การทดสอบ Benchmark และการตรวจสอบยืนยัน"
       },
       "summary": {
-        "en": "Define class-wise precision/recall, maturity agreement, localization error, uncertainty calibration, reachability and safety-gate tests.",
+        "en": "Define class-wise precision/recall, appearance-group consistency, localization error, uncertainty calibration, reachability and safety-gate tests.",
         "th": "กำหนดการวัด Precision/Recall รายคลาส ความสอดคล้องการประเมินความสุก ความคลาดเคลื่อนตำแหน่ง การ Calibration ความไม่แน่นอน Reachability และ Safety Gate"
       },
       "evidence": {
