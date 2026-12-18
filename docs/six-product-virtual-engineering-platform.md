@@ -1,0 +1,69 @@
+# PUI89 Six-Product Virtual Engineering Platform
+
+**Version:** 1.0  
+**Date:** 2026-12-19  
+**Status:** IMPLEMENTED AS A SPECIFICATION AND MANIFEST BUILDER; PRODUCT SIMULATORS NOT IMPLEMENTED.
+
+## Purpose
+
+Provide one shared experiment framework while keeping six product simulation tracks independent. The platform must not change canonical research topic names or imply that a product has been physically built or validated.
+
+## Delivered in this change
+
+- `six-product-simulation.html`: browser-based product-track selector, scenario specification, required-input checklist and JSON manifest export.
+- `config/six-product-simulation-config.json`: machine-readable six-product track configuration.
+- Shared evidence, ground-truth and resource rules.
+
+## Six independent tracks
+
+1. **Coconut Harvest AI:** articulated ground-based orchard harvesting, workspace, reach, collision and interaction.
+2. **PUI89 Sentinel:** quadruped rigid-body physics and terrain interaction. The existing VRL 2.0 physics prototype is separate and remains NOT YET VERIFIED.
+3. **AI HOME:** indoor environment, occupancy, sensor events, anomalies and privacy-mode state.
+4. **AI NOMAD:** luggage handling events, wheel motion, thermal management and sensor timing.
+5. **PUI89 AI Global SUV:** vehicle dynamics, suspension, traction, braking and water-crossing boundary conditions.
+6. **PUI89 AI Step-Through Scooter:** two-wheel dynamics, braking, traction, stability and wet-road scenarios.
+
+## Shared architecture
+
+- **Experiment orchestration:** product ID, scenario, initial conditions, software/model version, random seed and run metadata.
+- **Product models:** isolated geometry, mass/inertia, joints, actuators, sensors and environmental assumptions.
+- **Physics/environment engines:** selected per product after licensing, suitability, runtime and validation review. Do not force all tracks into one engine.
+- **Sensor/synthetic data:** only generated when a simulator or deterministic generator actually provides it.
+- **Ground truth:** derive only from synthetic scene geometry, simulator state, physics calculations, sensor measurements, deterministic rules or verified metadata.
+- **Evaluation/evidence:** record baselines, ablations, robustness, uncertainty, failures, limitations and evidence class.
+
+## Mandatory ground-truth rules
+
+- No human annotation.
+- No pseudo-labels.
+- AI predictions are not ground truth.
+- Insufficient independent evidence is `UNKNOWN`.
+- Keep SIMULATED, SYNTHETIC, BENCH and PHYSICAL evidence separate.
+
+## Data and resource governance
+
+- Verify provenance, file-level rights for commercial use and AI training, privacy and SHA-256 before training.
+- Free-first; no paid APIs, paid cloud GPUs or Kaggle.
+- No unapproved GitHub Actions, merges or deployments.
+- Preserve the user's existing data-origin restrictions for hardware, models, compute, infrastructure and platform dependencies.
+
+## Validation and maturity
+
+| Deliverable | Status |
+|---|---|
+| Six-product track configuration | IMPLEMENTED |
+| Browser manifest builder | IMPLEMENTED; browser runtime NOT YET VERIFIED |
+| JSON configuration | IMPLEMENTED |
+| Sentinel physics prototype | EXISTS SEPARATELY; NOT YET VERIFIED |
+| Other five physics environments | NOT IMPLEMENTED |
+| Calibrated product CAD / mass properties | NOT YET AVAILABLE |
+| Common sensor simulation | NOT IMPLEMENTED |
+| Synthetic dataset generation | NOT IMPLEMENTED |
+| AI training and evaluation | NOT IMPLEMENTED |
+| Physical product validation | NOT YET AVAILABLE |
+
+## Important boundary
+
+The manifest builder does not execute physics, generate sensor data, train AI or validate product performance. A generated manifest is a proposed experiment specification, not an experiment result.
+
+This platform is engineering infrastructure. It is not a seventh product and does not rename, replace or approve any canonical research topic.
