@@ -96,7 +96,7 @@ See the [PUI89 Automatic Label Generation Standard — English](https://github.c
 | Coconut Harvest AI | C02 | Occlusion-Aware 3D Coconut Localization and Geometric Reconstruction |
 | PUI89 Sentinel | S01 | Robot-Conditioned Terrain Traversability Assessment with Uncertainty Estimation |
 | PUI89 Sentinel | S02 | Physics-Guided Separation of Terrain-Induced Vibration and Robot Anomalies |
-| AI HOME | H01 | Privacy-Preserving Identity-Free Occupancy Estimation |
+| AI HOME | H01 | Adaptive Household Activity and Appliance-State Estimation |
 | AI HOME | H02 | Sensor-Fault-Aware Multimodal Home Hazard Detection and Evidence Assessment |
 | AI NOMAD — N01: Luggage Handling-Event Reconstruction from Multimodal Sensor Data
 | PUI89 AI Global SUV | V01 | Vehicle-Centric Road and Water-Hazard Perception under Adverse Conditions |
