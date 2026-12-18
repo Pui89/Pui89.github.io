@@ -1,0 +1,25 @@
+{
+  "schema_version": "pui89-six-product-simulation-config-1.0",
+  "status": "PROPOSED_CONFIGURATION_NOT_EXECUTED",
+  "shared_platform": {
+    "experiment_manifest": "pui89-experiment-manifest-1.0",
+    "ground_truth_policy": {
+      "allowed_sources": ["synthetic_scene_geometry", "simulator_state", "physics_calculation", "sensor_measurement", "deterministic_rule", "verified_metadata"],
+      "human_annotation": false,
+      "pseudo_labels": false,
+      "model_predictions_as_ground_truth": false,
+      "insufficient_evidence": "UNKNOWN"
+    },
+    "evidence_classes": ["SIMULATED", "SYNTHETIC", "BENCH", "PHYSICAL"],
+    "evidence_classes_must_remain_separate": true,
+    "resource_policy": {"free_first": true, "paid_api": false, "paid_cloud_gpu": false, "kaggle": false, "unapproved_github_actions": false}
+  },
+  "products": [
+    {"id":"coconut-harvest-ai","name":"Coconut Harvest AI","simulation_scope":"articulated ground-based orchard harvesting","scenarios":["orchard_workspace_reach","canopy_collision_clearance","target_approach_alignment","ground_machine_stability"],"required_inputs":["approved_geometry_and_frames","link_lengths_joint_limits_mass_inertia","actuator_and_end_effector_model","orchard_layout_target_geometry"],"engine_status":"NOT_SELECTED","model_status":"NOT_IMPLEMENTED"},
+    {"id":"sentinel","name":"PUI89 Sentinel","simulation_scope":"quadruped rigid-body and terrain interaction","scenarios":["flat_posture_hold","incline_traversal","rock_obstacle_contact","friction_sensitivity"],"required_inputs":["robot_geometry_mass_inertia","joint_and_actuator_parameters","foot_contact_friction","terrain_geometry"],"engine_status":"RAPIER_PROTOTYPE_EXISTS_NOT_RUNTIME_VERIFIED","model_status":"SIMPLIFIED_PROTOTYPE_ONLY"},
+    {"id":"ai-home","name":"AI HOME","simulation_scope":"indoor environment and sensor-event simulation","scenarios":["unoccupied_baseline","occupancy_privacy_transition","environmental_anomaly","sensor_fault_unknown"],"required_inputs":["room_geometry_sensor_placement","sensor_response_noise_sampling","deterministic_event_definitions","privacy_mode_state_machine"],"engine_status":"NOT_SELECTED","model_status":"NOT_IMPLEMENTED"},
+    {"id":"ai-nomad","name":"AI NOMAD","simulation_scope":"smart luggage handling, motion and thermal events","scenarios":["handling_event_sequence","wheel_surface_transition","thermal_fan_response","sensor_dropout_timing_offset"],"required_inputs":["luggage_geometry_mass_centre_of_gravity","wheel_handle_contact_model","imu_temperature_sensor_specs","thermal_resistance_fan_power_limits"],"engine_status":"NOT_SELECTED","model_status":"NOT_IMPLEMENTED"},
+    {"id":"global-suv","name":"PUI89 AI Global SUV","simulation_scope":"vehicle dynamics, suspension, traction and water boundaries","scenarios":["acceleration_braking","split_friction_traction","uneven_road_suspension","water_crossing_boundaries"],"required_inputs":["vehicle_mass_dimensions_centre_of_gravity","suspension_tyre_drivetrain","brake_steering_controls","water_ingress_wading_limits"],"engine_status":"NOT_SELECTED","model_status":"NOT_IMPLEMENTED"},
+    {"id":"step-through-scooter","name":"PUI89 AI Step-Through Scooter","simulation_scope":"two-wheel vehicle and rider dynamics","scenarios":["low_speed_stability","dry_wet_braking","cornering_lateral_response","flooded_road_boundaries"],"required_inputs":["vehicle_rider_mass_properties","wheelbase_steering_tyre_model","brake_motor_drivetrain","road_friction_water_depth"],"engine_status":"NOT_SELECTED","model_status":"NOT_IMPLEMENTED"}
+  ]
+}
