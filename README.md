@@ -493,11 +493,10 @@ Every requirement must have: (1) an approved owner, (2) rationale and source, (3
 The [PUI89 Shared AI Core page](https://pui89.github.io/ai-core.html#automatic-flood-assessment) documents automatic flood perception and preliminary assessment in English and Thai. The system is specified to avoid manual labelling of every frame, while retaining calibrated ground truth, independent evaluation, uncertainty and conservative safety abstention. This is a documented design direction, not a claim of trained or field-validated flood AI.
 
 
-## PUI89 Automatic Label Generation — 12 Research Topics
+## PUI89 Automatic Label Generation — 11 Active Research Topics
 
-The current Founder-approved policy applies to all 11 active research topics (C01–M02, excluding the retired second NOMAD topic): **automatic labels only; no human annotation, manual correction or pseudo-labels.** Permitted sources are direct sensor measurements, calibrated geometry, deterministic rules, physics-based constraints and traceable metadata. Insufficient evidence must be recorded as UNKNOWN/abstain. Independent ground truth must come from separately measured, traceable references; without it, report repeatability/consistency only.
+The policy applies to the canonical 11 active topics only. N02 is retired and has no replacement. Use deterministic, geometric, physical, simulator-state and direct sensor sources only; no human annotation, manual correction or pseudo-labels. AI predictions are never ground truth; insufficient evidence is UNKNOWN/abstain.
 
-- [English standard and topic-by-topic matrix](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_AUTOMATIC_LABEL_GENERATION_STANDARD_12_TOPICS_V1.0.md)
-- [มาตรฐานและเมทริกซ์ภาษาไทย](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_AUTOMATIC_LABEL_GENERATION_STANDARD_12_TOPICS_V1.0.th.md)
-- [11-topic research framework — English](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_12_TOPIC_Q1_RESEARCH_AND_COLLABORATION_FRAMEWORK_2026-12-05.md)
-- [กรอบวิจัย 12 หัวข้อ — ภาษาไทย](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_12_TOPIC_Q1_RESEARCH_AND_COLLABORATION_FRAMEWORK_2026-12-05.th.md)
+- [Canonical 11-Topic Registry](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_CANONICAL_11_TOPIC_REGISTRY_20261218.md)
+- [English standard](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_AUTOMATIC_LABEL_GENERATION_STANDARD_12_TOPICS_V1.0.md) — legacy filename; current scope is 11 only.
+- [Thai standard](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_AUTOMATIC_LABEL_GENERATION_STANDARD_12_TOPICS_V1.0.th.md) — legacy filename; current scope is 11 only.
