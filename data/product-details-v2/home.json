@@ -130,12 +130,12 @@
         "th": "ความสามารถ AI และการรับรู้"
       },
       "summary": {
-        "en": "Candidate functions include fall-event cues, smoke/heat cues, water/moisture anomalies, unusual environmental changes and explainable alerts.",
-        "th": "ฟังก์ชันที่เสนอ ได้แก่ สัญญาณเหตุหกล้ม ควัน/ความร้อน ความผิดปกติของน้ำ/ความชื้น การเปลี่ยนแปลงสภาพแวดล้อม และการแจ้งเตือนที่อธิบายได้"
+        "en": "Candidate functions include household task/activity-state estimation and appliance operating-state estimation (H01), alongside supported fall-event cues, smoke/heat cues, water/moisture anomalies, unusual environmental changes and explainable alerts.",
+        "th": "ฟังก์ชันที่เสนอ ได้แก่ การประมาณสถานะงาน/กิจกรรมภายในบ้านและสถานะการทำงานของเครื่องใช้ไฟฟ้า (H01) รวมถึงสัญญาณเหตุหกล้ม ควัน/ความร้อน ความผิดปกติของน้ำ/ความชื้น การเปลี่ยนแปลงสภาพแวดล้อม และการแจ้งเตือนที่อธิบายได้"
       },
       "evidence": {
-        "en": "Fall and fire cues are assistive indicators only; dedicated certified detectors remain necessary where required.",
-        "th": "สัญญาณหกล้มและไฟไหม้เป็นเพียงข้อมูลช่วยเหลือ ยังจำเป็นต้องใช้อุปกรณ์ตรวจจับที่ได้รับรองตามข้อกำหนด"
+        "en": "These are candidate product capabilities, not validated performance. H01 uses a predefined state taxonomy and deterministic simulator ground truth; H02 separately addresses household hazard detection. Fall and fire cues are assistive indicators only; dedicated certified detectors remain necessary where required.",
+        "th": "ความสามารถเหล่านี้เป็นข้อเสนอผลิตภัณฑ์ ไม่ใช่สมรรถนะที่ผ่านการตรวจสอบยืนยันแล้ว H01 ใช้ชุดสถานะที่กำหนดไว้ล่วงหน้าและ Ground Truth จาก Simulator แบบกำหนดแน่นอน ส่วน H02 แยกดูแลงานตรวจจับอันตรายในบ้าน สัญญาณหกล้มและไฟไหม้เป็นเพียงข้อมูลช่วยเหลือ ยังจำเป็นต้องใช้อุปกรณ์ตรวจจับที่ได้รับรองตามข้อกำหนด"
       },
       "status": "SPECIFIED"
     },
