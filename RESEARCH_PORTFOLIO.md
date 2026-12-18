@@ -12,7 +12,7 @@ The common theme is **practice-oriented AI for consequential real-world workflow
 
 The repositories are the authoritative source for implementation details, dependencies, tests, and current limitations.
 
-**Canonical scope authority (17 December 2026):** Active topic IDs, titles, product mapping and GT boundaries are defined by the [PUI89 Canonical 12-Topic Registry](https://github.com/Pui89/PUI89-Research/blob/feat/master-gap-execution-control-20261216/docs/q1-publication/PUI89_CANONICAL_12_TOPIC_REGISTRY_20261217.md). Shared AI Core is infrastructure, not a seventh product. Historical P01–P12 mappings are not active topic identifiers.
+**Canonical scope authority (17 December 2026):** Active topic IDs, titles, product mapping and GT boundaries are defined by the [PUI89 Canonical 11-topic Registry](https://github.com/Pui89/PUI89-Research/blob/feat/master-gap-execution-control-20261216/docs/q1-publication/PUI89_CANONICAL_12_TOPIC_REGISTRY_20261217.md). Shared AI Core is infrastructure, not a seventh product. Historical P01–P12 mappings are not active topic identifiers.
 
 ## 1. Coconut Harvest AI
 
@@ -82,13 +82,13 @@ A project card, illustration, passing unit test, or dataset-format check alone d
 
 **S01 — Robot-Conditioned Terrain Traversability Assessment with Uncertainty Estimation.** The study uses sensor-derived measurements, calibrated terrain geometry, deterministic rules, physics-based constraints and traceable metadata. Traversability claims require independent instrumented trial outcomes; simulation and hardware evidence remain separate.
 
-## Automatic label-generation policy — all 12 topics
+## Automatic label-generation policy — all 11 topics
 
 PUI89 uses automatic labels only, with no human annotation, manual correction or pseudo-labels. The only permitted label sources are sensor-derived measurements, calibrated geometry, deterministic rules, physics-based constraints and traceable metadata. Missing/insufficient evidence is UNKNOWN. Independent ground truth must be separately measured and traceable; otherwise evaluation is limited to repeatability and consistency.
 
 See the [PUI89 Automatic Label Generation Standard — English](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_AUTOMATIC_LABEL_GENERATION_STANDARD_12_TOPICS_V1.0.md) and [Thai edition](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_AUTOMATIC_LABEL_GENERATION_STANDARD_12_TOPICS_V1.0.th.md).
 
-## Canonical 12-topic research index
+## Canonical 11-topic research index
 
 | Product | Topic | Active research scope |
 |---|---|---|
@@ -98,17 +98,15 @@ See the [PUI89 Automatic Label Generation Standard — English](https://github.c
 | PUI89 Sentinel | S02 | Physics-Guided Separation of Terrain-Induced Vibration and Robot Anomalies |
 | AI HOME | H01 | Privacy-Preserving Identity-Free Occupancy Estimation |
 | AI HOME | H02 | Sensor-Fault-Aware Multimodal Home Hazard Detection and Evidence Assessment |
-| AI NOMAD | N01 | Luggage Handling-Event Reconstruction from Multimodal Sensor Data |
-| AI NOMAD | N02 | Privacy-Preserving Context-Aware Travel Environment Perception |
+| AI NOMAD — N01: Luggage Handling-Event Reconstruction from Multimodal Sensor Data
 | PUI89 AI Global SUV | V01 | Vehicle-Centric Road and Water-Hazard Perception under Adverse Conditions |
 | PUI89 AI Global SUV | V02 | Asynchronous Multimodal Vehicle Risk Estimation with Fault-Aware Abstention |
 | PUI89 AI Step-Through Scooter | M01 | Rider-View Floodwater Depth Estimation and Two-Wheel Mobility Hazard Assessment |
 | PUI89 AI Step-Through Scooter | M02 | Physics-Guided Two-Wheel Stability Anomaly Detection under Sensor Faults |
 
-**AI NOMAD scope correction:** N01/N02 are luggage and privacy-preserving travel-perception topics. Older four-wheel wheel–terrain N01/N02 titles are deprecated and must not drive current dataset, GT or experiment planning.
 
 **C01 boundary:** observable external appearance groups only; do not claim biological maturity or harvest readiness from appearance-group classification.
 
 **GT policy:** no human annotation, manual label correction or pseudo-labels. Use only deterministic geometry, physics, simulator state, direct sensor measurements and traceable metadata; unsupported targets are UNKNOWN.
 
-All 12 topics remain research candidates; this index does not imply novelty clearance, rights approval, training, testing or validation.
+All 11 topics remain research candidates; this index does not imply novelty clearance, rights approval, training, testing or validation.
