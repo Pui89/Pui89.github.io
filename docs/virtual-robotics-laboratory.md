@@ -53,3 +53,9 @@ Never promote a scenario to TESTED or VALIDATED merely because it renders or ani
 
 ## Resource policy
 Use free/open-source resources only; no paid API, paid cloud/GPU, paid service, purchase, or unapproved GitHub Actions workflow. Check exact licences, commercial-use terms, model/data provenance, country-of-origin restrictions and offline behaviour before adopting dependencies.
+
+
+## VRL 2.0 physics experiment
+- Sentinel rigid-body physics experiment (English): https://pui89.github.io/sentinel-physics-lab.html
+- Sentinel rigid-body physics experiment (Thai): https://pui89.github.io/sentinel-physics-lab-th.html
+- Detailed implementation and limitations: `docs/sentinel-physics-lab-v2.md`
