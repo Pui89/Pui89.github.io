@@ -12,8 +12,8 @@
 </head>
 <body><div class="wrap">
 <nav class="top"><a href="index.html">PUI89 Home</a> · <a href="virtual-robotics-lab.html">Virtual Robotics Laboratory</a></nav>
-<header class="hero"><div class="eyebrow">PUI89 · SHARED ENGINEERING FOUNDATION</div><h1>Six-Product Virtual Engineering Platform</h1><p class="lead">A common experiment framework with six isolated product tracks. Select a product, define a scenario and export a transparent experiment manifest. This first release is a planning and manifest tool—not six physics simulators or validated digital twins.</p></header>
-<div class="notice"><strong>Evidence boundary:</strong> Product-specific simulation engines, calibrated geometry, masses, sensors and physical validation are not yet available for all six products. Values not established by evidence remain TBD. Manifest generation does not run a simulation.</div>
+<header class="hero"><div class="eyebrow">PUI89 · SHARED ENGINEERING FOUNDATION</div><h1>Six-Product Virtual Engineering Platform</h1><p class="lead">A common experiment framework with six isolated product tracks. Define an experiment, run a deterministic synthetic proxy and export its manifest or CSV records. These proxy runners are software-development tools—not calibrated physics simulators or validated digital twins.</p></header>
+<div class="notice"><strong>Evidence boundary:</strong> The six runners generate deterministic mathematical proxy records only. They do not execute calibrated product physics, validated sensor models or physical tests. Product-specific geometry, masses and sensor parameters remain TBD unless supported by evidence. Manifest generation itself does not execute a scenario.</div>
 <main class="layout">
 <section class="panel"><div class="tag">PRODUCT TRACKS</div><h2>Select a product</h2><div class="products" id="products" aria-label="Six product tracks"></div><div class="meta"><div class="metric"><small>Selected product</small><strong id="selectedName">Coconut Harvest AI</strong></div><div class="metric"><small>Track maturity</small><strong id="maturity">SPECIFICATION ONLY</strong></div></div><h3>Engineering scope</h3><p id="scope" class="muted"></p><h3>Initial scenario set</h3><ul id="scenarios"></ul><h3>Required model inputs</h3><ul id="inputs"></ul></section>
 <aside class="panel controls"><div class="tag">EXPERIMENT MANIFEST BUILDER</div><h2 style="margin:4px 0">Define a run</h2>
@@ -36,8 +36,8 @@
 <tr><td>Resource policy</td><td>Free-first; no paid APIs, cloud GPUs, Kaggle, unapproved Actions, merges or deployments.</td></tr>
 </tbody></table></div></section>
 <section class="section"><div class="tag">IMPLEMENTATION STATUS</div><h2>What this release does—and does not do</h2><div class="panel"><ul>
-<li><strong>Implemented in this page:</strong> six product track definitions, independent scenario lists, required-input checklists and JSON manifest export.</li>
-<li><strong>Not implemented:</strong> product CAD models, calibrated physical parameters, simulation engines for all six products, sensor rendering, synthetic dataset generation, AI training or evaluation.</li>
+<li><strong>Implemented in this page:</strong> six product track definitions, independent scenario lists, required-input checklists, JSON manifest export, six deterministic synthetic proxy runners, CSV export and software self-tests.</li>
+<li><strong>Not implemented:</strong> product CAD models, calibrated physical parameters, validated physics engines for all six products, sensor rendering, full synthetic dataset pipelines, AI training or evaluation.</li>
 <li><strong>Sentinel:</strong> its existing VRL 2.0 physics prototype remains a separate draft implementation and must be runtime-verified.</li>
 <li><strong>Research governance:</strong> canonical research topic names are not edited or replaced by this platform.</li>
 </ul></div></section>
