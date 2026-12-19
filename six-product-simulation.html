@@ -24,7 +24,7 @@
 <div><label for="notes">Run notes</label><textarea id="notes" rows="3" maxlength="500" placeholder="Record assumptions, exclusions and unresolved parameters"></textarea></div>
 <div class="row"><button class="btn primary" id="generate">Generate manifest</button><button class="btn" id="download">Download JSON</button></div>
 <p class="muted" style="font-size:.85rem;margin:0">The generated file is a proposed run specification. No physics engine, AI model or dataset is executed by this page.</p>
-<div><strong>Manifest preview</strong><pre id="preview" aria-live="polite">Select a product and generate a manifest.</pre></div><div class="panel"><div class="tag">DETERMINISTIC SCENARIO RUNNER</div><p class="muted">Runs simplified, explicitly assumed mathematical proxies. Outputs are synthetic demonstration records, not calibrated product physics.</p><div class="row"><button class="btn primary" id="runScenario">Run 10-second scenario</button><button class="btn" id="downloadRun" disabled>Download CSV</button><button class="btn" id="selfTest">Run software checks</button></div><p id="runStatus" class="muted" aria-live="polite">No scenario executed.</p><pre id="runPreview">Run a scenario to generate synthetic records.</pre></div>
+<div><strong>Manifest preview</strong><pre id="preview" aria-live="polite">Select a product and generate a manifest.</pre></div><div class="panel"><div class="tag">DETERMINISTIC SCENARIO RUNNER</div><p class="muted">Runs simplified, explicitly assumed mathematical proxies. Outputs are synthetic demonstration records, not calibrated product physics.</p><div class="row"><button class="btn primary" id="runScenario">Run 10-second scenario</button><button class="btn" id="downloadRun" disabled>Download CSV</button><button class="btn" id="downloadRunJson" disabled>Download run JSON</button><button class="btn" id="selfTest">Run software checks</button></div><p id="runStatus" class="muted" aria-live="polite">No scenario executed.</p><pre id="runPreview">Run a scenario to generate synthetic records.</pre></div>
 </aside>
 </main>
 <section class="section"><div class="tag">COMMON EVIDENCE RULES</div><h2>Shared controls, separate product evidence</h2><div class="panel"><table class="table"><thead><tr><th>Control</th><th>Required rule</th></tr></thead><tbody>
@@ -71,7 +71,7 @@ byId("runScenario").addEventListener("click",()=>{
   latest=runScenario(track,scenario,seed);
   byId("runStatus").textContent="SYNTHETIC PROXY EXECUTED · "+latest.record_count+" records · NOT PHYSICAL";
   byId("runPreview").textContent=JSON.stringify({...latest,rows:latest.rows.slice(0,5),preview_note:"Showing first 5 rows only; CSV export contains all records."},null,2);
-  byId("downloadRun").disabled=false;
+  byId("downloadRun").disabled=false;byId("downloadRunJson").disabled=false;
  }catch(e){byId("runStatus").textContent="RUN ERROR: "+e.message;latest=null;byId("downloadRun").disabled=true}
 });
 
@@ -79,6 +79,13 @@ byId("selfTest").addEventListener("click",()=>{
  const report=runSelfTests();
  byId("runStatus").textContent="SOFTWARE SELF-TEST "+report.status+" · "+report.passed+"/"+report.check_count+" checks passed";
  byId("runPreview").textContent=JSON.stringify(report,null,2);
+});
+
+byId("downloadRunJson").addEventListener("click",()=>{
+ if(!latest)return;
+ const blob=new Blob([JSON.stringify(latest,null,2)],{type:"application/json;charset=utf-8"});
+ const url=URL.createObjectURL(blob),a=document.createElement("a");
+ a.href=url;a.download=latest.product_id+"-synthetic-proxy-run.json";a.click();URL.revokeObjectURL(url);
 });
 byId("downloadRun").addEventListener("click",()=>{
  if(!latest)return;
