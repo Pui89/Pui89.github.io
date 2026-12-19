@@ -24,7 +24,7 @@
 <div><label for="notes">Run notes</label><textarea id="notes" rows="3" maxlength="500" placeholder="Record assumptions, exclusions and unresolved parameters"></textarea></div>
 <div class="row"><button class="btn primary" id="generate">Generate manifest</button><button class="btn" id="download">Download JSON</button></div>
 <p class="muted" style="font-size:.85rem;margin:0">The generated file is a proposed run specification. No physics engine, AI model or dataset is executed by this page.</p>
-<div><strong>Manifest preview</strong><pre id="preview" aria-live="polite">Select a product and generate a manifest.</pre></div>
+<div><strong>Manifest preview</strong><pre id="preview" aria-live="polite">Select a product and generate a manifest.</pre></div><div class="panel"><div class="tag">DETERMINISTIC SCENARIO RUNNER</div><p class="muted">Runs simplified, explicitly assumed mathematical proxies. Outputs are synthetic demonstration records, not calibrated product physics.</p><div class="row"><button class="btn primary" id="runScenario">Run 10-second scenario</button><button class="btn" id="downloadRun" disabled>Download CSV</button><button class="btn" id="selfTest">Run software checks</button></div><p id="runStatus" class="muted" aria-live="polite">No scenario executed.</p><pre id="runPreview">Run a scenario to generate synthetic records.</pre></div>
 </aside>
 </main>
 <section class="section"><div class="tag">COMMON EVIDENCE RULES</div><h2>Shared controls, separate product evidence</h2><div class="panel"><table class="table"><thead><tr><th>Control</th><th>Required rule</th></tr></thead><tbody>
@@ -54,7 +54,36 @@ const tracks=[
 ];
 let selected=tracks[0],lastManifest=null;
 const $=id=>document.getElementById(id);
-function render(){ $("products").innerHTML="";tracks.forEach(t=>{const b=document.createElement("button");b.type="button";b.className="product";b.setAttribute("aria-pressed",String(t.id===selected.id));b.innerHTML="<strong>"+t.name+"</strong><small>"+t.scope.split(":")[0]+"</small>";b.addEventListener("click",()=>{selected=t;render()});$("products").appendChild(b)});$("selectedName").textContent=selected.name;$("scope").textContent=selected.scope;$("scenarios").innerHTML=selected.scenarios.map(x=>"<li>"+x+"</li>").join("");$("inputs").innerHTML=selected.inputs.map(x=>"<li>"+x+"</li>").join("");$("scenario").innerHTML=selected.scenarios.map((x,i)=>'<option value="'+i+'">'+x+"</option>").join("");$("maturity").textContent=selected.id==="sentinel"?"PROTOTYPE EXISTS · NOT VERIFIED":"SPECIFICATION ONLY";lastManifest=null;$("preview").textContent="Selection changed. Generate a new manifest."}
+function render(){ $("products").innerHTML="";tracks.forEach(t=>{const b=document.createElement("button");b.type="button";b.className="product";b.dataset.trackId=t.id;b.setAttribute("aria-pressed",String(t.id===selected.id));b.innerHTML="<strong>"+t.name+"</strong><small>"+t.scope.split(":")[0]+"</small>";b.addEventListener("click",()=>{selected=t;render()});$("products").appendChild(b)});$("selectedName").textContent=selected.name;$("scope").textContent=selected.scope;$("scenarios").innerHTML=selected.scenarios.map(x=>"<li>"+x+"</li>").join("");$("inputs").innerHTML=selected.inputs.map(x=>"<li>"+x+"</li>").join("");$("scenario").innerHTML=selected.scenarios.map((x,i)=>'<option value="'+i+'">'+x+"</option>").join("");$("maturity").textContent=selected.id==="sentinel"?"PROTOTYPE EXISTS · NOT VERIFIED":"SPECIFICATION ONLY";lastManifest=null;$("preview").textContent="Selection changed. Generate a new manifest."}
 function makeManifest(){const manifest={schema_version:"pui89-experiment-manifest-1.0",manifest_status:"PROPOSED_RUN_SPECIFICATION_NOT_EXECUTED",created_utc:new Date().toISOString(),platform:"PUI89 Six-Product Virtual Engineering Platform",product:{id:selected.id,name:selected.name},research_topic_id:null,research_topic_title:null,scenario:selected.scenarios[Number($("scenario").value)],environment_description:$("environment").value,random_seed:Number($("seed").value),model_or_geometry_version:$("modelVersion").value,notes:$("notes").value,required_inputs:selected.inputs,ground_truth_policy:{allowed_sources:["synthetic_scene_geometry","simulator_state","physics_calculation","sensor_measurement","deterministic_rule","verified_metadata"],human_annotation:false,pseudo_labels:false,model_predictions_as_ground_truth:false,insufficient_evidence:"UNKNOWN"},evidence_class:"SIMULATION_OR_SYNTHETIC_ONLY_UNTIL_ACTUALLY_EXECUTED",validation_status:"NOT_YET_RUN",limitations:["This manifest builder does not execute a simulation.","Product-specific geometry and physical parameters must be sourced and verified.","Simulation evidence does not establish physical product performance.","Canonical research topic names must be obtained from the authoritative registry; none are inferred here."],resource_constraints:{free_first:true,no_paid_api:true,no_paid_cloud_gpu:true,no_kaggle:true,no_unapproved_github_actions:true}};lastManifest=manifest;$("preview").textContent=JSON.stringify(manifest,null,2)}
 $("generate").addEventListener("click",makeManifest);$("download").addEventListener("click",()=>{if(!lastManifest)makeManifest();const blob=new Blob([JSON.stringify(lastManifest,null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download=selected.id+"-experiment-manifest.json";a.click();URL.revokeObjectURL(url)});render();
+</script><script type="module">
+import {runScenario,runSelfTests} from "./assets/js/pui89-six-track-runner.js";
+let latest=null;
+const byId=id=>document.getElementById(id);
+function csv(rows){const keys=Object.keys(rows[0]);return [keys.join(","),...rows.map(r=>keys.map(k=>{const v=String(r[k]??"");return /[",\\r\\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v}).join(","))].join("\\r\\n")+"\\r\\n"}
+byId("runScenario").addEventListener("click",()=>{
+ try{
+  const track=document.querySelector(".product[aria-pressed=true]")?.dataset.trackId;
+  if(!track)throw new Error("Select a product first.");
+  const seed=Number(byId("seed").value);
+  const scenario=byId("scenario").selectedOptions[0]?.textContent||"UNSPECIFIED";
+  latest=runScenario(track,scenario,seed);
+  byId("runStatus").textContent="SYNTHETIC PROXY EXECUTED · "+latest.record_count+" records · NOT PHYSICAL";
+  byId("runPreview").textContent=JSON.stringify({...latest,rows:latest.rows.slice(0,5),preview_note:"Showing first 5 rows only; CSV export contains all records."},null,2);
+  byId("downloadRun").disabled=false;
+ }catch(e){byId("runStatus").textContent="RUN ERROR: "+e.message;latest=null;byId("downloadRun").disabled=true}
+});
+
+byId("selfTest").addEventListener("click",()=>{
+ const report=runSelfTests();
+ byId("runStatus").textContent="SOFTWARE SELF-TEST "+report.status+" · "+report.passed+"/"+report.check_count+" checks passed";
+ byId("runPreview").textContent=JSON.stringify(report,null,2);
+});
+byId("downloadRun").addEventListener("click",()=>{
+ if(!latest)return;
+ const blob=new Blob([csv(latest.rows)],{type:"text/csv;charset=utf-8"});
+ const url=URL.createObjectURL(blob),a=document.createElement("a");
+ a.href=url;a.download=latest.product_id+"-synthetic-proxy-run.csv";a.click();URL.revokeObjectURL(url);
+});
 </script></body></html>

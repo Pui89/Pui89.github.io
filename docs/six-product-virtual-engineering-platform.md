@@ -2,7 +2,7 @@
 
 **Version:** 1.0  
 **Date:** 2026-12-19  
-**Status:** IMPLEMENTED AS A SPECIFICATION AND MANIFEST BUILDER; PRODUCT SIMULATORS NOT IMPLEMENTED.
+**Status:** IMPLEMENTED AS A SPECIFICATION, MANIFEST BUILDER AND SIX DETERMINISTIC SYNTHETIC PROXY RUNNERS; CALIBRATED PRODUCT SIMULATORS NOT IMPLEMENTED.
 
 ## Purpose
 
@@ -12,6 +12,9 @@ Provide one shared experiment framework while keeping six product simulation tra
 
 - `six-product-simulation.html`: browser-based product-track selector, scenario specification, required-input checklist and JSON manifest export.
 - `config/six-product-simulation-config.json`: machine-readable six-product track configuration.
+- `assets/js/pui89-six-track-runner.js`: six isolated deterministic mathematical proxy generators with fixed-step output records.
+- The browser page runs a 10-second synthetic proxy scenario and exports its records as CSV.
+- An in-browser self-test checks all six tracks, record count and time boundaries, deterministic repeatability, seed sensitivity, finite numeric outputs and invalid-input rejection.
 - Shared evidence, ground-truth and resource rules.
 
 ## Six independent tracks
@@ -53,6 +56,9 @@ Provide one shared experiment framework while keeping six product simulation tra
 |---|---|
 | Six-product track configuration | IMPLEMENTED |
 | Browser manifest builder | IMPLEMENTED; browser runtime NOT YET VERIFIED |
+| Six deterministic scenario proxy functions | IMPLEMENTED IN SOURCE; runtime NOT YET VERIFIED |
+| Synthetic proxy record generation and CSV export | IMPLEMENTED IN SOURCE; runtime NOT YET VERIFIED |
+| In-browser deterministic self-test | IMPLEMENTED IN SOURCE; NOT YET EXECUTED IN A BROWSER |
 | JSON configuration | IMPLEMENTED |
 | Sentinel physics prototype | EXISTS SEPARATELY; NOT YET VERIFIED |
 | Other five physics environments | NOT IMPLEMENTED |
@@ -64,6 +70,6 @@ Provide one shared experiment framework while keeping six product simulation tra
 
 ## Important boundary
 
-The manifest builder does not execute physics, generate sensor data, train AI or validate product performance. A generated manifest is a proposed experiment specification, not an experiment result.
+The scenario runner executes deterministic mathematical proxies and generates synthetic records. Its self-test checks software-level invariants only and does not establish model correctness or physical validity; it does not execute calibrated rigid-body or vehicle physics, validated sensor models, train AI or validate product performance. Its outputs are synthetic software-pipeline test data, not physical or measured sensor evidence. A generated manifest is a proposed experiment specification, not an experiment result.
 
 This platform is engineering infrastructure. It is not a seventh product and does not rename, replace or approve any canonical research topic.
