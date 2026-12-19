@@ -12,7 +12,7 @@ The common theme is **practice-oriented AI for consequential real-world workflow
 
 The repositories are the authoritative source for implementation details, dependencies, tests, and current limitations.
 
-**Canonical scope authority (17 December 2026):** Active topic IDs, titles, product mapping and GT boundaries are defined by the [PUI89 Canonical 12-topic Registry](https://github.com/Pui89/PUI89-Research/blob/feat/master-gap-execution-control-20261216/docs/q1-publication/PUI89_CANONICAL_12_TOPIC_REGISTRY_20261219.md). Shared AI Core is infrastructure, not a seventh product. Historical P01–P12 mappings are not active topic identifiers.
+**Canonical scope authority (17 December 2026):** Active topic IDs, titles, product mapping and GT boundaries are defined by the [PUI89 Canonical 12-topic Registry](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_CANONICAL_12_TOPIC_REGISTRY_20261219.md). Shared AI Core is infrastructure, not a seventh product. Historical P01–P12 mappings are not active topic identifiers.
 
 ## 1. Coconut Harvest AI
 
