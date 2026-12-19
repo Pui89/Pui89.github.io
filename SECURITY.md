@@ -1,29 +1,47 @@
-# PUI89 Website Security Policy
+# Public website — Security Policy
 
-## Scope
-This policy covers the public PUI89 website repository, static pages, assets, documentation and GitHub Actions workflows. It does not certify the security of any connected product, device or third-party service.
+**Status:** DOCUMENTED baseline; implementation and verification must be evidenced separately.  
+**Applies to:** software, AI models, data, APIs, sensors, firmware, hardware interfaces, development tools and operational processes in this repository.
 
-## Report a vulnerability
-Do not publish exploitable details, credentials, personal data or attack payloads in public issues. Use GitHub private vulnerability reporting if enabled; otherwise contact the maintainer privately through the official PUI89 GitHub profile. Include the affected URL/file, commit, impact and safe reproduction steps. Allow coordinated remediation before public disclosure.
+## Security objectives
+- Confidentiality, integrity, availability, privacy and physical safety.
+- Least privilege, authenticated identity, minimized attack surface and secure updates.
+- Fail-safe behavior under uncertain, missing, stale, corrupted or unauthenticated inputs.
+- Traceable security decisions and honest evidence status.
 
-## Website security baseline
-- Treat all user-submitted content, external links, downloaded assets and embedded media as untrusted.
-- Avoid collecting sensitive personal data; do not request credentials or confidential case records through public pages or issues.
-- Use HTTPS links for external resources; review third-party scripts, fonts, analytics, embeds and QR-code providers before use.
-- Prefer static pages and minimise JavaScript, third-party dependencies and external request surfaces.
-- Escape and validate any future user-generated content; never render untrusted HTML or execute uploaded files.
-- Keep repository and Actions permissions least-privilege; use read-only permissions unless a reviewed workflow needs more.
-- Do not expose secrets to untrusted pull-request workflows. Never store credentials in source, pages, workflow files or build logs.
-- Review workflow actions, dependencies and downloaded artifacts for provenance and integrity; pin actions to immutable commit SHAs where practical.
-- Protect the default branch with pull requests and required checks where repository settings permit.
-- Keep a known-good source revision and verify deployment workflow results after changes.
+## Product/repository-specific requirements
+Use HTTPS, secure headers, restrictive content security policy where compatible, dependency review, least-privilege repository/deployment tokens, no secrets or private datasets in static assets, form/input validation for any interactive endpoint, privacy-safe analytics and a documented disclosure contact.
 
-## Incident response
-1. Identify affected pages, commits, workflows and deployment runs.
-2. Remove public exposure or disable the affected workflow where safe; do not destroy evidence.
-3. Revoke exposed credentials and rotate them from a clean device. Do not paste secrets into an issue or chat.
-4. Revert to a verified commit or deploy a reviewed fix; inspect recent dependency and workflow changes.
-5. Verify the restored site, record the incident and follow up with a prevention change.
+## Mandatory controls
+1. Maintain an asset, interface, data-flow and trust-boundary inventory.
+2. Threat-model remote/local access, credential compromise, malicious inputs, supply-chain compromise, denial of service, privacy leakage and physical consequences.
+3. Require authentication for privileged and remote operations; use least privilege and remove default/shared credentials.
+4. Verify integrity of code, firmware, model weights, configurations, calibration files and data manifests.
+5. Use signed updates and secure recovery where supported; prevent unauthorized downgrade/replay.
+6. Segment safety-critical control from user, guest, diagnostic and cloud-facing networks.
+7. Keep secrets out of source, logs, public issues and build artifacts; define key rotation/revocation.
+8. Maintain an SBOM and review dependency vulnerabilities, provenance and licenses.
+9. Validate and bound all external inputs; test malformed, oversized, stale, replayed, spoofed and contradictory data.
+10. Log security-relevant events without secrets or unnecessary personal data.
+11. Define privacy purpose, minimization, retention, access and deletion.
+12. Define incident response, patching, recovery and vulnerability disclosure.
+13. AI outputs must not replace independent safety interlocks or authorize unsafe physical actions.
+14. Loss of network, sensor trust, model integrity or authorization must lead to a defined safe/degraded state.
 
-## Limitations
-Automated checks and this policy reduce risk but cannot guarantee that the website is free of malware, vulnerabilities, compromise or service-provider incidents. No penetration test or security certification is claimed.
+## Verification and release gate
+Record the exact commit/build, component versions, procedure, environment, expected/actual results, logs and limitations. Use the evidence states DOCUMENTED → IMPLEMENTED → TESTED → VALIDATED. Missing evidence is NOT YET VERIFIED / UNKNOWN, never PASS. A release must not claim security readiness while critical findings remain unresolved.
+
+## Cost and operational constraints
+Prefer local/offline and zero-cost checks. Do not introduce paid cloud, paid scanners, GitHub Actions usage, deployment or external data transfer without explicit approval. Never commit credentials, private sensor media or personal data.
+
+## Incident handling
+Check the vendor's official advisory and exact affected-version matrix. Prioritize actively exploited exposed assets; isolate exposure where safe; preserve evidence; patch using supported guidance; rotate secrets if compromise is suspected; verify remediation. A patch does not prove that prior compromise did not occur.
+
+## References
+- NISTIR 8259A — IoT Device Cybersecurity Capability Core Baseline.
+- NIST SP 800-193 — Platform Firmware Resiliency Guidelines.
+- NIST SP 800-218 — Secure Software Development Framework.
+- CISA Secure by Design guidance.
+- OWASP ASVS / IoT Security Guidance, as applicable.
+
+This policy is a requirements document, not evidence of implementation, testing, certification or production deployment.
