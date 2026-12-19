@@ -75,7 +75,7 @@ byId("runScenario").addEventListener("click",()=>{
   byId("runStatus").textContent="SYNTHETIC PROXY EXECUTED · "+latest.record_count+" records · NOT PHYSICAL";
   byId("runPreview").textContent=JSON.stringify({...latest,rows:latest.rows.slice(0,5),preview_note:"Showing first 5 rows only; CSV export contains all records."},null,2);
   byId("downloadRun").disabled=false;byId("downloadRunJson").disabled=false;
- }catch(e){byId("runStatus").textContent="RUN ERROR: "+e.message;latest=null;byId("downloadRun").disabled=true}
+ }catch(e){byId("runStatus").textContent="RUN ERROR: "+e.message;latest=null;byId("downloadRun").disabled=true;byId("downloadRunJson").disabled=true}
 });
 
 byId("selfTest").addEventListener("click",()=>{
