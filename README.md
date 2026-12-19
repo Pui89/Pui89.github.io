@@ -1,3 +1,4 @@
+- [Research Topic Reference Policy](docs/PUI89_RESEARCH_TOPIC_REFERENCE_POLICY.md) — mandatory naming and scope rules for all website content; source of truth is the PUI89 Research 12-topic registry.
 # PUI89 — Independent Industrial AI Initiative
 
 ## Public product portfolio
