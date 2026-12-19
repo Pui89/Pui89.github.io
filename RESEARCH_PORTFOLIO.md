@@ -82,7 +82,7 @@ A project card, illustration, passing unit test, or dataset-format check alone d
 
 **S01 — Robot-Conditioned Terrain Traversability Assessment with Uncertainty Estimation.** The study uses sensor-derived measurements, calibrated terrain geometry, deterministic rules, physics-based constraints and traceable metadata. Traversability claims require independent instrumented trial outcomes; simulation and hardware evidence remain separate.
 
-## Automatic label-generation policy — all 11 topics
+## Automatic label-generation policy — all 12 topics
 
 PUI89 uses automatic labels only, with no human annotation, manual correction or pseudo-labels. The only permitted label sources are sensor-derived measurements, calibrated geometry, deterministic rules, physics-based constraints and traceable metadata. Missing/insufficient evidence is UNKNOWN. Independent ground truth must be separately measured and traceable; otherwise evaluation is limited to repeatability and consistency.
 
@@ -98,7 +98,8 @@ See the [PUI89 Automatic Label Generation Standard — English](https://github.c
 | PUI89 Sentinel | S02 | Physics-Guided Separation of Terrain-Induced Vibration and Robot Anomalies |
 | AI HOME | H01 | Privacy-Preserving Identity-Free Occupancy Estimation |
 | AI HOME | H02 | Sensor-Fault-Aware Multimodal Home Hazard Detection and Evidence Assessment |
-| AI NOMAD — N01: Luggage Handling-Event Reconstruction from Multimodal Sensor Data
+| AI NOMAD | N01 | Luggage Handling-Event Reconstruction from Multimodal Sensor Data |
+| AI NOMAD | N02 | Thermal-Model Residual-Based Detection of Cooling Degradation and Energy-Aware Control in Mobile Edge-AI Luggage |
 | PUI89 AI Global SUV | V01 | Vehicle-Centric Road and Water-Hazard Perception under Adverse Conditions |
 | PUI89 AI Global SUV | V02 | Asynchronous Multimodal Vehicle Risk Estimation with Fault-Aware Abstention |
 | PUI89 AI Step-Through Scooter | M01 | Rider-View Floodwater Depth Estimation and Two-Wheel Mobility Hazard Assessment |
@@ -109,4 +110,11 @@ See the [PUI89 Automatic Label Generation Standard — English](https://github.c
 
 **GT policy:** no human annotation, manual label correction or pseudo-labels. Use only deterministic geometry, physics, simulator state, direct sensor measurements and traceable metadata; unsupported targets are UNKNOWN.
 
-All 11 topics remain research candidates; this index does not imply novelty clearance, rights approval, training, testing or validation.
+All 12 topics remain research candidates; this index does not imply novelty clearance, rights approval, training, testing or validation.
+
+
+## AI NOMAD N02 — thermal-model residual research
+
+**N02 — Thermal-Model Residual-Based Detection of Cooling Degradation and Energy-Aware Control in Mobile Edge-AI Luggage**
+
+Status: PROPOSED / DOCUMENTED; novelty HOLD / NOT ESTABLISHED. The candidate examines workload- and ambient-conditioned thermal residuals for cooling-degradation diagnosis and energy-aware supervisory cooling control. Adjacent prior art exists in thermal observers, residual-based fault detection, fan control and smart-luggage cooling. No novelty PASS, simulator implementation, model training, experiment, physical measurement or product validation is claimed. See the [N02 research charter](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_NOMAD_N02_THERMAL_MODEL_RESIDUAL_RESEARCH_CHARTER_20261219.md).
