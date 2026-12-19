@@ -495,9 +495,14 @@ The [PUI89 Shared AI Core page](https://pui89.github.io/ai-core.html#automatic-f
 
 ## PUI89 Automatic Label Generation — 12 Research Topics
 
-The current Founder-approved policy applies to all 11 active research topics (C01–M02, excluding the retired second NOMAD topic): **automatic labels only; no human annotation, manual correction or pseudo-labels.** Permitted sources are direct sensor measurements, calibrated geometry, deterministic rules, physics-based constraints and traceable metadata. Insufficient evidence must be recorded as UNKNOWN/abstain. Independent ground truth must come from separately measured, traceable references; without it, report repeatability/consistency only.
+The current Founder-approved policy applies to all 12 proposed active research topics (C01–M02, including the proposed AI NOMAD N02 thermal-intelligence study): **automatic labels only; no human annotation, manual correction or pseudo-labels.** Permitted sources are direct sensor measurements, calibrated geometry, deterministic rules, physics-based constraints and traceable metadata. Insufficient evidence must be recorded as UNKNOWN/abstain. Independent ground truth must come from separately measured, traceable references; without it, report repeatability/consistency only.
 
 - [English standard and topic-by-topic matrix](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_AUTOMATIC_LABEL_GENERATION_STANDARD_12_TOPICS_V1.0.md)
 - [มาตรฐานและเมทริกซ์ภาษาไทย](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_AUTOMATIC_LABEL_GENERATION_STANDARD_12_TOPICS_V1.0.th.md)
 - [11-topic research framework — English](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_12_TOPIC_Q1_RESEARCH_AND_COLLABORATION_FRAMEWORK_2026-12-05.md)
 - [กรอบวิจัย 12 หัวข้อ — ภาษาไทย](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_12_TOPIC_Q1_RESEARCH_AND_COLLABORATION_FRAMEWORK_2026-12-05.th.md)
+
+
+## Research portfolio — AI NOMAD N02
+
+The proposed 12-topic research portfolio includes **N02 — Thermal-Model Residual-Based Detection of Cooling Degradation and Energy-Aware Control in Mobile Edge-AI Luggage**. It remains a research candidate only: novelty HOLD, no simulator/model/controller implementation or physical validation claimed. See [RESEARCH_PORTFOLIO.md](RESEARCH_PORTFOLIO.md) and the [N02 research charter](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_NOMAD_N02_THERMAL_MODEL_RESIDUAL_RESEARCH_CHARTER_20261219.md).
