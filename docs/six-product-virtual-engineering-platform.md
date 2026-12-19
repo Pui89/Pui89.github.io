@@ -13,7 +13,8 @@ Provide one shared experiment framework while keeping six product simulation tra
 - `six-product-simulation.html`: browser-based product-track selector, scenario specification, required-input checklist and JSON manifest export.
 - `config/six-product-simulation-config.json`: machine-readable six-product track configuration.
 - `assets/js/pui89-six-track-runner.js`: six isolated deterministic mathematical proxy generators with fixed-step output records.
-- The browser page runs a 10-second synthetic proxy scenario and exports its records as CSV.
+- The browser page runs a 10-second synthetic proxy scenario and exports complete run records as CSV or JSON.
+- The page includes deterministic software self-tests for track coverage, record count/time boundaries, repeatability, seed sensitivity, finite numeric output and invalid-input rejection; these tests still require browser execution.
 - An in-browser self-test checks all six tracks, record count and time boundaries, deterministic repeatability, seed sensitivity, finite numeric outputs and invalid-input rejection.
 - Shared evidence, ground-truth and resource rules.
 
@@ -57,7 +58,7 @@ Provide one shared experiment framework while keeping six product simulation tra
 | Six-product track configuration | IMPLEMENTED |
 | Browser manifest builder | IMPLEMENTED; browser runtime NOT YET VERIFIED |
 | Six deterministic scenario proxy functions | IMPLEMENTED IN SOURCE; runtime NOT YET VERIFIED |
-| Synthetic proxy record generation and CSV export | IMPLEMENTED IN SOURCE; runtime NOT YET VERIFIED |
+| Synthetic proxy record generation and CSV/JSON export | IMPLEMENTED IN SOURCE; runtime NOT YET VERIFIED |
 | In-browser deterministic self-test | IMPLEMENTED IN SOURCE; NOT YET EXECUTED IN A BROWSER |
 | JSON configuration | IMPLEMENTED |
 | Sentinel physics prototype | EXISTS SEPARATELY; NOT YET VERIFIED |
