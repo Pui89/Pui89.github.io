@@ -513,3 +513,7 @@ The proposed 12-topic research portfolio includes **N02 — Thermal-Model Residu
 
 - [PUI89 Security by Design — portfolio-wide policy and product/topic coverage](security.html)
 - [Repository security policy](SECURITY.md)
+
+## Post-Patch Compromise Recovery
+
+[Post-Patch Compromise Assessment & Persistence Recovery](POST_PATCH_COMPROMISE_ASSESSMENT.md) — privileged-identity review, persistence hunting, secret rotation, downstream investigation, integrity restoration and evidence-based recovery. Documentation baseline; operational verification is separate.
