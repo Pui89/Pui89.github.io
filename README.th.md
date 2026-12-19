@@ -312,3 +312,9 @@ Shared AI Core เป็นโครงสร้างพื้นฐานร�
 ## สถานะหัวข้อวิจัย AI NOMAD N02
 
 พอร์ตวิจัยที่เสนอให้มี 12 หัวข้อรวมถึง **N02 — Thermal-Model Residual-Based Detection of Cooling Degradation and Energy-Aware Control in Mobile Edge-AI Luggage** โดยเป็นหัวข้อเสนอเพื่อคัดกรองเท่านั้น สถานะความใหม่ยังเป็น HOLD ยังไม่มีการ Implement Simulator/Model/Controller การฝึกโมเดล การทดลอง หรือการตรวจสอบกับอุปกรณ์จริง ดู [RESEARCH_PORTFOLIO.md](RESEARCH_PORTFOLIO.md) และ [เอกสารกรอบวิจัย N02](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_NOMAD_N02_THERMAL_MODEL_RESIDUAL_RESEARCH_CHARTER_20261219.md)
+
+
+## ความมั่นคงปลอดภัยโดยการออกแบบ
+
+- [PUI89 Security by Design](security.html)
+- [นโยบายความปลอดภัยของเว็บไซต์](SECURITY.md)
