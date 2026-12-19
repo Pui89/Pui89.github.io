@@ -26,7 +26,7 @@ function sample(track,t,seed){
   return {time_s:round(t),handling_event:event,accel_proxy_m_s2:round(load*(1.2+.3*Math.sin(w+phase))),temperature_proxy_c:round(temp),fan_command:temp>29?"ON":"OFF",event_label:event};
  }
  case "global-suv":{
-  const accel=t<3?.8:t<6?-.65:0,velocity=Math.max(0,Math.min(8,2+accel*t)),friction=.65+.15*Math.sin(w+phase);
+  const accel=t<3?.8:t<6?-.65:0,velocity=t<3?2+.8*t:t<6?4.4-.65*(t-3):Math.max(0,2.45),friction=.65+.15*Math.sin(w+phase);
   return {time_s:round(t),acceleration_proxy_m_s2:round(accel),speed_proxy_m_s:round(velocity),friction_coefficient_assumption:round(friction),traction_label:friction<.55?"LOW_FRICTION":"NOMINAL_ASSUMPTION"};
  }
  case "step-through-scooter":{
@@ -40,4 +40,29 @@ export function runScenario(track,scenario,seed=89){
  if(!Number.isInteger(seed)||seed<0)throw new Error("Seed must be a non-negative integer.");
  const rows=Array.from({length:N},(_,i)=>sample(track,i*DT,seed));
  return {schema_version:"pui89-synthetic-run-1.0",run_status:"SYNTHETIC_PROXY_EXECUTED_NOT_PHYSICAL",product_id:track,scenario,seed,dt_s:DT,duration_s:10,record_count:rows.length,assumption_notice:"Illustrative deterministic equations; not calibrated CAD, physics, sensor data or physical evidence.",ground_truth_source:"DETERMINISTIC_SCENARIO_RULES_AND_GENERATED_STATE",human_annotation:false,pseudo_labels:false,rows};
+}
+
+const TRACKS=["coconut-harvest-ai","sentinel","ai-home","ai-nomad","global-suv","step-through-scooter"];
+export function runSelfTests(){
+ const checks=[];
+ const check=(name,fn)=>{try{fn();checks.push({name,status:"PASS"});}catch(e){checks.push({name,status:"FAIL",detail:e.message});}};
+ check("all six product tracks generate 101 records",()=>{
+  for(const track of TRACKS){const r=runScenario(track,"SELF_TEST",89);if(r.rows.length!==101||r.record_count!==101)throw Error(track+" record count mismatch");}
+ });
+ check("fixed-step time starts at 0 and ends at 10 seconds",()=>{
+  const r=runScenario(TRACKS[0],"SELF_TEST",89);if(r.rows[0].time_s!==0||r.rows[100].time_s!==10)throw Error("time boundary mismatch");
+ });
+ check("same seed produces identical output",()=>{
+  const a=JSON.stringify(runScenario("sentinel","SELF_TEST",89));const b=JSON.stringify(runScenario("sentinel","SELF_TEST",89));if(a!==b)throw Error("non-deterministic output");
+ });
+ check("different seeds alter generated motion",()=>{
+  const a=runScenario("sentinel","SELF_TEST",89).rows[0].terrain_slope_rad;const b=runScenario("sentinel","SELF_TEST",90).rows[0].terrain_slope_rad;if(a===b)throw Error("seed has no effect");
+ });
+ check("all numeric output fields are finite",()=>{
+  for(const track of TRACKS){for(const row of runScenario(track,"SELF_TEST",89).rows){for(const [k,v] of Object.entries(row)){if(typeof v==="number"&&!Number.isFinite(v))throw Error(track+"."+k+" is not finite");}}}
+ });
+ check("invalid seeds and unknown tracks are rejected",()=>{
+  let a=false,b=false;try{runScenario("sentinel","SELF_TEST",-1)}catch{a=true}try{runScenario("unknown","SELF_TEST",89)}catch{b=true}if(!a||!b)throw Error("invalid input was accepted");
+ });
+ return {status:checks.every(x=>x.status==="PASS")?"PASS":"FAIL",check_count:checks.length,passed:checks.filter(x=>x.status==="PASS").length,failed:checks.filter(x=>x.status==="FAIL").length,checks};
 }
