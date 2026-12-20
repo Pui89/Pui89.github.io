@@ -1,29 +1,33 @@
-# PUI89 Website Security Policy
+# Public website — Security Policy
 
-## Scope
-This policy covers the public PUI89 website repository, static pages, assets, documentation and GitHub Actions workflows. It does not certify the security of any connected product, device or third-party service.
+**Status:** DOCUMENTED baseline; implementation and verification must be evidenced separately.
 
-## Report a vulnerability
-Do not publish exploitable details, credentials, personal data or attack payloads in public issues. Use GitHub private vulnerability reporting if enabled; otherwise contact the maintainer privately through the official PUI89 GitHub profile. Include the affected URL/file, commit, impact and safe reproduction steps. Allow coordinated remediation before public disclosure.
+## Specific security focus
+HTTPS, secure headers/CSP where compatible, dependency review, least-privilege deployment tokens, no secrets/private datasets in static assets, privacy-safe analytics and disclosure contact.
 
-## Website security baseline
-- Treat all user-submitted content, external links, downloaded assets and embedded media as untrusted.
-- Avoid collecting sensitive personal data; do not request credentials or confidential case records through public pages or issues.
-- Use HTTPS links for external resources; review third-party scripts, fonts, analytics, embeds and QR-code providers before use.
-- Prefer static pages and minimise JavaScript, third-party dependencies and external request surfaces.
-- Escape and validate any future user-generated content; never render untrusted HTML or execute uploaded files.
-- Keep repository and Actions permissions least-privilege; use read-only permissions unless a reviewed workflow needs more.
-- Do not expose secrets to untrusted pull-request workflows. Never store credentials in source, pages, workflow files or build logs.
-- Review workflow actions, dependencies and downloaded artifacts for provenance and integrity; pin actions to immutable commit SHAs where practical.
-- Protect the default branch with pull requests and required checks where repository settings permit.
-- Keep a known-good source revision and verify deployment workflow results after changes.
+## Mandatory controls
+1. Inventory assets, interfaces, data flows and trust boundaries; maintain a threat model.
+2. Require authenticated privileged access, least privilege and unique credentials.
+3. Verify integrity of code, firmware, model weights, configurations, calibration and data manifests.
+4. Use signed updates and secure recovery where supported; prevent unauthorized downgrade/replay.
+5. Segment safety-critical control from user, guest, diagnostic and cloud-facing networks.
+6. Keep secrets out of source, logs and build artifacts; define rotation/revocation.
+7. Maintain an SBOM and review dependency vulnerabilities, provenance and licenses.
+8. Validate and bound untrusted inputs; test malformed, oversized, stale, replayed, spoofed and contradictory data.
+9. Log security events without secrets or unnecessary personal data; define privacy retention/deletion.
+10. Define incident response, patching, recovery and vulnerability disclosure.
+11. AI outputs do not replace independent safety interlocks or authorize unsafe physical actions.
+12. Loss of network, sensor trust, model integrity or authorization must lead to a defined safe/degraded state.
 
-## Incident response
-1. Identify affected pages, commits, workflows and deployment runs.
-2. Remove public exposure or disable the affected workflow where safe; do not destroy evidence.
-3. Revoke exposed credentials and rotate them from a clean device. Do not paste secrets into an issue or chat.
-4. Revert to a verified commit or deploy a reviewed fix; inspect recent dependency and workflow changes.
-5. Verify the restored site, record the incident and follow up with a prevention change.
+## Evidence and release gate
+Record commit/build, versions, test procedure, environment, expected/actual results, logs and limitations. Use DOCUMENTED → IMPLEMENTED → TESTED → VALIDATED. Missing evidence is NOT YET VERIFIED / UNKNOWN, never PASS.
 
-## Limitations
-Automated checks and this policy reduce risk but cannot guarantee that the website is free of malware, vulnerabilities, compromise or service-provider incidents. No penetration test or security certification is claimed.
+## Zero-cost constraint
+Prefer local/offline checks. Do not introduce paid services, GitHub Actions usage, deployment or external data transfer without explicit approval. Never commit credentials, private media or personal data.
+
+## References
+NISTIR 8259A; NIST SP 800-193; NIST SP 800-218; CISA Secure by Design; OWASP ASVS/IoT Security Guidance. This policy is not evidence of implementation, testing, certification or production deployment.
+
+## Post-Patch Compromise Assessment
+
+[Post-Patch Compromise Assessment & Persistence Recovery](POST_PATCH_COMPROMISE_ASSESSMENT.md) is the required recovery companion: patching must be followed by privileged-identity review, persistence hunting, secret exposure assessment, downstream review, integrity restoration and evidence-based closure. A patch alone is not proof of recovery.

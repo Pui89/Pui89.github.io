@@ -507,3 +507,13 @@ The current Founder-approved policy applies to all 12 proposed active research t
 ## Research portfolio — AI NOMAD N02
 
 The proposed 12-topic research portfolio includes **N02 — Thermal-Model Residual-Based Detection of Cooling Degradation and Energy-Aware Control in Mobile Edge-AI Luggage**. It remains a research candidate only: novelty HOLD, no simulator/model/controller implementation or physical validation claimed. See [RESEARCH_PORTFOLIO.md](RESEARCH_PORTFOLIO.md) and the [N02 research charter](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_NOMAD_N02_THERMAL_MODEL_RESIDUAL_RESEARCH_CHARTER_20261219.md).
+
+
+## Security by Design
+
+- [PUI89 Security by Design — portfolio-wide policy and product/topic coverage](security.html)
+- [Repository security policy](SECURITY.md)
+
+## Post-Patch Compromise Recovery
+
+[Post-Patch Compromise Assessment & Persistence Recovery](POST_PATCH_COMPROMISE_ASSESSMENT.md) — privileged-identity review, persistence hunting, secret rotation, downstream investigation, integrity restoration and evidence-based recovery. Documentation baseline; operational verification is separate.
