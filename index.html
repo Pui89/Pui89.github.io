@@ -1093,6 +1093,19 @@ a:hover{color:var(--accent2)!important}
   </style>
 
 <link rel="stylesheet" href="/assets/css/pui89-readable-site.css?v=20261211-sitewide-readability">
+<style id="pui89-home-nav-parity">
+/* Keep the full primary navigation visible on both language homepages. */
+header.nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+header.nav .brand{flex:0 0 auto}
+header.nav .navlinks{display:flex;flex:1 1 720px;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:4px 14px;min-width:0;max-width:100%;overflow:visible;white-space:normal}
+header.nav .navlinks a{flex:0 1 auto;white-space:normal;line-height:1.45}
+header.nav .pui89-language-switch{flex:0 0 auto;margin-inline-start:auto}
+@media(max-width:760px){
+  header.nav{align-items:center;gap:10px}
+  header.nav .navlinks{order:3;flex:1 1 100%;justify-content:flex-start;gap:6px 12px;overflow:visible}
+  header.nav .pui89-language-switch{margin-inline-start:auto}
+}
+</style>
 </head>
 <body data-pui89-project="portfolio">
   <a class="skip-link" href="#main-content">Skip to content</a>
