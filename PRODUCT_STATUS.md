@@ -1,41 +1,51 @@
 # PUI89 — Product Evidence Dashboard
 
-**Portfolio review baseline:** 17 December 2026  
-**Active products:** exactly six. **Shared AI Core is infrastructure, not a seventh product.**
+**Current review baseline:** 25 December 2026  
+**Active products:** exactly six. **Shared AI Core is shared infrastructure, not a seventh product.**  
+**Organisational status:** independent, founder-led initiative; not represented as a registered company or manufacturer.
 
-The authoritative identities, bilingual pages, product boundaries and design/research preferences are maintained in [PUI89 Portfolio Source of Truth v1.3](PUI89_PORTFOLIO_SOURCE_OF_TRUTH_V1.3.md).
+The authoritative current portfolio, engineering and evidence baseline is [PUI89 Portfolio, Engineering & Evidence Baseline](docs/PUI89_PORTFOLIO_ENGINEERING_EVIDENCE_BASELINE_20261225.md). The canonical research IDs, mappings, titles and scope remain governed by the [Canonical 12-Topic Research Registry](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_CANONICAL_12_TOPIC_REGISTRY_20261219.md).
 
-| # | Active product | Current evidence boundary | Next evidence gate |
+## Six active products
+
+| # | Product | Current evidence boundary | Next evidence gate |
 |---:|---|---|---|
-| 1 | Coconut Harvest AI | Software/evaluation preparation; no real-image accuracy claim without rights-cleared held-out test results. Observable appearance-group research only; biological maturity and harvest readiness are not inferred from appearance groups. 0–30 m is a design target only. | File-level data rights, deterministic appearance-group GT, leakage-safe test split, CPU metrics and failure cases. Human annotation and pseudo-labels are prohibited. |
-| 2 | PUI89 Sentinel — All-Terrain Inspection Robot Dog | Quadruped concept and requirements; RGB/depth/thermal/360° LiDAR are research modalities, not confirmed installed hardware. No physical mobility or field capability claim. Narcotics/X-ray screening is excluded. | Define first supervised inspection mission, operating envelope, hazards and measurable acceptance criteria before hardware selection. |
-| 3 | PUI89 AI HOME | Four-wheel indoor assistant design/software preparation; 4–6 kg target mass, 10 kg maximum including battery and installed hardware. Not measured. | Verify design mass budget, sensor/compute configuration and repeatable indoor software evaluation. |
-| 4 | PUI89 AI NOMAD | Upright smart-suitcase travel assistant with four wheels and user-directed handling; approximately 8–9 kg empty-mass target, 10 kg preliminary ceiling. Physical mobility and outdoor performance are not validated. | Define luggage handling-event sensing, privacy-preserving travel perception, user-supervised mobility and safe-stop requirements; autonomous mobility remains unvalidated. |
-| 5 | PUI89 AI Global SUV | Medium-size SUV concept; AI is advisory only. RWD-first/AWD-capable, Full HEV and 700 mm wading depth are research preferences, not validated specifications. | Validate road/context perception offline; assess vehicle platform, safety interfaces, water-ingress engineering and regulatory scope. |
-| 6 | PUI89 AI Step-Through Scooter | Two-wheel step-through concept; rider remains in control. Powertrain and hardware configuration remain open. | Define powertrain, rider ergonomics, road/water warning scenarios and measurable software acceptance criteria. |
+| 1 | Coconut Harvest AI | Software/research preparation; no real-image accuracy or harvesting-performance claim. | File-level rights, deterministic appearance-group GT, leakage-safe split, reproducible CPU evaluation and failure analysis. |
+| 2 | PUI89 Sentinel — All-Terrain Inspection Robot Dog | Supervised quadruped concept and requirements; no physical gait, terrain or field capability verified. Narcotics/X-ray screening excluded. | Define first supervised inspection mission, operating envelope, hazards and acceptance criteria before hardware selection. |
+| 3 | PUI89 AI HOME | Four-wheel indoor-assistant concept/software preparation; no face identification. Physical performance not verified. | Verify system mass budget, sensor/compute configuration and repeatable indoor software evaluation. |
+| 4 | PUI89 AI NOMAD | Existing upright four-wheel smart-suitcase assistant. AI NOMAD 2027 is not an active project. Physical mobility remains unverified. | Define handling-event sensing, privacy-preserving travel perception, supervised mobility and safe-stop requirements. |
+| 5 | PUI89 AI Global SUV | Vehicle concept; AI is advisory only. No roadworthiness or vehicle integration validation. | Define vehicle platform, safety interfaces, hazard scenarios and applicable regulatory scope. |
+| 6 | PUI89 AI Step-Through Scooter | Two-wheel step-through concept; petrol-primary mild-hybrid direction with electric assist. Rider retains control. | Define powertrain, rider ergonomics, warning scenarios and measurable software acceptance criteria. |
 
-## Evidence maturity labels
+## Current programme-level evidence status
 
-Use only: **Proposed, Specified, Implemented, Simulated, Software-tested, Bench-tested, Field-tested, Validated, Certified, Unknown.**
+| Area | Status |
+|---|---|
+| Six-product portfolio | DOCUMENTED |
+| Canonical 12-topic taxonomy | DOCUMENTED |
+| Shared engineering direction (IPES, 360° Engineering, GCPA) | DOCUMENTED / CONSOLIDATING |
+| Research methods and synthetic-only / automatic-GT policy | DOCUMENTED / APPROVED as policy |
+| Synthetic generator prototype | IMPLEMENTED |
+| Runtime, regression and independent reproduction | NOT YET VERIFIED |
+| Dataset rights and provenance | NOT YET VERIFIED |
+| Model training and weights | NOT YET VERIFIED |
+| Benchmarks and experimental results | NOT YET VERIFIED |
+| Physical prototypes and field validation | NOT YET VERIFIED |
+| Certification, manufacturing and commercial readiness | NOT YET VERIFIED |
+| Novelty review | HOLD |
 
-Do not publish unsupported commercial-readiness percentages. Each maturity claim must link to the relevant specification, commit, test, simulation report, bench record, field report or certificate. A passing workflow is not product validation.
+## Evidence vocabulary
 
-## Latest research repository milestones — historical snapshot (28 November 2026)
+Use the sequence **PROPOSED → DISCOVERED → SCREENED → APPROVED → IMPLEMENTED → TRAINED → TESTED → VALIDATED**. Add CERTIFIED only when an applicable certificate and its scope are available. No evidence means NOT YET VERIFIED. A successful workflow is not product validation; simulation is not physical testing.
 
-The PUI89-Research repository records merged work for the six-product register, environmental/material/safety qualification reference, preliminary Coconut Harvest AI literature review, FreeCut communication workflow, and 360-degree perception framework/validation protocol ([PR #6](https://github.com/Pui89/PUI89-Research/pull/6), [#7](https://github.com/Pui89/PUI89-Research/pull/7), [#9](https://github.com/Pui89/PUI89-Research/pull/9), [#10](https://github.com/Pui89/PUI89-Research/pull/10), [#11](https://github.com/Pui89/PUI89-Research/pull/11), [#12](https://github.com/Pui89/PUI89-Research/pull/12)). The Hybrid End-to-End Multimodal AI architecture remains open for review in [PR #8](https://github.com/Pui89/PUI89-Research/pull/8). These are repository/documentation milestones, not completed experimental or physical validation.
+## Research programme
 
-## Prototype BOM and cost
+There are exactly twelve supporting topics: C01, C02, S01, S02, H01, H02, N01, N02, V01, V02, M01 and M02. They are not additional products. All remain research candidates; novelty clearance is HOLD. N02 remains PROPOSED / DOCUMENTED and Novelty HOLD. No accepted paper, novelty clearance, trained model or physical validation is claimed.
 
-See the [bilingual six-product BOM and prototype-cost framework](https://github.com/Pui89/PUI89-Research/tree/main/docs/PROTOTYPE_BOM_AND_COST_FRAMEWORK.md). Until configurations and dated supplier evidence are available, product prototype costs remain **TBD — not yet responsibly estimable**. No purchase or supplier commitment is implied.
+## Engineering and market access
 
-## Coconut Harvest AI — required evidence sequence
+All six products are intended to use IPES, PUI89 360° Engineering, GCPA, Global Market Access Engineering, Connectivity & Physical AI Engineering, Safety-by-Design and Cybersecurity-by-Design. These are engineering directions and governance requirements, not evidence that every subsystem has been implemented or certified.
 
-1. Dataset manifest and source provenance.
-2. Licence record with reuse and commercial-use terms.
-3. Deterministic automatic GT specification and validator; no human annotation or manual label correction.
-4. Leakage-safe train/validation/test split.
-5. Held-out CPU evaluation with reproducible environment and command.
-6. Per-class precision, recall and F1, confusion matrix, sample counts and false-positive/false-negative examples.
-7. Failure analysis and limitations.
+## Release integrity
 
-No image download, dataset reuse approval, model training, purchase or physical test is implied by this plan. Current topic names and product mapping follow the Canonical 12-Topic Registry; historical P01–P12 files are not active topic definitions.
+Do not publish unsupported commercial-readiness percentages. Every maturity claim must link to a specification, commit, test, simulation report, bench record, field report or certificate. Product prototype costs remain TBD until exact configurations and dated supplier evidence exist. No purchase or supplier commitment is implied.
