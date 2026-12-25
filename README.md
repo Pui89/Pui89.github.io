@@ -517,3 +517,8 @@ The proposed 12-topic research portfolio includes **N02 — Thermal-Model Residu
 ## Post-Patch Compromise Recovery
 
 [Post-Patch Compromise Assessment & Persistence Recovery](POST_PATCH_COMPROMISE_ASSESSMENT.md) — privileged-identity review, persistence hunting, secret rotation, downstream investigation, integrity restoration and evidence-based recovery. Documentation baseline; operational verification is separate.
+
+
+## Six-product dimensions & weight baseline
+
+The portfolio-wide preliminary dimensions, empty/ready mass, payload and gross-mass targets are controlled in [PUI89 Six-Product Preliminary Dimension & Mass Baseline](docs/PUI89_SIX_PRODUCT_PRELIMINARY_DIMENSION_MASS_BASELINE_2026-12-26.md). Values are proposed planning targets, not validated engineering specifications. The [six-product portfolio](products.html) displays the same table.
