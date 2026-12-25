@@ -1,43 +1,47 @@
-# PUI89 AI Robotics — Partner Brief
+# PUI89 — Partnership Brief
 
-**Practical AI. Responsible robotics. Evidence before claims.**
+**Independent AI & Robotics Initiative**  
+**From AI Projects to AI Products. Build. Prove. Deliver.**
 
 Website: https://pui89.github.io/  
-Partnership enquiries: puinuanmanee@gmail.com  
-Public code: https://github.com/Pui89
+Public repositories: https://github.com/Pui89
 
-## Purpose
+## About PUI89
 
-PUI89 AI Robotics is an independent AI and robotics initiative developing practical software and prototype workflows for agriculture, disaster response, and human-reviewed multimodal inspection. We want to turn ambitious ideas into testable components, examine failure cases, and publish clear records of what works, what fails, and what remains unproven.
+PUI89 is a founder-led, independent AI and robotics initiative based in Thailand. It is not presented as a registered company, manufacturer or certified supplier. Its purpose is to develop and prove practical AI, robotics and intelligent physical-product concepts through disciplined engineering and evidence.
 
-## Three applied projects
+## Active portfolio — exactly six products
 
-- **Coconut Harvest AI:** computer-vision and orchard-workflow research. The priority is a trustworthy, rights-cleared image dataset and a reproducible, held-out benchmark. A reliable coconut detector and physical harvesting robot are not yet validated.
-- **Multimodal Narcotics Screening AI:** human-reviewed inspection workflow research. Incomplete or conflicting inputs should trigger uncertainty or review; ordinary imagery is not proof of chemical identity and does not authorize enforcement.
+1. **Coconut Harvest AI** — agricultural perception and harvesting-workflow assistance.
+2. **PUI89 Sentinel — All-Terrain Inspection Robot Dog** — human-supervised quadruped inspection and evidence capture. Narcotics and X-ray screening are outside current scope.
+3. **PUI89 AI HOME** — four-wheel indoor assistance; no face identification.
+4. **PUI89 AI NOMAD** — existing upright four-wheel smart-suitcase assistant. AI NOMAD 2027 is not an active project.
+5. **PUI89 AI Global SUV** — intelligent vehicle concept; AI is advisory only.
+6. **PUI89 AI Step-Through Scooter** — two-wheel step-through concept; petrol-primary mild-hybrid direction with electric assist; rider remains in control.
 
-## Immediate milestone opportunities
+The twelve research topics are a separate supporting research programme, not twelve additional products. Shared AI Core is common infrastructure, not a seventh product.
 
-1. Review coconut-image permissions and labels; create a leakage-aware held-out set and publish measured baseline performance when the dataset gate permits it.
-2. Improve reproducible simulation tests for stale sensors, communication loss, uncertainty, safe hold, and recovery.
-3. Discuss one real agricultural workflow with domain experts and define how its value could be measured.
-4. Progress toward one compatible, lightweight simulator integration only after the Python scenario suite is passing.
+## Engineering approach
 
-## How to support
+All six products are developed under a shared engineering direction:
+- PUI89 Integrated Product Engineering System (IPES).
+- PUI89 360° Engineering across research, design, simulation, prototyping, testing, manufacturing, maintenance and end of life.
+- Global Compliance & Product Access (GCPA) and country-specific market-access assessment.
+- Safety-by-Design and Cybersecurity-by-Design.
+- Offline-first, edge AI, connectivity resilience, privacy and evidence traceability.
 
-We welcome technical mentorship, open-source contributions, agricultural domain expertise, permissioned data, research collaboration, introductions to grants or industry partners, suitable in-kind resources, and carefully scoped sponsorship. Support can begin with a focused code review or an introductory conversation; no commitment is assumed.
+## Current evidence boundary
 
-## What partners can expect
+Portfolio identity and research taxonomy are documented. Research methods and synthetic-first / automatic-ground-truth policy are documented and approved as policy. A generator prototype is implemented, but runtime/regression verification remains not yet verified. Dataset rights, training, model weights, benchmark results, physical prototypes, field validation, certification, manufacturing and commercial readiness are not established. Research novelty review remains HOLD.
 
-- Clear scope and proposed acceptance criteria before supported work begins.
-- Public, reviewable code and technical progress where sharing is appropriate.
-- Honest separation of implementation, tests, simulation, measured benchmarks, and field validation.
-- Explicit discussion of data rights, privacy, licences, costs, deliverables, ownership, and reporting before any formal arrangement.
-- Recognition only with permission and in accordance with agreed terms.
+No confirmed customers, sponsors, grants, funding, manufacturing authorisation, certified products or field-validated performance are claimed here.
 
-## Accountability
+## Collaboration
 
-No confirmed sponsors, customers, grants, incorporated-company status, certified robots, or field-validated performance are claimed by this brief. Proposed milestones are not guaranteed deliverables. No investment returns, product availability, performance, or exclusivity are promised. No paid service, equipment purchase, subscription, or recurring commitment is initiated without explicit approval.
+PUI89 welcomes appropriately scoped technical review, domain expertise, open-source contributions, lawful data-rights guidance, research collaboration and potential in-kind support. Any proposed activity must define scope, evidence, ownership, costs, privacy, data rights and responsibilities before commitment. No purchase, paid subscription, recurring service or funding commitment is initiated by this brief.
 
-**Contact:** Email puinuanmanee@gmail.com with the subject **PUI89 AI Robotics — Partnership Enquiry**. Include which project interests you, the help or expertise you could offer, and any conditions we should understand.
+## Contact
 
-Related pages: [Support and Sponsorship](SUPPORT_AND_SPONSORSHIP.md) · [Support Milestones](SPONSOR_MILESTONES.md) · [Research Portfolio](RESEARCH_PORTFOLIO.md) · [Growth Roadmap](GROWTH_ROADMAP.md)
+Use the contact details published on the official PUI89 website. Any collaboration remains subject to explicit agreement and appropriate legal, safety and data-governance review.
+
+**Build Smart. Build Safe. Build Efficient. Build to Last.**
