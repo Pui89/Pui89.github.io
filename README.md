@@ -535,3 +535,11 @@ AI HOME's proposed standard design-and-validation target is **150 m² per robot 
 - Neither dimensions nor 150 m² area performance are validated physical results. Manufacturing release remains HOLD.
 
 See the [controlled AI HOME engineering baseline](https://github.com/Pui89/AI-Home-Safety-Robot/blob/docs/ai-home-150sqm-area-baseline/docs/AI_HOME_CONTROLLED_PRODUCT_DIMENSIONS_AND_AREA_CAPACITY_BASELINE_V1.0.md).
+
+
+## AI HOME floor-by-floor capacity planning
+
+- Planning target: 1 robot per 150 m² of accessible indoor area on each floor; calculate each floor independently using ceil(floor area ÷ 150 m²).
+- Examples: 1 floor × 100 m² → 1 robot; 2 floors × 100 m² each → 2 robots total (one per floor); 1 floor × 300 m² → 2 robots.
+- One robot is assigned to one floor only; large floors may need multiple units.
+- 150 m² is unvalidated planning target, not guaranteed coverage. Physical 50/100/150 m² trials are NOT RUN. Future sales copy must disclose this limitation.
