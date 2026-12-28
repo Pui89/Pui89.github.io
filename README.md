@@ -524,4 +524,4 @@ The proposed 12-topic research portfolio includes **N02 — Thermal-Model Residu
 AI HOME's proposed standard design-and-validation target is **150 m² per robot on one accessible indoor floor**. This is not a validated capability or customer guarantee. The planned validation matrix is 50, 100 and 150 m², with 150–200 m² as a stretch tier. Floor-plan access, closed doors, obstacles, sensor visibility, patrol schedule, battery reserve and charging downtime affect observed area. See the [English AI HOME page](home.html#area-coverage), [Thai AI HOME page](home-th.html#area-coverage), and [full engineering requirement](https://github.com/Pui89/AI-Home-Safety-Robot/blob/main/docs/AI_HOME_AREA_COVERAGE_REQUIREMENTS_V0.1.md).
 
 
-**Capacity rule: 1 floor / 1 robot (1 ชั้น / 1 เครื่อง).** The 150 m² target applies to one accessible indoor floor served by one robot only; it is not a multi-floor coverage claim.
+**Capacity rule: one robot is assigned to one floor only (1 robot / 1 floor assignment).** A floor larger than the 150 m² planning target may require multiple robots assigned to that same floor. A robot is never counted as serving multiple floors.
