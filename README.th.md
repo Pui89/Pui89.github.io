@@ -327,3 +327,6 @@ Shared AI Core เป็นโครงสร้างพื้นฐานร�
 ## AI HOME — เป้าหมายพื้นที่ใช้งานภายในอาคาร (29 ธันวาคม 2026)
 
 AI HOME มีเป้าหมายการออกแบบและวางแผนทดสอบเบื้องต้นที่ **150 ตารางเมตรต่อเครื่อง บนชั้นภายในอาคารที่เข้าถึงได้หนึ่งชั้น** ตัวเลขนี้ยังไม่ใช่สมรรถนะที่ผ่านการพิสูจน์หรือคำรับประกันลูกค้า แผนทดสอบคือ 50, 100 และ 150 ตารางเมตร ส่วน 150–200 ตารางเมตรเป็นเป้าหมายขยาย ทั้งนี้ขึ้นอยู่กับผังพื้นที่ ประตู สิ่งกีดขวาง มุมมองเซนเซอร์ ตารางลาดตระเวน แบตเตอรี่ และเวลาชาร์จ ดู [หน้า AI HOME ภาษาไทย](home-th.html#area-coverage) และ [ข้อกำหนดวิศวกรรมฉบับเต็ม](https://github.com/Pui89/AI-Home-Safety-Robot/blob/main/docs/AI_HOME_AREA_COVERAGE_REQUIREMENTS_V0.1.md)
+
+
+**Capacity rule: 1 floor / 1 robot (1 ชั้น / 1 เครื่อง).** The 150 m² target applies to one accessible indoor floor served by one robot only; it is not a multi-floor coverage claim.
