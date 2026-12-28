@@ -525,3 +525,13 @@ AI HOME's proposed standard design-and-validation target is **150 m² per robot 
 
 
 **Capacity rule: one robot is assigned to one floor only (1 robot / 1 floor assignment).** A floor larger than the 150 m² planning target may require multiple robots assigned to that same floor. A robot is never counted as serving multiple floors.
+
+## AI HOME — controlled size and floor capacity baseline
+
+- Nominal design target: **270 × 320 × 304 mm (W × D × H)**.
+- Complete mass target: **4–6 kg**, maximum design ceiling **10 kg**, payload TBD.
+- Rev X2 exported STL currently measures **270 × 320 × 262 mm**, 42 mm below target height; CAD closure remains open.
+- Area planning target: **150 m² per robot per accessible floor**. Each robot serves one floor only; one floor may need multiple robots.
+- Neither dimensions nor 150 m² area performance are validated physical results. Manufacturing release remains HOLD.
+
+See the [controlled AI HOME engineering baseline](https://github.com/Pui89/AI-Home-Safety-Robot/blob/docs/ai-home-150sqm-area-baseline/docs/AI_HOME_CONTROLLED_PRODUCT_DIMENSIONS_AND_AREA_CAPACITY_BASELINE_V1.0.md).
