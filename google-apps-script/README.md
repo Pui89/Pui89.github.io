@@ -1,23 +1,65 @@
 # PUI89 AI HOME Global Interest — Google Apps Script
 
 ## Purpose
-This Web App records expressions of interest only. It does not accept orders, pre-orders, reservations, or payments. The Google Sheet is created automatically on the first valid submission and remains private to the deploying Google account.
+This Web App records expressions of interest only. It does **not** accept orders, reservations, pre-orders, or payments. The spreadsheet is created automatically on the first valid submission and is private to the deploying Google account.
 
-## One-time deployment (Google account authorization required)
-1. Open https://script.google.com/ and create a standalone project named **PUI89 AI HOME Global Interest**.
-2. Replace the contents of `Code.gs` with the complete source in this folder.
-3. Save, then choose **Deploy → New deployment → Web app**.
-4. Set **Execute as: Me** and **Who has access: Anyone**.
-5. Deploy and complete Google's authorization prompts.
-6. Copy the Web app URL ending in `/exec` and provide it to GPT to connect the public HTML form.
+## Supported request contracts
 
-The spreadsheet is generated on first valid submission. Keep it private; do not publish its URL or ID.
+### Legacy HTML form (backward compatible)
+Send URL-encoded form fields:
+- `fullName` (required)
+- `email` (optional)
+- `country` (required)
+- `role` (optional)
+- `intendedUse` (optional)
+- `privacyConsent=yes` (required)
+- `companyWebsite` (honeypot; leave blank)
 
-## Data collected
-Name, optional email, country, optional role, optional intended use, and consent timestamp. Do not collect payment details, government IDs, health information, or other sensitive personal data.
+### JSON v2
+Send `Content-Type: application/json`:
+```json
+{
+  "fullName": "Example Name",
+  "email": "person@example.com",
+  "country": "Thailand",
+  "role": "Home user",
+  "intendedUse": "Indoor assistance",
+  "price": "Expected price range",
+  "concern": "Privacy and safety",
+  "note": "Optional comment",
+  "lang": "en",
+  "consent": "yes",
+  "website": ""
+}
+```
+The JSON contract also accepts `name` as an alias for `fullName`, and `privacyConsent` as an alias for `consent`. Email remains optional to preserve the original intake policy.
 
-## Important safeguards
-- This is not an order or pre-order system.
-- Before any future pre-order/payment activity, verify actual production cost and factory-confirmed capacity, and publish clear cancellation/refund terms.
-- Never accept more pre-orders than confirmed production capacity.
-- Public access allows anonymous submissions. The included honeypot and validation are basic anti-spam controls, not comprehensive abuse prevention.
+JSON responses use `{ "ok": true|false, "code": "..." }`. Form submissions receive a human-readable HTML response.
+
+## Sheet behavior
+- Script Property: `PUI89_AI_HOME_INTEREST_SHEET_ID`
+- Tab: `Interest`
+- Existing seven-column legacy sheets are extended to the new schema without deleting existing rows.
+- User-provided text is length-limited and escaped against spreadsheet formula injection.
+- A script lock serializes writes.
+- If a configured spreadsheet cannot be opened, the script fails safely instead of silently creating a second spreadsheet.
+
+## Deployment (manual; do not overwrite a live deployment without testing)
+1. Open the existing Apps Script project.
+2. Review and back up its current `Code.gs`.
+3. Replace `Code.gs` with the source in this folder.
+4. Save and run a controlled test in a separate test project/spreadsheet first.
+5. Deploy as **Web app**, **Execute as: Me**. Choose access deliberately; public anonymous intake requires **Anyone**.
+6. Verify both the legacy form request and JSON request, then update the website endpoint only after the tests pass.
+
+A new Apps Script deployment or permission grant requires the owner's action. This repository change does not modify or deploy the live Google Apps Script project.
+
+## Privacy and abuse limitations
+- Collect only information needed to understand product interest.
+- Publish a privacy notice covering purpose, retention, access, and deletion requests before public collection.
+- Restrict spreadsheet sharing to authorized operators; never publish its ID or URL.
+- Honeypot and validation are basic controls, not comprehensive bot/rate-limit protection. Do not represent them as such.
+- Do not submit real personal data during tests.
+
+## Commercial boundary
+This is an expression-of-interest intake only. It is not an order, pre-order, reservation, payment, or promise of availability/delivery. Any future paid ordering requires separate production, capacity, legal, privacy, payment, cancellation, and refund readiness gates.
