@@ -1,23 +1,39 @@
-# PUI89 AI HOME Global Interest — Google Apps Script
+# PUI89 AI HOME Global Interest — Google Apps Script v2
 
 ## Purpose
-This Web App records expressions of interest only. It does not accept orders, pre-orders, reservations, or payments. The Google Sheet is created automatically on the first valid submission and remains private to the deploying Google account.
+This Web App records expressions of interest only. It does not accept orders, reservations, pre-orders, or payments. It writes to the existing private Google Sheet configured in Code.gs.
 
-## One-time deployment (Google account authorization required)
-1. Open https://script.google.com/ and create a standalone project named **PUI89 AI HOME Global Interest**.
-2. Replace the contents of `Code.gs` with the complete source in this folder.
-3. Save, then choose **Deploy → New deployment → Web app**.
-4. Set **Execute as: Me** and **Who has access: Anyone**.
-5. Deploy and complete Google's authorization prompts.
-6. Copy the Web app URL ending in `/exec` and provide it to GPT to connect the public HTML form.
+## Expected request
+The HTML form must send a JSON request body with these exact fields:
+- country — required
+- price — required
+- concern — required
+- note — optional
+- email — required and validated
+- lang — required
+- consent — must equal yes
+- website — hidden honeypot; must remain empty
 
-The spreadsheet is generated on first valid submission. Keep it private; do not publish its URL or ID.
+Send JSON as text/plain;charset=utf-8 to avoid a browser CORS preflight. The frontend must display success only after receiving JSON with ok:true.
 
-## Data collected
-Name, optional email, country, optional role, optional intended use, and consent timestamp. Do not collect payment details, government IDs, health information, or other sensitive personal data.
+## Anti-spam and input safeguards
+- Hidden website honeypot rejects automated submissions that fill it.
+- Consent and email format are validated server-side.
+- Text inputs are sanitized and length-limited.
+- The same email cannot submit another accepted record within 10 minutes; the check uses recent accepted Sheet rows.
+- A global limit of 100 accepted submissions per UTC day is enforced.
+- LockService serializes duplicate/rate-limit checks and writes.
+- User-provided cell values are prefixed to prevent spreadsheet formula injection.
 
-## Important safeguards
-- This is not an order or pre-order system.
-- Before any future pre-order/payment activity, verify actual production cost and factory-confirmed capacity, and publish clear cancellation/refund terms.
-- Never accept more pre-orders than confirmed production capacity.
-- Public access allows anonymous submissions. The included honeypot and validation are basic anti-spam controls, not comprehensive abuse prevention.
+These controls reduce basic spam but do not provide bot-proof protection. A public Apps Script endpoint has no reliable client identity or IP-based rate limiting in doPost(e); attackers may rotate email addresses. This is not CAPTCHA or comprehensive abuse prevention.
+
+## Deploy / update
+For an existing deployment, use Deploy > Manage deployments > Edit (pencil) > New version > Deploy. Update the existing deployment rather than creating a new one so its /exec URL can remain unchanged. Confirm the URL after deployment.
+
+The deployment runs as the deploying Google account and is publicly accessible to anyone with the endpoint URL. Review Google's authorization prompt before granting access. Never share the Sheet URL or ID publicly.
+
+## Data handling
+The sheet contains email addresses and submitted interest answers. Keep it private and restrict access to the account owner. Publish an accurate retention period and a working contact route for access/deletion requests before collecting real submissions.
+
+## Product and payment status
+AI HOME is a concept under development. The form is an expression of interest only; no orders, reservations, pre-orders, or payments are accepted. Before any future pre-order/payment activity, verify actual production cost and factory-confirmed capacity, publish clear cancellation/refund terms, and never accept more pre-orders than confirmed capacity.
