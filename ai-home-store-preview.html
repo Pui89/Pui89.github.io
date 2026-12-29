@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="PUI89 AI HOME made-to-order store preview. Orders will be produced after confirmed payment.">
+<title>AI HOME Store Preview | PUI89</title>
+<style>
+:root{color-scheme:dark;--bg:#08111f;--panel:#101d2e;--line:#29415a;--muted:#a9bbcf;--cyan:#54d7e8;--white:#eef5ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+header,main,footer{max-width:1080px;margin:auto;padding:22px}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;letter-spacing:.12em}.lang button{background:transparent;color:var(--white);border:1px solid var(--line);padding:8px 12px;border-radius:8px;cursor:pointer}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;padding-top:48px;padding-bottom:36px}
+.visual{min-height:330px;border:1px solid var(--line);border-radius:22px;background:radial-gradient(ellipse at 50% 35%,#24445e,#101d2e 62%);display:grid;place-items:center;padding:24px}
+.robot{width:min(78%,280px);aspect-ratio:.9;border:3px solid #8ca8bc;border-radius:30% 30% 24% 24%;background:linear-gradient(145deg,#dce8ef,#8298a9 45%,#263b50);position:relative;box-shadow:0 28px 60px #0008}
+.robot:before{content:"";position:absolute;left:14%;right:14%;top:17%;height:24%;border-radius:18px;background:linear-gradient(90deg,#071827,#164b61);border:2px solid #63c7d8}
+.robot:after{content:"";position:absolute;left:20%;right:20%;bottom:13%;height:13%;border-radius:14px;background:#24384a;border:2px solid #9db4c6}
+.eyebrow{color:var(--cyan);text-transform:uppercase;letter-spacing:.15em;font-size:.8rem;font-weight:700}h1{font-size:clamp(2.4rem,5vw,4.4rem);line-height:1.03;margin:.4em 0}p{color:var(--muted)}.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;margin:18px 0}
+.tag{display:inline-block;border:1px solid #377587;color:var(--cyan);padding:4px 10px;border-radius:999px;font-size:.85rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.field{display:grid;gap:7px;margin:14px 0}label{font-weight:650}input,select{width:100%;padding:12px;border-radius:9px;border:1px solid var(--line);background:#091626;color:var(--white);font:inherit}
+button.primary{background:var(--cyan);color:#04131d;font-weight:800;border:0;padding:13px 18px;border-radius:10px;font:inherit;cursor:pointer}button.primary:disabled{opacity:.48;cursor:not-allowed}
+.notice{border-left:3px solid var(--cyan);padding:12px 14px;background:#0b2634;color:#c8e8ee;border-radius:0 10px 10px 0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{padding:15px;border:1px solid var(--line);border-radius:12px}.step b{display:block;color:var(--cyan);font-size:1.15rem}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+[hidden]{display:none!important}
+@media(max-width:760px){.hero,.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.visual{min-height:250px}}
+</style>
+</head>
+<body>
+<header><div class="brand">PUI89</div><div class="lang"><button type="button" id="enBtn" aria-pressed="true">EN</button> <button type="button" id="thBtn" aria-pressed="false">ไทย</button></div></header>
+<main>
+<section class="hero">
+<div>
+<div class="eyebrow" data-en="AWARENESS AT HOME. CONTROL IN YOUR HANDS." data-th="เข้าใจความปลอดภัยในบ้าน โดยให้คุณเป็นผู้ตัดสินใจ">AWARENESS AT HOME. CONTROL IN YOUR HANDS.</div>
+<h1>AI HOME</h1><span class="tag" data-en="Made to order" data-th="ผลิตตามคำสั่งซื้อ">Made to order</span>
+<p data-en="A home-awareness robot designed to help you understand what is happening at home while leaving decisions to you." data-th="หุ่นยนต์รับรู้สถานการณ์ภายในบ้าน ช่วยให้คุณเข้าใจสิ่งที่เกิดขึ้น โดยคุณยังเป็นผู้ตัดสินใจ">A home-awareness robot designed to help you understand what is happening at home while leaving decisions to you.</p>
+<div class="notice" data-en="Made-to-order model: production begins after an order is placed and payment is successfully confirmed. This preview does not accept orders or payments." data-th="รูปแบบผลิตตามคำสั่งซื้อ: เริ่มดำเนินการผลิตหลังจากลูกค้าสั่งซื้อและระบบยืนยันการชำระเงินสำเร็จ หน้าตัวอย่างนี้ยังไม่รับคำสั่งซื้อหรือชำระเงินจริง">Made-to-order model: production begins after an order is placed and payment is successfully confirmed. This preview does not accept orders or payments.</div>
+</div>
+<div class="visual" role="img" aria-label="Conceptual product silhouette of a compact home robot"><div class="robot"></div></div>
+</section>
+<section class="panel">
+<h2 data-en="Your order" data-th="รายละเอียดคำสั่งซื้อ">Your order</h2>
+<div class="grid">
+<div class="field"><label for="quantity" data-en="Quantity" data-th="จำนวน">Quantity</label><input id="quantity" type="number" min="1" max="1" value="1" readonly aria-describedby="qtyHelp"><small id="qtyHelp" data-en="Configuration and quantity will be enabled when production capacity is confirmed." data-th="จะเปิดให้เลือกแบบและจำนวนเมื่อยืนยันกำลังการผลิตแล้ว">Configuration and quantity will be enabled when production capacity is confirmed.</small></div>
+<div class="field"><label for="destination" data-en="Delivery country" data-th="ประเทศปลายทาง">Delivery country</label><select id="destination"><option value="" data-en="Select at checkout" data-th="เลือกในขั้นตอนสั่งซื้อ">Select at checkout</option></select></div>
+</div>
+<div class="field"><label data-en="Price" data-th="ราคา">Price</label><strong data-en="To be announced" data-th="จะแจ้งเมื่อกำหนดราคาและต้นทุนได้">To be announced</strong></div>
+<div class="field"><label data-en="Payment" data-th="การชำระเงิน">Payment</label><strong data-en="Not available in preview" data-th="ยังไม่เปิดรับชำระเงิน">Not available in preview</strong></div>
+<button class="primary" type="button" disabled data-en="Checkout unavailable — preview only" data-th="ยังไม่เปิดสั่งซื้อ — หน้าตัวอย่างเท่านั้น">Checkout unavailable — preview only</button>
+<p data-en="No personal information is collected or sent from this preview." data-th="หน้าตัวอย่างนี้ไม่มีการเก็บหรือส่งข้อมูลส่วนบุคคล">No personal information is collected or sent from this preview.</p>
+</section>
+<section class="panel">
+<h2 data-en="How made-to-order works" data-th="ขั้นตอนการผลิตตามคำสั่งซื้อ">How made-to-order works</h2>
+<div class="steps">
+<div class="step"><b>01</b><span data-en="Choose AI HOME" data-th="เลือกรุ่น AI HOME">Choose AI HOME</span></div>
+<div class="step"><b>02</b><span data-en="Place order and pay" data-th="สั่งซื้อและชำระเงิน">Place order and pay</span></div>
+<div class="step"><b>03</b><span data-en="PUI89 produces your order" data-th="PUI89 ผลิตตามคำสั่งซื้อ">PUI89 produces your order</span></div>
+<div class="step"><b>04</b><span data-en="Quality check and delivery" data-th="ตรวจสอบคุณภาพและจัดส่ง">Quality check and delivery</span></div>
+</div>
+</section>
+<section class="panel">
+<h2 data-en="Before live checkout" data-th="ก่อนเปิดระบบสั่งซื้อจริง">Before live checkout</h2>
+<p data-en="Live ordering requires a verified production cost and capacity, a supported payment provider, secure order storage, published cancellation and refund terms, and tested customer updates. No delivery date or production slot is promised by this preview." data-th="ก่อนเปิดรับคำสั่งซื้อจริง ต้องยืนยันต้นทุนและกำลังผลิต เลือกผู้ให้บริการชำระเงินที่รองรับ มีฐานข้อมูลคำสั่งซื้อที่ปลอดภัย ประกาศเงื่อนไขยกเลิกและคืนเงิน และทดสอบการแจ้งสถานะลูกค้า หน้าตัวอย่างนี้ไม่ได้รับประกันวันส่งมอบหรือคิวการผลิต">Live ordering requires a verified production cost and capacity, a supported payment provider, secure order storage, published cancellation and refund terms, and tested customer updates. No delivery date or production slot is promised by this preview.</p>
+</section>
+</main>
+<footer>© PUI89 · <span data-en="Global store preview · Not accepting orders or payments" data-th="ตัวอย่างหน้าร้านทั่วโลก · ยังไม่รับคำสั่งซื้อหรือชำระเงิน">Global store preview · Not accepting orders or payments</span></footer>
+<script>
+(function(){
+const buttons={en:document.getElementById('enBtn'),th:document.getElementById('thBtn')};
+function setLang(lang){
+document.documentElement.lang=lang;
+document.querySelectorAll('[data-en]').forEach(el=>{const v=el.getAttribute('data-'+lang);if(v!==null)el.textContent=v;});
+buttons.en.setAttribute('aria-pressed',String(lang==='en'));
+buttons.th.setAttribute('aria-pressed',String(lang==='th'));
+}
+buttons.en.addEventListener('click',()=>setLang('en'));
+buttons.th.addEventListener('click',()=>setLang('th'));
+})();
+</script>
+</body></html>
