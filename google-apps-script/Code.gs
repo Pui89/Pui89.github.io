@@ -42,7 +42,7 @@ function doGet() {
 }
 
 function doPost(e) {
-  const isJson = !!(e && e.postData && /application\\/json/i.test(e.postData.type || ""));
+  const isJson = !!(e && e.postData && /application\/json/i.test(e.postData.type || ""));
   let p;
 
   try {
@@ -80,7 +80,7 @@ function doPost(e) {
     return response_(isJson, false, "required_fields_missing",
       "Please provide your country and privacy consent.");
   }
-  if (email && !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)) {
+  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return response_(isJson, false, "invalid_email", "Please check your email address.");
   }
 
@@ -177,14 +177,14 @@ function first_(obj, keys) {
 
 function clean_(value, maxLength) {
   return String(value === undefined || value === null ? "" : value)
-    .replace(/[\\u0000-\\u001F\\u007F]/g, " ")
+    .replace(/[\u0000-\u001F\u007F]/g, " ")
     .trim()
     .slice(0, maxLength);
 }
 
 function safeCell_(value) {
   const s = String(value === undefined || value === null ? "" : value);
-  return /^[\\s]*[=+@-]/.test(s) ? "'" + s : s;
+  return /^[\s]*[=+@-]/.test(s) ? "'" + s : s;
 }
 
 function response_(isJson, ok, code, message) {
