@@ -323,3 +323,24 @@ test("first valid submission creates the named private spreadsheet once and reus
   assert.deepEqual(parseJsonResponse(second), { ok: true, code: "received" });
   assert.equal(state.spreadsheetCreateCount, 1);
 });
+
+
+test("purchase intent is recorded separately and requires a contact email", () => {
+  const { context, state } = makeHarness();
+  const missingContact = context.doPost(jsonRequest({
+    country: "Thailand", purchaseIntent: "yes", consent: "yes", lang: "en"
+  }));
+  assert.equal(parseJsonResponse(missingContact).code, "contact_required");
+  assert.equal(state.rows.length, 0);
+
+  const result = context.doPost(jsonRequest({
+    fullName: "Interested Buyer", email: "buyer@example.com", country: "Thailand",
+    purchaseIntent: "yes", consent: "yes", lang: "en"
+  }));
+  assert.deepEqual(parseJsonResponse(result), { ok: true, code: "received" });
+  const headers = state.headers;
+  const row = state.rows[0];
+  assert.equal(row[headers.indexOf("Purchase intent")], "yes");
+  assert.equal(row[headers.indexOf("Record type")], "Purchase intent — notify when available");
+  assert.match(parseJsonResponse(result).code, /received/);
+});
