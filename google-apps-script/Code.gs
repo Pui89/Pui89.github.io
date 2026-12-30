@@ -3,12 +3,13 @@
  * Expressions of interest only. No orders, reservations, pre-orders, or payments.
  *
  * Backward-compatible form fields:
- * fullName, email (optional), country, role, intendedUse,
- * privacyConsent=yes, companyWebsite (honeypot)
+ * fullName (optional for the privacy-minimised survey), email (optional),
+ * country, role, intendedUse, privacyConsent=yes, companyWebsite (honeypot)
  *
  * JSON v2 fields:
  * name/fullName, email (optional), country, role, intendedUse,
- * price, concern, note, lang, consent/privacyConsent=yes, website/companyWebsite
+ * price/priceRange, concern/primaryConcern, note,
+ * lang/language, consent/privacyConsent=yes, website/companyWebsite
  */
 
 const CONFIG = {
@@ -41,19 +42,15 @@ function doGet() {
 }
 
 function doPost(e) {
-  const isJson = !!(e && e.postData && /application\/json/i.test(e.postData.type || ""));
+  const isJson = !!(e && e.postData && /application\\/json/i.test(e.postData.type || ""));
   let p;
 
   try {
     if (isJson) {
       const raw = String(e.postData.contents || "");
-      if (raw.length > CONFIG.maxPayloadChars) {
-        return json_(false, "payload_too_large");
-      }
+      if (raw.length > CONFIG.maxPayloadChars) return json_(false, "payload_too_large");
       p = JSON.parse(raw);
-      if (!p || typeof p !== "object" || Array.isArray(p)) {
-        return json_(false, "invalid_payload");
-      }
+      if (!p || typeof p !== "object" || Array.isArray(p)) return json_(false, "invalid_payload");
     } else {
       p = e && e.parameter ? e.parameter : {};
     }
@@ -64,7 +61,6 @@ function doPost(e) {
 
   const honeypot = first_(p, ["companyWebsite", "website"]);
   if (String(honeypot || "").trim()) {
-    // Return a generic success to avoid revealing the honeypot.
     return isJson ? json_(true, "received") : page_("Submission received", "Thank you.");
   }
 
@@ -73,18 +69,18 @@ function doPost(e) {
   const country = clean_(p.country, 100);
   const role = clean_(p.role, 100);
   const intendedUse = clean_(first_(p, ["intendedUse", "use"]), 500);
-  const price = clean_(p.price, 120);
-  const concern = clean_(p.concern, 500);
+  const price = clean_(first_(p, ["price", "priceRange"]), 120);
+  const concern = clean_(first_(p, ["concern", "primaryConcern"]), 500);
   const note = clean_(p.note, 1000);
-  const lang = clean_(p.lang || p.language, 10).toLowerCase();
+  const lang = clean_(first_(p, ["lang", "language"]), 10).toLowerCase();
   const consent = String(first_(p, ["privacyConsent", "consent"]) || "");
 
-  if (!name || !country || consent !== "yes") {
+  // Name and email are optional in the privacy-minimised global interest survey.
+  if (!country || consent !== "yes") {
     return response_(isJson, false, "required_fields_missing",
-      "Please provide your name, country, and privacy consent.");
+      "Please provide your country and privacy consent.");
   }
-
-  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+  if (email && !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)) {
     return response_(isJson, false, "invalid_email", "Please check your email address.");
   }
 
@@ -116,7 +112,6 @@ function doPost(e) {
       if (column) values[column - 1] = record[header];
     });
     sheet.appendRow(values);
-
     return response_(isJson, true, "received",
       "Your expression of interest has been received. This is not an order or pre-order. No payment has been taken.");
   } catch (err) {
@@ -132,37 +127,29 @@ function getSheet_() {
   const props = PropertiesService.getScriptProperties();
   let id = props.getProperty(CONFIG.sheetProperty);
   let ss = null;
-
   if (id) {
     try {
       ss = SpreadsheetApp.openById(id);
     } catch (err) {
-      // Do not silently create a replacement if a configured sheet is inaccessible.
       throw new Error("Configured interest spreadsheet is inaccessible. Check its ID and permissions.");
     }
   } else {
     ss = SpreadsheetApp.create(CONFIG.spreadsheetName);
     props.setProperty(CONFIG.sheetProperty, ss.getId());
   }
-
   let sh = ss.getSheetByName(CONFIG.sheetName);
   if (!sh) sh = ss.insertSheet(CONFIG.sheetName);
   ensureHeaders_(sh);
   return sh;
 }
 
-/**
- * Preserve legacy columns in place. In particular, the original seventh
- * column is "Record type"; never relabel it as a new field or shift old data.
- * New fields are appended and future rows are written by header name.
- */
+/** Preserve legacy columns in place and append missing fields only. */
 function ensureHeaders_(sheet) {
   if (sheet.getLastRow() === 0) {
     sheet.getRange(1, 1, 1, HEADERS.length).setValues([HEADERS]);
     sheet.setFrozenRows(1);
     sheet.getRange(1, 1, 1, HEADERS.length).setFontWeight("bold");
   }
-
   const lastColumn = Math.max(sheet.getLastColumn(), 1);
   const existing = sheet.getRange(1, 1, 1, lastColumn).getValues()[0]
     .map(value => String(value || "").trim());
@@ -170,14 +157,11 @@ function ensureHeaders_(sheet) {
   existing.forEach((header, index) => {
     if (header && !seen[header]) seen[header] = index + 1;
   });
-
   const missing = HEADERS.filter(header => !seen[header]);
   if (missing.length) {
     const firstNewColumn = sheet.getLastColumn() + 1;
     sheet.getRange(1, firstNewColumn, 1, missing.length).setValues([missing]);
-    missing.forEach((header, index) => {
-      seen[header] = firstNewColumn + index;
-    });
+    missing.forEach((header, index) => { seen[header] = firstNewColumn + index; });
     sheet.getRange(1, 1, 1, sheet.getLastColumn()).setFontWeight("bold");
   }
   return seen;
@@ -186,24 +170,21 @@ function ensureHeaders_(sheet) {
 function first_(obj, keys) {
   for (let i = 0; i < keys.length; i++) {
     const value = obj[keys[i]];
-    if (value !== undefined && value !== null && String(value).trim() !== "") {
-      return value;
-    }
+    if (value !== undefined && value !== null && String(value).trim() !== "") return value;
   }
   return "";
 }
 
 function clean_(value, maxLength) {
   return String(value === undefined || value === null ? "" : value)
-    .replace(/[\u0000-\u001F\u007F]/g, " ")
+    .replace(/[\\u0000-\\u001F\\u007F]/g, " ")
     .trim()
     .slice(0, maxLength);
 }
 
 function safeCell_(value) {
   const s = String(value === undefined || value === null ? "" : value);
-  // Prevent user-controlled text from being interpreted as a spreadsheet formula.
-  return /^[\s]*[=+@-]/.test(s) ? "'" + s : s;
+  return /^[\\s]*[=+@-]/.test(s) ? "'" + s : s;
 }
 
 function response_(isJson, ok, code, message) {
