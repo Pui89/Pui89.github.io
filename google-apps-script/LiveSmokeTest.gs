@@ -120,7 +120,7 @@ function runPui89LiveSmokeTest() {
       "Legacy URL-encoded form did not return the expected success page.");
 
     matchingRows = smokeFindRows_(sheet, noteColumn, marker);
-    smokeAssert_(matchingRows.length === 4, "Expected four marker-tagged persisted rows (two JSON, EN/TH forms and legacy form); found " + matchingRows.length + ".");
+    smokeAssert_(matchingRows.length === 5, "Expected five marker-tagged persisted rows (two JSON, EN/TH forms and legacy form); found " + matchingRows.length + ".");
     rowsToDelete = matchingRows;
 
     const headerMap = {};
@@ -152,7 +152,7 @@ function runPui89LiveSmokeTest() {
         "Spreadsheet reuse across two submissions",
         "No public or anyone-with-link sharing"
       ],
-      syntheticRowsVerified: 4,
+      syntheticRowsVerified: 5,
       spreadsheetSharingAccess: String(sharing),
       cleanup: "Test rows removed and disposable spreadsheet trashed in finally."
     };
