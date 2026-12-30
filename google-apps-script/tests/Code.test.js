@@ -344,3 +344,42 @@ test("purchase intent is recorded separately and requires a contact email", () =
   assert.equal(row[headers.indexOf("Record type")], "Purchase intent — notify when available");
   assert.match(parseJsonResponse(result).code, /received/);
 });
+
+
+test("all six worldwide customer segments and three interest types are accepted", () => {
+  const cases = [
+    ["homeowner_family", "buy_when_available", "no", "no"],
+    ["housekeeper_home_caretaker", "buy_when_available", "no", "no"],
+    ["office_company", "organization_information", "yes", "no"],
+    ["condominium_juristic_person", "organization_information", "yes", "no"],
+    ["building_management_company", "organization_information", "yes", "no"],
+    ["distributor_agent", "distributor_opportunity", "yes", "yes"]
+  ];
+  for (const [customerType, interestType, organizationRequest, distributorInterest] of cases) {
+    const { context, state } = makeHarness();
+    const result = context.doPost(jsonRequest({ country: "JP", customerType, interestedQuantity: "12", interestType, organizationName: "Example Org", organizationRequest, distributorInterest, consent: "yes" }));
+    assert.deepEqual(parseJsonResponse(result), { ok: true, code: "received" });
+    const h = state.headers, row = state.rows[0];
+    assert.equal(row[h.indexOf("Customer type")], customerType);
+    assert.equal(row[h.indexOf("Interested quantity")], 12);
+    assert.equal(row[h.indexOf("Interest type")], interestType);
+    assert.equal(row[h.indexOf("Organization request")], organizationRequest);
+    assert.equal(row[h.indexOf("Distributor interest")], distributorInterest);
+  }
+});
+
+test("invalid segment, interest type, quantity and distributor mismatch are rejected", () => {
+  const cases = [
+    { customerType: "unknown" },
+    { customerType: "homeowner_family", interestedQuantity: "1.5" },
+    { customerType: "homeowner_family", interestedQuantity: "0" },
+    { interestType: "unknown" },
+    { customerType: "homeowner_family", distributorInterest: "yes" }
+  ];
+  for (const fields of cases) {
+    const { context, state } = makeHarness();
+    const result = context.doPost(jsonRequest({ country: "US", consent: "yes", ...fields }));
+    assert.equal(parseJsonResponse(result).ok, false);
+    assert.equal(state.rows.length, 0);
+  }
+});
