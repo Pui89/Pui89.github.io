@@ -1,7 +1,7 @@
 # PUI89 AI HOME Global Interest — Google Apps Script
 
 ## Purpose
-This Web App records expressions of interest only. It does **not** accept orders, reservations, pre-orders, or payments. The spreadsheet is created automatically on the first valid submission and is private to the deploying Google account.
+This Web App records expressions of interest only. It does **not** accept orders, reservations, pre-orders, or payments. The spreadsheet is created automatically on the first valid submission and is private to the deploying Google account. The system is a lightweight lead register, not a full sales platform.
 
 ## Supported request contracts
 
@@ -40,7 +40,11 @@ JSON responses use `{ "ok": true|false, "code": "..." }`. Form submissions recei
 - Script Property: `PUI89_AI_HOME_INTEREST_SHEET_ID`
 - Tab: `Interest`
 - Existing seven-column legacy sheets keep every original column in its original position. The legacy seventh `Record type` column is never relabeled as `Price interest`; new fields are appended to the right, and new submissions are written by header name. Existing rows are not rewritten or deleted.
-- User-provided text is length-limited and escaped against spreadsheet formula injection. The JSON request body is capped at 20,000 characters.
+- User-provided text is length-limited and escaped against spreadsheet formula injection. JSON request bodies are capped at 12,000 characters; form fields are individually length-limited.
+- Every accepted lead receives a generated Lead ID, consent timestamp and privacy-notice version so the owner can trace which notice was accepted.
+- Referrer and landing-page values are limited to HTTP(S) URLs and query strings/fragments are removed to avoid storing URL tokens or personal query parameters.
+- Unknown acquisition attribution remains blank; the backend does not infer a source.
+- Customer payloads cannot set internal status, assigned owner, follow-up date, contact history or sales outcome.
 - A script lock serializes writes.
 - If a configured spreadsheet cannot be opened, the script fails safely instead of silently creating a second spreadsheet.
 
@@ -146,3 +150,36 @@ The following columns are reserved for PUI89 operators and are deliberately not 
 Minimum daily routine: review NEW records, assign an owner, set a follow-up date only when needed, record the contact date, and update the status. Keep the sheet private and restrict access to the smallest authorised operator group. Do not place payment-card, identity-document or other unnecessary sensitive data in notes.
 
 This is a lightweight lead tracker, not a full CRM, automated email system, order-management system, payment gateway, accounting system or warranty platform. The `READY_FOR_QUOTE` status is a preparation marker only; quotations, orders, payments, receipts, product registration, warranty and repair remain inactive until separately implemented and verified.
+
+
+## Founder-first operating rules (free-first)
+
+Keep one private spreadsheet and one operator (the founder) until lead volume proves a team is needed. No paid CRM, paid automation, or extra database is required for this stage. Google Apps Script and Google Sheets remain subject to Google's account quotas, access policies and service availability; this is not an unlimited or guaranteed-uptime service.
+
+### 10-minute daily routine
+1. Open the private `Interest` tab; filter `Lead status` to `NEW`.
+2. Review country, customer type, use case and interested quantity.
+3. Change status to `REVIEW` or `FOLLOW_UP`; set a follow-up date only when action is needed.
+4. Contact the customer directly using the consented contact channel; never send bulk marketing from this sheet.
+5. Record the last contact date and a short, non-sensitive outcome; do not store payment details, identity documents, access codes or sensitive personal notes.
+6. Leave enquiries at `WAITING_PRODUCT` until product availability is genuinely approved. `READY_FOR_QUOTE` is not permission to quote before price/commercial readiness.
+
+### Preventive controls
+- Use a dedicated founder-controlled Google account with 2-Step Verification and current recovery options. Do not share its password or Apps Script owner access.
+- Keep the spreadsheet restricted to the owner; never enable "Anyone with the link", publish it, or place its ID/URL, customer rows, credentials or Script Properties in GitHub.
+- Keep public website source separate from private customer data. Use synthetic-only test records.
+- Review Google Account security activity and spreadsheet sharing monthly. Remove access promptly when a collaborator no longer needs it.
+- Keep the website form closed until the exact production `/exec` endpoint, live write, private sharing, privacy notice and EN/TH journey have been verified.
+- The honeypot, validation and payload-size limit are basic controls, not a full bot defence. Monitor unusual submissions; do not claim IP-based rate limiting or CAPTCHA protection exists.
+- If the sheet is inaccessible, stop and investigate permissions/ID; do not create a replacement sheet or copy records into another place.
+- If a suspected disclosure, unauthorised edit, wrong customer message or data loss occurs: pause intake, restrict sharing, preserve the audit evidence, assess affected records, correct credentials/access, and follow the published incident and notification process for the applicable jurisdiction.
+- Maintain a simple manual recovery copy in the owner's private Drive at a controlled interval (for example monthly) and test that it can be opened. Keep it access-restricted and delete expired copies according to the approved retention policy.
+
+### Privacy lifecycle decisions required before public launch
+- Publish a plain-language privacy notice in English and Thai with the actual responsible party/contact, purposes, contact channel, retention period, processors/transfers, rights and deletion-request route.
+- Decide and document a retention period before launch. A possible starting proposal is to review/delete inactive leads after 12 months, subject to applicable Thai PDPA and each target market's laws; this is not a legal compliance certification.
+- Provide a manual way for the founder to find a lead by Lead ID/email, correct it, and action a deletion request. Do not promise automated deletion until implemented and tested.
+- Consent timestamp and privacy notice version are recorded per lead. Changing the notice requires a version update and review of the form wording.
+
+### Known limits — deliberately not hidden
+No automatic founder alerts, duplicate-person matching, scheduled follow-up reminders, export automation, automated deletion, CAPTCHA, IP rate limiting, order checkout, quote generation, payment, tax receipt, shipping, warranty or repair workflow is included. These are separate features and must be added only when they reduce a real operational burden and can be tested without creating paid dependencies.
