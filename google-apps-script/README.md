@@ -101,3 +101,29 @@ This is an expression-of-interest intake only. It is not an order, pre-order, re
 - Purchase-intent submissions require a valid email address for future availability notification. Other interest submissions retain the privacy-minimised optional-email policy.
 - This classification is not a sale, order, reservation, pre-order, price commitment, delivery promise, or payment authorization.
 - The EN/TH website CTA is visible, but its registration path remains explicitly inactive until the owner-run live Apps Script / Google Sheets checks pass and the production endpoint is configured. Do not claim that button clicks are being stored before that gate passes.
+
+## Worldwide commercial-interest data model (v1)
+
+Six customer segments: homeowner_family, housekeeper_home_caretaker, office_company, condominium_juristic_person, building_management_company, distributor_agent.
+
+Interest types: buy_when_available, organization_information, distributor_opportunity.
+
+Optional fields: interestedQuantity (whole number 1–100000), organizationName, organizationRequest=yes, distributorInterest=yes. Country is not hard-coded to Thailand; use ISO 3166-1 alpha-2 country codes in the UI where practical while preserving compatibility with legacy submissions.
+
+The server validates segment and interest values. Distributor interest is rejected unless customer type is distributor_agent. These fields record interest only and do not create a quote, order, allocation, partner appointment or commercial commitment.
+
+## Commercial readiness gates
+
+1. Demand evidence: qualify country, segment, deployment context, quantity bands, buyer/decision-maker and willingness-to-pay evidence; deduplicate leads.
+2. Product evidence: close controlled CAD, exact BOM/MPNs, verified country of origin, safety analysis, prototype, reliability and maintainability tests.
+3. Unit economics: calculate landed COGS, fabrication, assembly, QA, packaging, freight, duties, taxes, warranty, returns, support and channel margin before setting price.
+4. Market access: map product safety, radio, battery, EMC, electrical, privacy, consumer, import/export and labelling obligations for each country; obtain competent review and required conformity assessment.
+5. Operations: define supplier qualification, serial traceability, quality inspection, spares, repair, manuals, customer support, incident response and recall process.
+6. Pilot: start only after product, compliance, supply and support gates pass; define cohort, service levels, warranty and returns.
+7. Scale: expand country by country only when local compliance, import route, service, spares and customer outcomes are measurable.
+
+Monthly metrics: qualified opt-in leads by country/segment; decision-maker share; organization and distributor enquiries; quantity distribution (not forecast sales); discovery-to-qualified conversion; willingness-to-pay evidence; BOM/COO verification; prototype test closure; landed cost and gross margin; pilot uptime, defects and repair turnaround.
+
+Before public collection, publish a privacy notice covering controller identity/contact, purpose, legal basis, retention, processors/transfers, rights and deletion route for applicable jurisdictions. Collect only necessary data; keep organization name optional. Add rate limiting, abuse monitoring and a deletion workflow. The honeypot is only a basic spam control.
+
+Release status: repository schema and tests only. Live Apps Script deployment, production /exec, real spreadsheet writes, privacy/legal review and public activation remain unverified and blocked pending owner-authorized checks.
