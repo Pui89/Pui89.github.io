@@ -44,6 +44,16 @@ JSON responses use `{ "ok": true|false, "code": "..." }`. Form submissions recei
 - A script lock serializes writes.
 - If a configured spreadsheet cannot be opened, the script fails safely instead of silently creating a second spreadsheet.
 
+## Local automated regression tests
+
+The dependency-free Node.js test harness uses only built-in modules and mocked Apps Script services. From the repository root, run:
+
+```sh
+node --test google-apps-script/tests/Code.test.js
+```
+
+The suite covers legacy form intake, JSON v2, alias fallback, required-field and email validation, malformed/oversized JSON, honeypot behavior, formula injection, legacy-sheet migration, lock contention, and inaccessible spreadsheet handling. These tests do not connect to Google or write to a real spreadsheet; a separate Apps Script runtime smoke test is still required.
+
 ## Required regression checks before deployment
 - Start with a blank spreadsheet: first valid submission creates the expected headers and one row.
 - Start with a legacy seven-column sheet (`Submitted at`, `Name`, `Email (optional)`, `Country`, `Role`, `Intended use`, `Record type`) containing old rows: migration appends new headers to the right, preserves all old values, and writes `Expression of interest only` under the `Record type` header.
