@@ -142,6 +142,13 @@ function doPost(e) {
   }
 
   try {
+    // Best-effort abuse friction: one accepted submission per normalised email per 60 seconds.
+    // Email is hashed before it is used as a CacheService key; no raw email is stored in the cache.
+    // This is NOT IP-based throttling and does not stop distributed or email-rotation abuse.
+    if (email && !claimEmailCooldown_(email)) {
+      return response_(isJson, false, "rate_limited",
+        "Please wait before submitting another request with this email address.");
+    }
     const sheet = getSheet_();
     const headers = ensureHeaders_(sheet);
     const values = new Array(sheet.getLastColumn()).fill("");
@@ -198,6 +205,26 @@ function doPost(e) {
   } finally {
     lock.releaseLock();
   }
+}
+
+/**
+ * Claim a short email-based cooldown while the script lock is held.
+ * Stores only a SHA-256 digest in Script Cache; never stores the email itself.
+ * Cache failure is allowed to fail closed through doPost's existing error handler.
+ */
+function claimEmailCooldown_(email) {
+  const digest = Utilities.computeDigest(
+    Utilities.DigestAlgorithm.SHA_256,
+    String(email).trim().toLowerCase(),
+    Utilities.Charset.UTF_8
+  );
+  const key = "PUI89_EMAIL_COOLDOWN_" + digest
+    .map(byte => ("0" + (byte & 0xff).toString(16)).slice(-2))
+    .join("");
+  const cache = CacheService.getScriptCache();
+  if (cache.get(key)) return false;
+  cache.put(key, "1", 60);
+  return true;
 }
 
 function getSheet_() {
