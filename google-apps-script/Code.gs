@@ -58,9 +58,12 @@ const HEADERS = [
 ];
 
 function doGet() {
+  const isTestEnvironment = PropertiesService.getScriptProperties()
+    .getProperty("PUI89_TEST_ENVIRONMENT") === "YES";
+  const testMarker = isTestEnvironment ? " PUI89_TEST_ENVIRONMENT" : "";
   return page_(
     "PUI89 AI HOME Interest Endpoint",
-    "Endpoint online. Expressions of interest only. No orders, reservations, or payments."
+    "Endpoint online. Expressions of interest only. No orders, reservations, or payments." + testMarker
   );
 }
 
