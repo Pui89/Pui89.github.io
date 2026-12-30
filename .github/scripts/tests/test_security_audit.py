@@ -1,6 +1,9 @@
 """Regression tests for GitHub Actions reference parsing in the PUI89 security audit."""
+import sys
 import unittest
+from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from pui89_security_audit import workflow_action_refs
 
 
