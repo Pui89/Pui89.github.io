@@ -26,5 +26,9 @@ jobs:
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: "24"
+      - name: Parse Apps Script production and live-smoke sources
+        run: |
+          node --check --input-type=commonjs < google-apps-script/Code.gs
+          node --check --input-type=commonjs < google-apps-script/LiveSmokeTest.gs
       - name: Run Apps Script mock regression suite
         run: node --test google-apps-script/tests/Code.test.js
