@@ -39,10 +39,18 @@ JSON responses use `{ "ok": true|false, "code": "..." }`. Form submissions recei
 ## Sheet behavior
 - Script Property: `PUI89_AI_HOME_INTEREST_SHEET_ID`
 - Tab: `Interest`
-- Existing seven-column legacy sheets are extended to the new schema without deleting existing rows.
-- User-provided text is length-limited and escaped against spreadsheet formula injection.
+- Existing seven-column legacy sheets keep every original column in its original position. The legacy seventh `Record type` column is never relabeled as `Price interest`; new fields are appended to the right, and new submissions are written by header name. Existing rows are not rewritten or deleted.
+- User-provided text is length-limited and escaped against spreadsheet formula injection. The JSON request body is capped at 20,000 characters.
 - A script lock serializes writes.
 - If a configured spreadsheet cannot be opened, the script fails safely instead of silently creating a second spreadsheet.
+
+## Required regression checks before deployment
+- Start with a blank spreadsheet: first valid submission creates the expected headers and one row.
+- Start with a legacy seven-column sheet (`Submitted at`, `Name`, `Email (optional)`, `Country`, `Role`, `Intended use`, `Record type`) containing old rows: migration appends new headers to the right, preserves all old values, and writes `Expression of interest only` under the `Record type` header.
+- Submit both legacy URL-encoded and JSON v2 payloads; verify optional email and all additional fields.
+- Submit missing consent, invalid email, malformed JSON, oversized JSON, and a filled honeypot; verify no unintended row is written.
+- Submit formula-like values beginning with `=`, `+`, `-`, or `@`; verify they are stored as text, not formulas.
+- Verify an inaccessible configured spreadsheet fails safely and does not create a replacement.
 
 ## Deployment (manual; do not overwrite a live deployment without testing)
 1. Open the existing Apps Script project.
