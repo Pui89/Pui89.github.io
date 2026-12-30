@@ -32,6 +32,15 @@ def tracked_files() -> list[str]:
     result = subprocess.run(["git", "ls-files", "-z"], check=True, stdout=subprocess.PIPE)
     return [p.decode("utf-8", "replace") for p in result.stdout.split(b"\0") if p]
 
+def workflow_action_refs(content: str) -> list[tuple[int, str]]:
+    """Return action references from both YAML 'uses:' and '- uses:' step forms."""
+    refs: list[tuple[int, str]] = []
+    for line_no, line in enumerate(content.splitlines(), 1):
+        match = re.search(r"^\s*(?:-\s*)?uses:\s*([^\s#]+)", line)
+        if match:
+            refs.append((line_no, match.group(1)))
+    return refs
+
 def main() -> int:
     files = tracked_files()
     findings: list[str] = []
@@ -80,9 +89,8 @@ def main() -> int:
             warnings.append(f"Workflow grants write-all permissions: {wf}")
         if not re.search(r"(?m)^\s*permissions\s*:", content):
             warnings.append(f"Workflow has no explicit permissions block: {wf}")
-        for line_no, line in enumerate(content.splitlines(), 1):
-            match = re.search(r"^\s*uses:\s*([^\s#]+)", line)
-            if match and not re.search(r"@[0-9a-fA-F]{40}$", match.group(1)):
+        for line_no, action_ref in workflow_action_refs(content):
+            if not re.search(r"@[0-9a-fA-F]{40}$", action_ref):
                 warnings.append(f"Action is not pinned to a full commit SHA: {wf}:{line_no}")
 
     summary = [
