@@ -1,0 +1,260 @@
+/**
+ * Dependency-free regression tests for PUI89 AI HOME Global Interest Apps Script.
+ * Run from repository root: node --test google-apps-script/tests/Code.test.js
+ */
+"use strict";
+
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const vm = require("node:vm");
+const path = require("node:path");
+
+const source = fs.readFileSync(
+  path.join(__dirname, "..", "Code.gs"),
+  "utf8"
+);
+
+function makeHarness(options = {}) {
+  const state = {
+    rows: options.rows ? options.rows.map(row => row.slice()) : [],
+    headers: options.headers ? options.headers.slice() : [],
+    sheetCreated: false,
+    appended: [],
+    properties: options.sheetId ? { PUI89_AI_HOME_INTEREST_SHEET_ID: options.sheetId } : {},
+    lockAcquired: options.lockAcquired !== false,
+    spreadsheetCreated: false,
+    openAttempted: false
+  };
+
+  const sheet = {
+    getLastRow() { return state.rows.length; },
+    getLastColumn() {
+      return Math.max(state.headers.length, ...state.rows.map(r => r.length), 0);
+    },
+    getRange(row, col, numRows, numCols) {
+      return {
+        getValues() {
+          if (row === 1 && col === 1) return [state.headers.slice(0, numCols).concat(
+            Array(Math.max(0, numCols - state.headers.length)).fill("")
+          )];
+          return Array.from({ length: numRows }, (_, ri) =>
+            Array.from({ length: numCols }, (_, ci) =>
+              (state.rows[row - 1 + ri] || [])[col - 1 + ci] ?? ""
+            )
+          );
+        },
+        setValues(values) {
+          if (row === 1 && col === 1) state.headers = values[0].slice();
+          else if (row === 1) {
+            values[0].forEach((v, i) => { state.headers[col - 1 + i] = v; });
+          }
+          values.forEach((vals, ri) => {
+            const target = row - 1 + ri;
+            while (state.rows.length <= target) state.rows.push([]);
+            vals.forEach((v, ci) => { state.rows[target][col - 1 + ci] = v; });
+          });
+        },
+        setFontWeight() {}
+      };
+    },
+    setFrozenRows() {},
+    appendRow(row) {
+      state.rows.push(row.slice());
+      state.appended.push(row.slice());
+    }
+  };
+
+  const spreadsheet = {
+    getSheetByName() { return sheet; },
+    insertSheet() { state.sheetCreated = true; return sheet; },
+    getId() { return "test-sheet-id"; }
+  };
+
+  const context = {
+    console: { error() {} },
+    LockService: {
+      getScriptLock() {
+        return {
+          tryLock() { return state.lockAcquired; },
+          releaseLock() {}
+        };
+      }
+    },
+    PropertiesService: {
+      getScriptProperties() {
+        return {
+          getProperty(key) { return state.properties[key] || null; },
+          setProperty(key, value) { state.properties[key] = value; }
+        };
+      }
+    },
+    SpreadsheetApp: {
+      create() {
+        state.spreadsheetCreated = true;
+        return spreadsheet;
+      },
+      openById() {
+        state.openAttempted = true;
+        if (options.openFails) throw new Error("permission denied");
+        return spreadsheet;
+      }
+    },
+    ContentService: {
+      MimeType: { JSON: "application/json" },
+      createTextOutput(text) {
+        return {
+          text,
+          mimeType: "application/json",
+          setMimeType(type) { this.mimeType = type; return this; }
+        };
+      }
+    },
+    HtmlService: {
+      createHtmlOutput(html) {
+        return { html, setTitle(title) { this.title = title; return this; } };
+      }
+    },
+    Date
+  };
+
+  vm.runInNewContext(source, context, { filename: "Code.gs" });
+  return { context, state };
+}
+
+function jsonRequest(payload, type = "application/json") {
+  return { postData: { type, contents: typeof payload === "string" ? payload : JSON.stringify(payload) } };
+}
+
+function formRequest(parameter) {
+  return { parameter };
+}
+
+function parseJsonResponse(result) {
+  return JSON.parse(result.text);
+}
+
+test("legacy URL-encoded contract records an interest row", () => {
+  const { context, state } = makeHarness();
+  const result = context.doPost(formRequest({
+    fullName: "Ada Example", country: "Thailand", email: "",
+    role: "Home user", intendedUse: "Indoor assistance", privacyConsent: "yes"
+  }));
+  assert.match(result.html, /interest was recorded/i);
+  assert.equal(state.rows.length, 1);
+  assert.equal(state.rows[0][1], "Ada Example");
+  assert.equal(state.rows[0][2], "");
+});
+
+test("JSON v2 records all extended fields", () => {
+  const { context, state } = makeHarness();
+  const result = context.doPost(jsonRequest({
+    fullName: "Test User", country: "Thailand", role: "Home user",
+    intendedUse: "Indoor", price: "USD 500", concern: "Privacy",
+    note: "Please update me", lang: "en", consent: "yes"
+  }));
+  assert.deepEqual(parseJsonResponse(result), { ok: true, code: "received" });
+  const headers = state.headers;
+  const row = state.rows[0];
+  assert.equal(row[headers.indexOf("Price interest")], "USD 500");
+  assert.equal(row[headers.indexOf("Concern")], "Privacy");
+  assert.equal(row[headers.indexOf("Additional note")], "Please update me");
+  assert.equal(row[headers.indexOf("Language")], "en");
+});
+
+test("JSON aliases fall through when the first alias is blank", () => {
+  const { context, state } = makeHarness();
+  context.doPost(jsonRequest({
+    fullName: " ", name: "Alias Name", country: "Thailand",
+    privacyConsent: "", consent: "yes"
+  }));
+  assert.equal(state.rows[0][1], "Alias Name");
+});
+
+test("missing consent or required fields is rejected without writing", () => {
+  const { context, state } = makeHarness();
+  const result = context.doPost(jsonRequest({ fullName: "Ada", country: "Thailand" }));
+  assert.equal(parseJsonResponse(result).code, "required_fields_missing");
+  assert.equal(state.rows.length, 0);
+});
+
+test("malformed JSON is rejected", () => {
+  const { context, state } = makeHarness();
+  const result = context.doPost(jsonRequest("{broken"));
+  assert.equal(parseJsonResponse(result).code, "invalid_json");
+  assert.equal(state.rows.length, 0);
+});
+
+test("oversized JSON is rejected before parsing or writing", () => {
+  const { context, state } = makeHarness();
+  const result = context.doPost(jsonRequest("x".repeat(20001)));
+  assert.equal(parseJsonResponse(result).code, "payload_too_large");
+  assert.equal(state.rows.length, 0);
+});
+
+test("filled honeypot returns generic success and writes nothing", () => {
+  const { context, state } = makeHarness();
+  const result = context.doPost(jsonRequest({
+    fullName: "Bot", country: "Thailand", consent: "yes", website: "https://spam.invalid"
+  }));
+  assert.deepEqual(parseJsonResponse(result), { ok: true, code: "received" });
+  assert.equal(state.rows.length, 0);
+});
+
+test("formula-like user input is stored as text", () => {
+  const { context, state } = makeHarness();
+  context.doPost(jsonRequest({
+    fullName: "=IMPORTXML(1)", country: "Thailand", consent: "yes",
+    note: "  +SUM(1,2)"
+  }));
+  const headers = state.headers;
+  const row = state.rows[0];
+  assert.equal(row[headers.indexOf("Name")], "'=IMPORTXML(1)");
+  assert.equal(row[headers.indexOf("Additional note")], "'  +SUM(1,2)");
+});
+
+test("legacy seven-column sheet keeps its original columns and historical rows", () => {
+  const legacyHeaders = [
+    "Submitted at", "Name", "Email (optional)", "Country",
+    "Role", "Intended use", "Record type"
+  ];
+  const oldRow = [new Date("2025-01-01T00:00:00Z"), "Old User", "", "TH", "", "", "Expression of interest only"];
+  const { context, state } = makeHarness({ headers: legacyHeaders, rows: [oldRow] });
+  context.doPost(jsonRequest({
+    fullName: "New User", country: "Thailand", consent: "yes", price: "TBD"
+  }));
+  assert.deepEqual(state.headers.slice(0, 7), legacyHeaders);
+  assert.equal(state.rows[0][6], "Expression of interest only");
+  const recordTypeColumn = state.headers.indexOf("Record type");
+  assert.equal(state.rows[1][recordTypeColumn], "Expression of interest only");
+  assert.equal(state.rows[1][state.headers.indexOf("Price interest")], "TBD");
+});
+
+test("busy script lock rejects submission without writing", () => {
+  const { context, state } = makeHarness({ lockAcquired: false });
+  const result = context.doPost(jsonRequest({
+    fullName: "Ada", country: "Thailand", consent: "yes"
+  }));
+  assert.equal(parseJsonResponse(result).code, "temporarily_busy");
+  assert.equal(state.rows.length, 0);
+});
+
+test("inaccessible configured spreadsheet fails safely without replacement", () => {
+  const { context, state } = makeHarness({ sheetId: "configured-id", openFails: true });
+  const result = context.doPost(jsonRequest({
+    fullName: "Ada", country: "Thailand", consent: "yes"
+  }));
+  assert.equal(parseJsonResponse(result).code, "save_failed");
+  assert.equal(state.openAttempted, true);
+  assert.equal(state.spreadsheetCreated, false);
+  assert.equal(state.rows.length, 0);
+});
+
+test("invalid email is rejected", () => {
+  const { context, state } = makeHarness();
+  const result = context.doPost(jsonRequest({
+    fullName: "Ada", country: "Thailand", email: "bad-email", consent: "yes"
+  }));
+  assert.equal(parseJsonResponse(result).code, "invalid_email");
+  assert.equal(state.rows.length, 0);
+});
