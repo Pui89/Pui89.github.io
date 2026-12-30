@@ -16,11 +16,15 @@ const CONFIG = {
   sheetProperty: "PUI89_AI_HOME_INTEREST_SHEET_ID",
   sheetName: "Interest",
   spreadsheetName: "PUI89 AI HOME — Global Interest (Private)",
-  maxPayloadChars: 20000
+  maxPayloadChars: 12000,
+  privacyNoticeVersion: "2026-12-30-v1"
 };
 
 const HEADERS = [
   "Submitted at",
+  "Lead ID",
+  "Consent timestamp",
+  "Privacy notice version",
   "Name",
   "Email (optional)",
   "Country",
@@ -105,8 +109,8 @@ function doPost(e) {
   const utmCampaign = clean_(first_(p, ["utm_campaign", "utmCampaign"]), 160);
   const utmContent = clean_(first_(p, ["utm_content", "utmContent"]), 160);
   const utmTerm = clean_(first_(p, ["utm_term", "utmTerm"]), 160);
-  const referrer = clean_(p.referrer, 500);
-  const landingPage = clean_(first_(p, ["landingPage", "landing_page"]), 500);
+  const referrer = cleanUrl_(p.referrer);
+  const landingPage = cleanUrl_(first_(p, ["landingPage", "landing_page"]));
   const legacyDistributorInterest = String(first_(p, ["distributorInterest", "distributor_interest"]) || "").toLowerCase() === "yes";
   const allowedSegments = ["homeowner_family", "housekeeper_home_caretaker", "office_company", "condominium_juristic_person", "building_management_company"];
   const allowedInterests = ["buy_when_available", "organization_information"];
@@ -140,6 +144,9 @@ function doPost(e) {
     const values = new Array(sheet.getLastColumn()).fill("");
     const record = {
       "Submitted at": new Date(),
+      "Lead ID": Utilities.getUuid(),
+      "Consent timestamp": new Date(),
+      "Privacy notice version": CONFIG.privacyNoticeVersion,
       "Name": safeCell_(name),
       "Email (optional)": safeCell_(email),
       "Country": safeCell_(country),
@@ -247,6 +254,13 @@ function clean_(value, maxLength) {
     .replace(/[\u0000-\u001F\u007F]/g, " ")
     .trim()
     .slice(0, maxLength);
+}
+
+/** Keep only an HTTP(S) origin and path; strip query strings/fragments that may contain personal tokens. */
+function cleanUrl_(value) {
+  const raw = clean_(value, 1000);
+  const match = raw.match(/^(https?:\\/\\/[^\\/?#]+(?:\\/[^?#]*)?)/i);
+  return match ? match[1].slice(0, 500) : "";
 }
 
 function safeCell_(value) {
