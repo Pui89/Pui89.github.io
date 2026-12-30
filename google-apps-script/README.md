@@ -7,7 +7,7 @@ This Web App records expressions of interest only. It does **not** accept orders
 
 ### Legacy HTML form (backward compatible)
 Send URL-encoded form fields:
-- `fullName` (required)
+- `fullName` (optional; retained for older forms)
 - `email` (optional)
 - `country` (required)
 - `role` (optional)
@@ -32,7 +32,7 @@ Send `Content-Type: application/json`:
   "website": ""
 }
 ```
-The JSON contract also accepts `name` as an alias for `fullName`, and `privacyConsent` as an alias for `consent`. Email remains optional to preserve the original intake policy.
+The backend also accepts the bilingual website form's URL-encoded fields: `country`, `priceRange`, `primaryConcern`, `note`, `email` (optional), `language`, `privacyConsent=yes`, and `companyWebsite` (honeypot). For JSON, `priceRange` aliases `price`, `primaryConcern` aliases `concern`, `language` aliases `lang`, `name` aliases `fullName`, and `privacyConsent` aliases `consent`. Name and email are optional in the privacy-minimised survey; country and consent are required.
 
 JSON responses use `{ "ok": true|false, "code": "..." }`. Form submissions receive a human-readable HTML response.
 
@@ -57,7 +57,7 @@ The suite covers legacy form intake, JSON v2, alias fallback, required-field and
 ## Required regression checks before deployment
 - Start with a blank spreadsheet: first valid submission creates the expected headers and one row.
 - Start with a legacy seven-column sheet (`Submitted at`, `Name`, `Email (optional)`, `Country`, `Role`, `Intended use`, `Record type`) containing old rows: migration appends new headers to the right, preserves all old values, and writes `Expression of interest only` under the `Record type` header.
-- Submit both legacy URL-encoded and JSON v2 payloads; verify optional email and all additional fields.
+- Submit the original legacy URL-encoded contract, the current bilingual website URL-encoded contract (`priceRange` / `primaryConcern` with no name or email), and JSON v2; verify all optional fields and aliases.
 - Submit missing consent, invalid email, malformed JSON, oversized JSON, and a filled honeypot; verify no unintended row is written.
 - Submit formula-like values beginning with `=`, `+`, `-`, or `@`; verify they are stored as text, not formulas.
 - Verify an inaccessible configured spreadsheet fails safely and does not create a replacement.
