@@ -28,29 +28,30 @@ function makeHarness(options = {}) {
   };
 
   const sheet = {
-    getLastRow() { return state.rows.length; },
+    getLastRow() { return state.rows.length + (state.headers.length ? 1 : 0); },
     getLastColumn() {
       return Math.max(state.headers.length, ...state.rows.map(r => r.length), 0);
     },
     getRange(row, col, numRows, numCols) {
       return {
         getValues() {
-          if (row === 1 && col === 1) return [state.headers.slice(0, numCols).concat(
-            Array(Math.max(0, numCols - state.headers.length)).fill("")
-          )];
+          if (row === 1) {
+            const headerSlice = state.headers.slice(col - 1, col - 1 + numCols);
+            return [headerSlice.concat(Array(Math.max(0, numCols - headerSlice.length)).fill(""))];
+          }
           return Array.from({ length: numRows }, (_, ri) =>
             Array.from({ length: numCols }, (_, ci) =>
-              (state.rows[row - 1 + ri] || [])[col - 1 + ci] ?? ""
+              (state.rows[row - 2 + ri] || [])[col - 1 + ci] ?? ""
             )
           );
         },
         setValues(values) {
-          if (row === 1 && col === 1) state.headers = values[0].slice();
-          else if (row === 1) {
+          if (row === 1) {
             values[0].forEach((v, i) => { state.headers[col - 1 + i] = v; });
+            return;
           }
           values.forEach((vals, ri) => {
-            const target = row - 1 + ri;
+            const target = row - 2 + ri;
             while (state.rows.length <= target) state.rows.push([]);
             vals.forEach((v, ci) => { state.rows[target][col - 1 + ci] = v; });
           });
