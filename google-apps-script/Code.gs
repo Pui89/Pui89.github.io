@@ -185,7 +185,10 @@ function ensureHeaders_(sheet) {
 
 function first_(obj, keys) {
   for (let i = 0; i < keys.length; i++) {
-    if (obj[keys[i]] !== undefined && obj[keys[i]] !== null) return obj[keys[i]];
+    const value = obj[keys[i]];
+    if (value !== undefined && value !== null && String(value).trim() !== "") {
+      return value;
+    }
   }
   return "";
 }
