@@ -2,7 +2,7 @@ name: PUI89 Security Audit
 
 on:
   push:
-    branches: [main]
+    branches: [main, "gpt/global-interest-unified-backend-20261230"]
   pull_request:
   schedule:
     - cron: "23 2 * * 1"
