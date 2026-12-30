@@ -374,7 +374,8 @@ test("invalid segment, interest type, quantity and distributor mismatch are reje
     { customerType: "homeowner_family", interestedQuantity: "1.5" },
     { customerType: "homeowner_family", interestedQuantity: "0" },
     { interestType: "unknown" },
-    { customerType: "homeowner_family", distributorInterest: "yes" }
+    { customerType: "homeowner_family", distributorInterest: "yes" },
+    { distributorInterest: "yes" }
   ];
   for (const fields of cases) {
     const { context, state } = makeHarness();
