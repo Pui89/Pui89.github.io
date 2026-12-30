@@ -2,7 +2,7 @@ name: PUI89 Website Quality Checks
 
 on:
   push:
-    branches: ["main", "automation/**"]
+    branches: ["main", "automation/**", "gpt/global-interest-unified-backend-20261230"]
   pull_request:
   workflow_dispatch:
 
