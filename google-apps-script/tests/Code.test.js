@@ -148,8 +148,8 @@ test("legacy URL-encoded contract records an interest row", () => {
   }));
   assert.match(result.html, /interest was recorded/i);
   assert.equal(state.rows.length, 1);
-  assert.equal(state.rows[0][1], "Ada Example");
-  assert.equal(state.rows[0][2], "");
+  assert.equal(state.rows[0][state.headers.indexOf("Name")], "Ada Example");
+  assert.equal(state.rows[0][state.headers.indexOf("Email (optional)")], "");
 });
 
 test("JSON v2 records all extended fields", () => {
@@ -174,7 +174,7 @@ test("JSON aliases fall through when the first alias is blank", () => {
     fullName: " ", name: "Alias Name", country: "Thailand",
     privacyConsent: "", consent: "yes"
   }));
-  assert.equal(state.rows[0][1], "Alias Name");
+  assert.equal(state.rows[0][state.headers.indexOf("Name")], "Alias Name");
 });
 
 test("missing consent or required fields is rejected without writing", () => {
