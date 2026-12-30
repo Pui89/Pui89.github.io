@@ -258,3 +258,44 @@ test("invalid email is rejected", () => {
   assert.equal(parseJsonResponse(result).code, "invalid_email");
   assert.equal(state.rows.length, 0);
 });
+
+
+test("bilingual URL-encoded form contract accepts optional name/email and mapped fields", () => {
+  const { context, state } = makeHarness();
+  const result = context.doPost(formRequest({
+    country: "Thailand",
+    priceRange: "600-999",
+    primaryConcern: "water-leaks",
+    note: "Survey response",
+    email: "",
+    language: "en",
+    privacyConsent: "yes",
+    companyWebsite: ""
+  }));
+  assert.match(result.html, /interest was recorded/i);
+  const headers = state.headers;
+  const row = state.rows[state.rows.length - 1];
+  assert.equal(row[headers.indexOf("Name")], "");
+  assert.equal(row[headers.indexOf("Price interest")], "600-999");
+  assert.equal(row[headers.indexOf("Concern")], "water-leaks");
+  assert.equal(row[headers.indexOf("Language")], "en");
+  assert.equal(row[headers.indexOf("Consent")], "yes");
+});
+
+test("JSON v2 accepts priceRange and primaryConcern aliases without a name", () => {
+  const { context, state } = makeHarness();
+  const result = context.doPost(jsonRequest({
+    country: "Thailand",
+    priceRange: "300-599",
+    primaryConcern: "privacy",
+    language: "th",
+    privacyConsent: "yes"
+  }));
+  assert.deepEqual(parseJsonResponse(result), { ok: true, code: "received" });
+  const headers = state.headers;
+  const row = state.rows[state.rows.length - 1];
+  assert.equal(row[headers.indexOf("Name")], "");
+  assert.equal(row[headers.indexOf("Price interest")], "300-599");
+  assert.equal(row[headers.indexOf("Concern")], "privacy");
+  assert.equal(row[headers.indexOf("Language")], "th");
+});
