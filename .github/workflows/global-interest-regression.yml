@@ -5,6 +5,12 @@ on:
     paths:
       - "google-apps-script/**"
       - ".github/workflows/global-interest-regression.yml"
+  push:
+    branches:
+      - "gpt/global-interest-unified-backend-20261230"
+    paths:
+      - "google-apps-script/**"
+      - ".github/workflows/global-interest-regression.yml"
   workflow_dispatch:
 
 permissions:
