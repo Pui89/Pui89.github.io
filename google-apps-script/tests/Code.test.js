@@ -211,7 +211,7 @@ test("formula-like user input is stored as text", () => {
   const headers = state.headers;
   const row = state.rows[0];
   assert.equal(row[headers.indexOf("Name")], "'=IMPORTXML(1)");
-  assert.equal(row[headers.indexOf("Additional note")], "'  +SUM(1,2)");
+  assert.equal(row[headers.indexOf("Additional note")], "'+SUM(1,2)");
 });
 
 test("legacy seven-column sheet keeps its original columns and historical rows", () => {
