@@ -32,7 +32,13 @@ const HEADERS = [
   "Language",
   "Consent",
   "Record type",
-  "Purchase intent"
+  "Purchase intent",
+  "Customer type",
+  "Interested quantity",
+  "Interest type",
+  "Organization name",
+  "Organization request",
+  "Distributor interest"
 ];
 
 function doGet() {
@@ -76,6 +82,19 @@ function doPost(e) {
   const lang = clean_(first_(p, ["lang", "language"]), 10).toLowerCase();
   const consent = String(first_(p, ["privacyConsent", "consent"]) || "");
   const purchaseIntent = String(first_(p, ["purchaseIntent", "purchase_intent"]) || "").toLowerCase() === "yes";
+  const customerType = clean_(first_(p, ["customerType", "customer_type", "segment"]), 60).toLowerCase();
+  const quantityRaw = clean_(first_(p, ["interestedQuantity", "interested_quantity", "quantity"]), 12);
+  const interestType = clean_(first_(p, ["interestType", "interest_type"]), 60).toLowerCase();
+  const organizationName = clean_(first_(p, ["organizationName", "organization_name", "companyName"]), 160);
+  const organizationRequest = String(first_(p, ["organizationRequest", "organization_request"]) || "").toLowerCase() === "yes";
+  const distributorInterest = String(first_(p, ["distributorInterest", "distributor_interest"]) || "").toLowerCase() === "yes";
+  const allowedSegments = ["homeowner_family", "housekeeper_home_caretaker", "office_company", "condominium_juristic_person", "building_management_company", "distributor_agent"];
+  const allowedInterests = ["buy_when_available", "organization_information", "distributor_opportunity"];
+  const quantity = quantityRaw ? Number(quantityRaw) : "";
+  if (customerType && allowedSegments.indexOf(customerType) < 0) return response_(isJson, false, "invalid_customer_type", "Please select a valid customer type.");
+  if (quantityRaw && (!Number.isSafeInteger(quantity) || quantity < 1 || quantity > 100000)) return response_(isJson, false, "invalid_quantity", "Please enter a whole number from 1 to 100000.");
+  if (interestType && allowedInterests.indexOf(interestType) < 0) return response_(isJson, false, "invalid_interest_type", "Please select a valid interest type.");
+  if (distributorInterest && customerType && customerType !== "distributor_agent") return response_(isJson, false, "invalid_distributor_segment", "Distributor interest requires the distributor/agent segment.");
 
   // Name and email are optional in the privacy-minimised global interest survey.
   if (!country || consent !== "yes") {
@@ -112,7 +131,13 @@ function doPost(e) {
       "Language": safeCell_(lang),
       "Consent": "yes",
       "Record type": purchaseIntent ? "Purchase intent — notify when available" : "Expression of interest only",
-      "Purchase intent": purchaseIntent ? "yes" : "no"
+      "Purchase intent": purchaseIntent ? "yes" : "no",
+      "Customer type": safeCell_(customerType),
+      "Interested quantity": quantity === "" ? "" : quantity,
+      "Interest type": safeCell_(interestType || (purchaseIntent ? "buy_when_available" : "")),
+      "Organization name": safeCell_(organizationName),
+      "Organization request": organizationRequest ? "yes" : "no",
+      "Distributor interest": distributorInterest ? "yes" : "no"
     };
     Object.keys(record).forEach(header => {
       const column = headers[header];
