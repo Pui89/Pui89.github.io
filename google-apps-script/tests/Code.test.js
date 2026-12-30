@@ -21,7 +21,7 @@ function makeHarness(options = {}) {
     headers: options.headers ? options.headers.slice() : [],
     sheetCreated: false,
     appended: [],
-    properties: options.sheetId ? { PUI89_AI_HOME_INTEREST_SHEET_ID: options.sheetId } : {},
+    properties: { ...(options.scriptProperties || {}), ...(options.sheetId ? { PUI89_AI_HOME_INTEREST_SHEET_ID: options.sheetId } : {}) },
     lockAcquired: options.lockAcquired !== false,
     spreadsheetCreated: false,
     spreadsheetCreateCount: 0,
@@ -139,6 +139,14 @@ function formRequest(parameter) {
 function parseJsonResponse(result) {
   return JSON.parse(result.text);
 }
+
+test("GET identifies a disposable test environment only when explicitly configured", () => {
+  const productionLike = makeHarness();
+  assert.doesNotMatch(productionLike.context.doGet().html, /PUI89_TEST_ENVIRONMENT/);
+
+  const testLike = makeHarness({ scriptProperties: { PUI89_TEST_ENVIRONMENT: "YES" } });
+  assert.match(testLike.context.doGet().html, /PUI89_TEST_ENVIRONMENT/);
+});
 
 test("legacy URL-encoded contract records an interest row", () => {
   const { context, state } = makeHarness();
