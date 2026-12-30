@@ -2,6 +2,36 @@
 /* PUI89 image viewer: tap/click any project image to inspect it larger. */
 .pui89-zoomable{cursor:zoom-in;touch-action:manipulation}.pui89-zoomable:focus-visible{outline:3px solid #42D9FF;outline-offset:4px}
 #pui89-image-viewer{width:min(96vw,1500px);max-width:96vw;max-height:94vh;padding:12px;border:1px solid rgba(66,217,255,.45);border-radius:16px;background:#07111F;color:#F3F7FF;box-shadow:0 24px 90px rgba(0,0,0,.65)}#pui89-image-viewer::backdrop{background:rgba(2,8,18,.88);backdrop-filter:blur(5px)}#pui89-image-viewer .pui89-viewer-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}#pui89-image-viewer button{min-width:44px;min-height:44px;border:1px solid #42D9FF;border-radius:10px;background:#102B43;color:#F3F7FF;font-size:1.35rem;font-weight:800;cursor:pointer}#pui89-image-viewer img{display:block;max-width:100%;max-height:calc(94vh - 90px);width:auto;height:auto;object-fit:contain;margin:auto;border-radius:8px}#pui89-image-viewer .pui89-viewer-caption{margin:9px 4px 2px;color:#B8C7DA;font-size:.9rem;text-align:center}@media(prefers-reduced-motion:no-preference){#pui89-image-viewer{animation:pui89-viewer-in .14s ease-out}@keyframes pui89-viewer-in{from{opacity:0;transform:scale(.985)}to{opacity:1;transform:scale(1)}}}
+</style><style id="pui89-ai-home-light-theme">
+:root{color-scheme:light;--bg:#f7f9fc;--panel:#ffffff;--text:#142338;--muted:#526277;--line:#dce4ee;--cyan:#087eaa;--amber:#805a16}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:#f7f9fc!important;color:#142338!important}
+body p,body li,body .muted{color:#526277}
+header{background:rgba(255,255,255,.96);border-bottom:1px solid #dce4ee}
+header a,body a{color:#087eaa}
+h1,h2,h3,h4,strong{color:#142338}
+.eyebrow{color:#087eaa!important}
+.status{background:#fff8e8;border-color:#d7b66d;color:#805a16}
+.art{background:#fff;border:1px solid #dce4ee;box-shadow:0 12px 36px rgba(20,35,56,.07)}
+.card{background:#fff!important;border:1px solid #dce4ee!important;box-shadow:0 8px 26px rgba(20,35,56,.045)}
+.callout{background:#edf7fb!important;color:#142338;border-left-color:#087eaa}
+footer{border-color:#dce4ee;color:#526277}
+.pui89-language-switch{background:#fff!important;border-color:#cbd8e6!important}
+.pui89-language-switch a,.pui89-language-switch span{color:#30445e!important}
+.pui89-language-switch .is-current{background:#087eaa!important;color:#fff!important}
+.pui89-ai-home-hero-cta{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:13px 24px;margin:18px 12px 0 0;border-radius:12px;background:#087eaa;color:#fff!important;text-decoration:none;font-weight:800;box-shadow:0 8px 22px rgba(8,126,170,.18)}
+.pui89-ai-home-hero-cta:hover{background:#06698f}
+.pui89-ai-home-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:11px 18px;margin-top:18px;border:1px solid #b8c9d9;border-radius:12px;background:#fff;color:#17324f!important;text-decoration:none;font-weight:750}
+#ai-home-evidence,#ai-home-direct-model{margin:34px auto;padding:26px;background:#fff;border:1px solid #dce4ee;border-radius:18px;box-shadow:0 10px 32px rgba(20,35,56,.045)}
+#ai-home-evidence .evidence-tag{display:inline-block;padding:5px 10px;border-radius:999px;background:#fff5df;color:#805a16;font-size:.82rem;font-weight:800}
+#ai-home-global-interest{margin:34px auto;padding:30px;background:#fff!important;border:1px solid #cbd8e6!important;border-radius:20px;box-shadow:0 14px 38px rgba(20,35,56,.08)}
+#ai-home-global-interest .eyebrow{color:#087eaa!important}
+#ai-home-global-interest h2{color:#142338}
+#ai-home-global-interest p,#ai-home-global-interest li{color:#526277}
+#ai-home-global-interest .interest-cta{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:13px 24px;border-radius:12px;background:#087eaa;color:#fff!important;font-weight:850;text-decoration:none}
+#ai-home-global-interest .interest-note{font-size:.95rem;color:#526277}
+#ai-home-global-interest .interest-status-panel{margin-top:18px;padding:16px 18px;border-radius:12px;background:#fff8e8;border:1px solid #ead7aa;color:#684b16}
+@media(max-width:640px){.pui89-ai-home-hero-cta,.pui89-ai-home-secondary{width:100%;margin-right:0}#ai-home-global-interest,#ai-home-evidence,#ai-home-direct-model{padding:20px}}
 </style><link rel="canonical" href="https://pui89.github.io/home.html"><link rel="alternate" hreflang="en" href="https://pui89.github.io/home.html"><link rel="alternate" hreflang="th" href="https://pui89.github.io/home-th.html"><link rel="alternate" hreflang="x-default" href="https://pui89.github.io/home.html"><meta property="og:type" content="website"><meta property="og:site_name" content="PUI89 AI Robotics"><meta property="og:title" content="PUI89 AI Home Assistant Robot | PUI89"><meta property="og:description" content="Indoor home assistant concept for environmental awareness and human-reviewed support."><meta property="og:url" content="https://pui89.github.io/home.html"><meta property="og:locale" content="en_US"><meta name="twitter:card" content="summary"><script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "WebPage",
@@ -36,6 +66,8 @@
 <h1>PUI89 AI HOME</h1>
 <p>A proposed four-wheel indoor robot for home monitoring, person and activity awareness, abnormal-event alerts and everyday assistance under resident supervision.</p>
 <span class="status">Concept stage · not built or validated</span>
+<a class="pui89-ai-home-hero-cta" href="#ai-home-global-interest">I want to buy AI HOME when available</a><a class="pui89-ai-home-secondary" href="#compact-spec">View design targets</a>
+<p class="muted" style="font-size:.92rem;margin-top:12px">Prototype in development · Not yet for sale · No order or payment accepted</p>
 <div class="art"><img src="images/ai-home-compact-four-wheel.svg" alt="PUI89 AI Home Assistant Robot — four-wheel indoor concept" loading="eager" decoding="async" fetchpriority="high"></div>
 </section>
 <section id="first-physical-product">
@@ -45,6 +77,28 @@
 <p>CAD/DFMA, fabrication, electrical/power, mobility/stopping, embedded safety, sensors/local AI, privacy/cybersecurity, Non-China sourcing, Thai technician/factory screening, verification/quality and cost/serviceability are coordinated as parallel workstreams.</p>
 <p><strong>Current engineering evidence boundary (29 December 2026):</strong> the Rev X2 exported STL is 270 × 320 × 262 mm, which is 42 mm below the 304 mm nominal height target; the CAD discrepancy remains open and is not a manufacturing release. The current BOM and assembly registers still contain 10 subsystem placeholders each, with no approved component MPN or verified non-China COO. Procurement remains HOLD. No physical prototype or passed mobility/safety validation is claimed.</p>
 <p><a href="https://github.com/Pui89/AI-Home-Safety-Robot/blob/docs/ai-home-150sqm-area-baseline/docs/AI_HOME_FIRST_PRODUCT_PARALLEL_EXECUTION_PLAN_V1.0.md">First-product parallel execution plan ↗</a> · <a href="https://github.com/Pui89/AI-Home-Safety-Robot/blob/docs/ai-home-150sqm-area-baseline/docs/AI_HOME_BUILD_TEAM_AND_MANUFACTURER_SCREENING_V1.0.md">Thai build-team and manufacturer screening ↗</a></p>
+</section>
+<section id="ai-home-evidence" aria-labelledby="ai-home-evidence-title">
+<p class="eyebrow">TRUST · ENGINEERING EVIDENCE</p><h2 id="ai-home-evidence-title">See what is proven — and what is still being developed</h2>
+<p>PUI89 will publish product photographs, demonstration videos, test reports and specifications only when the underlying evidence exists and can be checked. We do not present concept renders as photographs of a working robot.</p>
+<div class="grid">
+<article class="card"><span class="evidence-tag">DESIGN CONCEPT</span><h3>Product appearance</h3><p>The image above is a design concept visual, not a photograph of a completed physical product.</p></article>
+<article class="card"><span class="evidence-tag">NOT AVAILABLE YET</span><h3>Real product video</h3><p>No working physical prototype demonstration is currently claimed. Demonstration footage will be added after a real testable prototype exists.</p></article>
+<article class="card"><span class="evidence-tag">NOT VALIDATED</span><h3>Test reports</h3><p>Mobility, stopping, reliability, battery safety and household-use performance require controlled physical testing. No pass result is implied here.</p></article>
+<article class="card"><span class="evidence-tag">PROPOSED TARGETS</span><h3>Product specifications</h3><p>Published dimensions and mass are design targets, not certified specifications or measured production values. Retail price has not been announced.</p></article>
+</div>
+<p><a href="https://github.com/Pui89/AI-Home-Safety-Robot">Review the AI HOME engineering repository ↗</a></p>
+</section>
+<section id="ai-home-direct-model" aria-labelledby="ai-home-direct-model-title">
+<p class="eyebrow">PUI89 DIRECT · CUSTOMER OWNERSHIP</p><h2 id="ai-home-direct-model-title">A direct relationship with PUI89</h2>
+<div class="grid">
+<article class="card"><h3>01 · Discover</h3><p>Customers find PUI89 through search, video and social channels and arrive at the official PUI89 website.</p></article>
+<article class="card"><h3>02 · Express interest</h3><p>Customers tell PUI89 their country, use case, customer type and estimated quantity, with consent.</p></article>
+<article class="card"><h3>03 · Buy directly</h3><p>When the product is ready, PUI89 will provide the official price, quotation, sales contract, order and payment process directly.</p></article>
+<article class="card"><h3>04 · Support</h3><p>PUI89 will own customer support, product registration, warranty decisions, repair requests and service history.</p></article>
+</div>
+<p>Payment providers, banks, couriers and local installation or repair contractors may support operations. They do not act as sales intermediaries: PUI89 remains the seller and owns the customer relationship.</p>
+<p class="muted">The online quotation, ordering, payment, receipt, warranty and repair workflows are planned capabilities, not active services at this development stage.</p>
 </section>
 <section id="compact-spec">
 <h2>Compact indoor robot — proposed design targets</h2>
@@ -204,26 +258,16 @@
 </section>
 
 <section id="ai-home-global-interest" class="wrap" aria-labelledby="ai-home-interest-title">
-<style>
-#ai-home-global-interest{margin:34px auto;padding:24px;background:#101b2b;border:1px solid #29445e;border-radius:18px}
-#ai-home-global-interest .interest-cta{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 22px;border-radius:10px;background:#42d9ff;color:#041522;font-weight:800;text-decoration:none}
-#ai-home-global-interest .interest-note{font-size:.95rem;color:#a8b7c9}
-</style>
-<p class="eyebrow">PUI89 AI HOME · PURCHASE INTEREST</p>
-<h2 id="ai-home-interest-title">Interested in buying AI HOME?</h2>
-<p>AI HOME is currently under prototype development and is not yet available for sale.</p>
-<p>Tell us you want to buy AI HOME when it becomes available. This is an expression of purchase interest only—not an order, reservation or pre-order. No payment is collected.</p>
+<p class="eyebrow">PUI89 AI HOME · DIRECT PURCHASE INTEREST</p>
+<h2 id="ai-home-interest-title">Want to buy AI HOME when it is ready?</h2>
+<p>AI HOME is being developed as a physical prototype and is not yet available for sale. Registering interest will not create an order, reservation or pre-order, and no payment is due.</p>
 <a class="interest-cta" href="#ai-home-interest-status" aria-describedby="ai-home-interest-status">I want to buy AI HOME</a>
-<div id="ai-home-interest-status" class="interest-note" role="status" aria-live="polite" style="margin-top:16px">
-<strong>The registration form is not yet accepting submissions while the live Apps Script and private spreadsheet are being verified. Please do not send payment. No customer information is collected by this button yet.</strong>
-<div class="interest-note" style="margin-top:18px">
-<strong>Worldwide end-customer groups supported in the planned registration:</strong>
-<ul><li>Homeowners / families</li><li>Housekeepers / home caretakers</li><li>Offices / companies</li><li>Condominiums / juristic persons</li><li>Building management companies</li></ul>
-<strong>Interest categories:</strong>
-<ul><li>Buy directly from PUI89 when AI HOME is available</li><li>Request product information for an organisation</li></ul>
-<p>PUI89's sales model is direct-to-customer only. No distributors, agents, resellers, Amazon or third-party sales marketplaces. Payment processors, couriers and installation/repair contractors may provide operational services only; PUI89 remains the seller and owns the customer relationship. Country/territory and estimated quantity are intended to be captured. Organisation name is optional. The interface is worldwide; Thailand is one market, not the default limit.</p>
+<div id="ai-home-interest-status" class="interest-status-panel" role="status" aria-live="polite">
+<strong>Interest registration is temporarily closed.</strong> The live Apps Script endpoint, private CRM spreadsheet, privacy notice and real write process must be verified before PUI89 can collect customer details. This button does not submit or store personal information. Please do not send payment.
 </div>
-</div>
+<p><strong>When registration opens, customers will be able to provide:</strong></p>
+<ul><li>Country or territory</li><li>Customer type and intended use</li><li>Estimated quantity</li><li>Contact details and consent, for follow-up from PUI89 directly</li></ul>
+<p>PUI89 will contact customers directly. There are no distributors, agents, resellers or third-party sales marketplaces in this model.</p>
 </section>
 
 </body>
