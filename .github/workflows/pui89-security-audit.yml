@@ -29,5 +29,8 @@ jobs:
           persist-credentials: false
           fetch-depth: 1
 
+      - name: Test workflow action-reference parser
+        run: python3 -m unittest discover -s .github/scripts/tests -p 'test_*.py' -v
+
       - name: Run PUI89 standard-library security audit
         run: python3 .github/scripts/pui89_security_audit.py
