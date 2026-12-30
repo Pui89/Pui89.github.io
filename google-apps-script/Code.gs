@@ -259,8 +259,12 @@ function clean_(value, maxLength) {
 /** Keep only an HTTP(S) origin and path; strip query strings/fragments that may contain personal tokens. */
 function cleanUrl_(value) {
   const raw = clean_(value, 1000);
-  const match = raw.match(/^(https?:\\/\\/[^/?#]+(?:\\/[^?#]*)?)/i);
-  return match ? match[1].slice(0, 500) : "";
+  const lower = raw.toLowerCase();
+  const prefixLength = lower.indexOf("https://") === 0 ? 8 :
+    (lower.indexOf("http://") === 0 ? 7 : 0);
+  if (!prefixLength || raw.length <= prefixLength || raw.charAt(prefixLength) === "/") return "";
+  const queryAt = raw.search(/[?#]/);
+  return (queryAt >= 0 ? raw.slice(0, queryAt) : raw).slice(0, 500);
 }
 
 function safeCell_(value) {
