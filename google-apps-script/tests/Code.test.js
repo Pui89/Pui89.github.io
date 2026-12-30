@@ -346,36 +346,48 @@ test("purchase intent is recorded separately and requires a contact email", () =
 });
 
 
-test("all six worldwide customer segments and three interest types are accepted", () => {
+test("five worldwide end-customer segments and direct purchase/organization interests are accepted", () => {
   const cases = [
-    ["homeowner_family", "buy_when_available", "no", "no"],
-    ["housekeeper_home_caretaker", "buy_when_available", "no", "no"],
-    ["office_company", "organization_information", "yes", "no"],
-    ["condominium_juristic_person", "organization_information", "yes", "no"],
-    ["building_management_company", "organization_information", "yes", "no"],
-    ["distributor_agent", "distributor_opportunity", "yes", "yes"]
+    ["homeowner_family", "buy_when_available", "no"],
+    ["housekeeper_home_caretaker", "buy_when_available", "no"],
+    ["office_company", "organization_information", "yes"],
+    ["condominium_juristic_person", "organization_information", "yes"],
+    ["building_management_company", "organization_information", "yes"]
   ];
-  for (const [customerType, interestType, organizationRequest, distributorInterest] of cases) {
+  for (const [customerType, interestType, organizationRequest] of cases) {
     const { context, state } = makeHarness();
-    const result = context.doPost(jsonRequest({ country: "JP", customerType, interestedQuantity: "12", interestType, organizationName: "Example Org", organizationRequest, distributorInterest, consent: "yes" }));
+    const result = context.doPost(jsonRequest({ country: "JP", customerType, interestedQuantity: "12", interestType, organizationName: "Example Org", organizationRequest, consent: "yes" }));
     assert.deepEqual(parseJsonResponse(result), { ok: true, code: "received" });
     const h = state.headers, row = state.rows[0];
     assert.equal(row[h.indexOf("Customer type")], customerType);
     assert.equal(row[h.indexOf("Interested quantity")], 12);
     assert.equal(row[h.indexOf("Interest type")], interestType);
     assert.equal(row[h.indexOf("Organization request")], organizationRequest);
-    assert.equal(row[h.indexOf("Distributor interest")], distributorInterest);
+    assert.equal(h.includes("Distributor interest"), false);
   }
 });
 
-test("invalid segment, interest type, quantity and distributor mismatch are rejected", () => {
+test("former distributor segments, interest types and application fields are rejected", () => {
+  const cases = [
+    { customerType: "distributor_agent" },
+    { interestType: "distributor_opportunity" },
+    { customerType: "homeowner_family", distributorInterest: "yes" },
+    { distributor_interest: "yes" }
+  ];
+  for (const fields of cases) {
+    const { context, state } = makeHarness();
+    const result = context.doPost(jsonRequest({ country: "US", consent: "yes", ...fields }));
+    assert.equal(parseJsonResponse(result).ok, false);
+    assert.equal(state.rows.length, 0);
+  }
+});
+
+test("invalid end-customer segment, interest type and quantity are rejected", () => {
   const cases = [
     { customerType: "unknown" },
     { customerType: "homeowner_family", interestedQuantity: "1.5" },
     { customerType: "homeowner_family", interestedQuantity: "0" },
-    { interestType: "unknown" },
-    { customerType: "homeowner_family", distributorInterest: "yes" },
-    { distributorInterest: "yes" }
+    { interestType: "unknown" }
   ];
   for (const fields of cases) {
     const { context, state } = makeHarness();
