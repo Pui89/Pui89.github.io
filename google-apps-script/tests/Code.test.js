@@ -76,6 +76,7 @@ function makeHarness(options = {}) {
 
   const context = {
     console: { error() {} },
+    Utilities: { getUuid() { return "mock-lead-" + (state.rows.length + 1); } },
     LockService: {
       getScriptLock() {
         return {
