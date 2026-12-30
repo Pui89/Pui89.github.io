@@ -24,6 +24,8 @@ function makeHarness(options = {}) {
     properties: options.sheetId ? { PUI89_AI_HOME_INTEREST_SHEET_ID: options.sheetId } : {},
     lockAcquired: options.lockAcquired !== false,
     spreadsheetCreated: false,
+    spreadsheetCreateCount: 0,
+    spreadsheetName: null,
     openAttempted: false
   };
 
@@ -91,8 +93,10 @@ function makeHarness(options = {}) {
       }
     },
     SpreadsheetApp: {
-      create() {
+      create(name) {
         state.spreadsheetCreated = true;
+        state.spreadsheetCreateCount += 1;
+        state.spreadsheetName = name;
         return spreadsheet;
       },
       openById() {
@@ -299,4 +303,23 @@ test("JSON v2 accepts priceRange and primaryConcern aliases without a name", () 
   assert.equal(row[headers.indexOf("Price interest")], "300-599");
   assert.equal(row[headers.indexOf("Concern")], "privacy");
   assert.equal(row[headers.indexOf("Language")], "th");
+});
+
+test("first valid submission creates the named private spreadsheet once and reuses its ID", () => {
+  const { context, state } = makeHarness();
+  const request = jsonRequest({
+    country: "Thailand",
+    privacyConsent: "yes"
+  });
+
+  const first = context.doPost(request);
+  assert.deepEqual(parseJsonResponse(first), { ok: true, code: "received" });
+  assert.equal(state.spreadsheetCreated, true);
+  assert.equal(state.spreadsheetName, "PUI89 AI HOME — Global Interest (Private)");
+  assert.equal(state.properties.PUI89_AI_HOME_INTEREST_SHEET_ID, "test-sheet-id");
+  assert.equal(state.spreadsheetCreateCount, 1);
+
+  const second = context.doPost(request);
+  assert.deepEqual(parseJsonResponse(second), { ok: true, code: "received" });
+  assert.equal(state.spreadsheetCreateCount, 1);
 });
