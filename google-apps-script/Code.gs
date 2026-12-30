@@ -95,20 +95,27 @@ function doPost(e) {
 
   try {
     const sheet = getSheet_();
-    sheet.appendRow([
-      new Date(),
-      safeCell_(name),
-      safeCell_(email),
-      safeCell_(country),
-      safeCell_(role),
-      safeCell_(intendedUse),
-      safeCell_(price),
-      safeCell_(concern),
-      safeCell_(note),
-      safeCell_(lang),
-      "yes",
-      "Expression of interest only"
-    ]);
+    const headers = ensureHeaders_(sheet);
+    const values = new Array(sheet.getLastColumn()).fill("");
+    const record = {
+      "Submitted at": new Date(),
+      "Name": safeCell_(name),
+      "Email (optional)": safeCell_(email),
+      "Country": safeCell_(country),
+      "Role": safeCell_(role),
+      "Intended use": safeCell_(intendedUse),
+      "Price interest": safeCell_(price),
+      "Concern": safeCell_(concern),
+      "Additional note": safeCell_(note),
+      "Language": safeCell_(lang),
+      "Consent": "yes",
+      "Record type": "Expression of interest only"
+    };
+    Object.keys(record).forEach(header => {
+      const column = headers[header];
+      if (column) values[column - 1] = record[header];
+    });
+    sheet.appendRow(values);
 
     return response_(isJson, true, "received",
       "Your expression of interest has been received. This is not an order or pre-order. No payment has been taken.");
@@ -140,21 +147,40 @@ function getSheet_() {
 
   let sh = ss.getSheetByName(CONFIG.sheetName);
   if (!sh) sh = ss.insertSheet(CONFIG.sheetName);
-
-  if (sh.getLastRow() === 0) {
-    sh.getRange(1, 1, 1, HEADERS.length).setValues([HEADERS]);
-    sh.setFrozenRows(1);
-    sh.getRange(1, 1, 1, HEADERS.length).setFontWeight("bold");
-  } else {
-    // Safely extend legacy seven-column sheets without deleting existing data.
-    const existing = sh.getRange(1, 1, 1, Math.max(sh.getLastColumn(), 1)).getValues()[0];
-    const missing = HEADERS.slice(existing.length);
-    if (missing.length) {
-      sh.getRange(1, existing.length + 1, 1, missing.length).setValues([missing]);
-      sh.getRange(1, 1, 1, HEADERS.length).setFontWeight("bold");
-    }
-  }
+  ensureHeaders_(sh);
   return sh;
+}
+
+/**
+ * Preserve legacy columns in place. In particular, the original seventh
+ * column is "Record type"; never relabel it as a new field or shift old data.
+ * New fields are appended and future rows are written by header name.
+ */
+function ensureHeaders_(sheet) {
+  if (sheet.getLastRow() === 0) {
+    sheet.getRange(1, 1, 1, HEADERS.length).setValues([HEADERS]);
+    sheet.setFrozenRows(1);
+    sheet.getRange(1, 1, 1, HEADERS.length).setFontWeight("bold");
+  }
+
+  const lastColumn = Math.max(sheet.getLastColumn(), 1);
+  const existing = sheet.getRange(1, 1, 1, lastColumn).getValues()[0]
+    .map(value => String(value || "").trim());
+  const seen = {};
+  existing.forEach((header, index) => {
+    if (header && !seen[header]) seen[header] = index + 1;
+  });
+
+  const missing = HEADERS.filter(header => !seen[header]);
+  if (missing.length) {
+    const firstNewColumn = sheet.getLastColumn() + 1;
+    sheet.getRange(1, firstNewColumn, 1, missing.length).setValues([missing]);
+    missing.forEach((header, index) => {
+      seen[header] = firstNewColumn + index;
+    });
+    sheet.getRange(1, 1, 1, sheet.getLastColumn()).setFontWeight("bold");
+  }
+  return seen;
 }
 
 function first_(obj, keys) {
