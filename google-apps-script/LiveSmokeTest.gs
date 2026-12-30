@@ -64,7 +64,12 @@ function runPui89LiveSmokeTest() {
     const headerValues = sheet.getRange(1, 1, 1, sheet.getLastColumn()).getValues()[0].map(String);
     const noteColumn = headerValues.indexOf("Additional note") + 1;
     const countryColumn = headerValues.indexOf("Country") + 1;
+    const leadIdColumn = headerValues.indexOf("Lead ID") + 1;
+    const consentTimeColumn = headerValues.indexOf("Consent timestamp") + 1;
+    const noticeVersionColumn = headerValues.indexOf("Privacy notice version") + 1;
     smokeAssert_(noteColumn > 0 && countryColumn > 0, "Required headers are missing.");
+    smokeAssert_(leadIdColumn > 0 && consentTimeColumn > 0 && noticeVersionColumn > 0,
+      "Lead identity and consent audit columns are missing.");
 
     let matchingRows = smokeFindRows_(sheet, noteColumn, marker);
     smokeAssert_(matchingRows.length === 1, "First submission was not written exactly once.");
@@ -129,6 +134,9 @@ function runPui89LiveSmokeTest() {
     const enRow = rows.find(row => String(row[noteColumn - 1]).indexOf(marker + "-FORM-EN") === 0);
     const thRow = rows.find(row => String(row[noteColumn - 1]).indexOf(marker + "-FORM-TH") === 0);
     smokeAssert_(!!enRow && enRow[headerMap["Language"] - 1] === "en", "English form language was not persisted.");
+    smokeAssert_(!!enRow[leadIdColumn - 1], "A generated Lead ID was not persisted.");
+    smokeAssert_(enRow[consentTimeColumn - 1] instanceof Date, "Consent timestamp was not persisted.");
+    smokeAssert_(enRow[noticeVersionColumn - 1] === CONFIG.privacyNoticeVersion, "Privacy notice version was not persisted.");
     smokeAssert_(!!thRow && thRow[headerMap["Language"] - 1] === "th", "Thai form language was not persisted.");
     smokeAssert_(enRow[headerMap["Price interest"] - 1] === "TEST-ONLY", "English form price alias was not persisted.");
     smokeAssert_(thRow[headerMap["Concern"] - 1] === "TEST-ONLY", "Thai form concern alias was not persisted.");
