@@ -37,7 +37,20 @@ const HEADERS = [
   "Interested quantity",
   "Interest type",
   "Organization name",
-  "Organization request"
+  "Organization request",
+  "Lead status",
+  "Follow-up due",
+  "Assigned owner",
+  "Last contact date",
+  "Sales outcome",
+  "Source channel",
+  "UTM source",
+  "UTM medium",
+  "UTM campaign",
+  "UTM content",
+  "UTM term",
+  "Referrer",
+  "Landing page"
 ];
 
 function doGet() {
@@ -86,6 +99,14 @@ function doPost(e) {
   const interestType = clean_(first_(p, ["interestType", "interest_type"]), 60).toLowerCase();
   const organizationName = clean_(first_(p, ["organizationName", "organization_name", "companyName"]), 160);
   const organizationRequest = String(first_(p, ["organizationRequest", "organization_request"]) || "").toLowerCase() === "yes";
+  const sourceChannel = clean_(first_(p, ["sourceChannel", "source_channel"]), 80);
+  const utmSource = clean_(first_(p, ["utm_source", "utmSource"]), 120);
+  const utmMedium = clean_(first_(p, ["utm_medium", "utmMedium"]), 120);
+  const utmCampaign = clean_(first_(p, ["utm_campaign", "utmCampaign"]), 160);
+  const utmContent = clean_(first_(p, ["utm_content", "utmContent"]), 160);
+  const utmTerm = clean_(first_(p, ["utm_term", "utmTerm"]), 160);
+  const referrer = clean_(p.referrer, 500);
+  const landingPage = clean_(first_(p, ["landingPage", "landing_page"]), 500);
   const legacyDistributorInterest = String(first_(p, ["distributorInterest", "distributor_interest"]) || "").toLowerCase() === "yes";
   const allowedSegments = ["homeowner_family", "housekeeper_home_caretaker", "office_company", "condominium_juristic_person", "building_management_company"];
   const allowedInterests = ["buy_when_available", "organization_information"];
@@ -135,7 +156,21 @@ function doPost(e) {
       "Interested quantity": quantity === "" ? "" : quantity,
       "Interest type": safeCell_(interestType || (purchaseIntent ? "buy_when_available" : "")),
       "Organization name": safeCell_(organizationName),
-      "Organization request": organizationRequest ? "yes" : "no"
+      "Organization request": organizationRequest ? "yes" : "no",
+      // Operator-only CRM fields. Customer submissions cannot set sales status or ownership.
+      "Lead status": "NEW",
+      "Follow-up due": "",
+      "Assigned owner": "",
+      "Last contact date": "",
+      "Sales outcome": "",
+      "Source channel": safeCell_(sourceChannel),
+      "UTM source": safeCell_(utmSource),
+      "UTM medium": safeCell_(utmMedium),
+      "UTM campaign": safeCell_(utmCampaign),
+      "UTM content": safeCell_(utmContent),
+      "UTM term": safeCell_(utmTerm),
+      "Referrer": safeCell_(referrer),
+      "Landing page": safeCell_(landingPage)
     };
     Object.keys(record).forEach(header => {
       const column = headers[header];
