@@ -143,9 +143,11 @@ function doPost(e) {
 
   try {
     // Best-effort abuse friction: one accepted submission per normalised email per 60 seconds.
-    // Email is hashed before it is used as a CacheService key; no raw email is stored in the cache.
+    // Check while holding the script lock, but set the cooldown only after the row is saved.
+    // This avoids blocking a retry when the spreadsheet append fails.
+    // Email is hashed before it is used as a CacheService key; no raw email is stored in cache.
     // This is NOT IP-based throttling and does not stop distributed or email-rotation abuse.
-    if (email && !claimEmailCooldown_(email)) {
+    if (email && isEmailCoolingDown_(email)) {
       return response_(isJson, false, "rate_limited",
         "Please wait before submitting another request with this email address.");
     }
@@ -194,6 +196,9 @@ function doPost(e) {
       if (column) values[column - 1] = record[header];
     });
     sheet.appendRow(values);
+    // Cache is an auxiliary abuse control; a cache write failure must not turn a
+    // successfully persisted lead into a reported failure.
+    if (email) markEmailCooldown_(email);
     return response_(isJson, true, "received",
       purchaseIntent
         ? "Your purchase interest has been recorded. PUI89 may contact you when AI HOME is available. This is not an order or pre-order. No payment has been taken."
@@ -208,23 +213,34 @@ function doPost(e) {
 }
 
 /**
- * Claim a short email-based cooldown while the script lock is held.
- * Stores only a SHA-256 digest in Script Cache; never stores the email itself.
- * Cache failure is allowed to fail closed through doPost's existing error handler.
+ * Return the opaque cache key for a normalised email. The raw email is never cached.
  */
-function claimEmailCooldown_(email) {
+function emailCooldownKey_(email) {
   const digest = Utilities.computeDigest(
     Utilities.DigestAlgorithm.SHA_256,
     String(email).trim().toLowerCase(),
     Utilities.Charset.UTF_8
   );
-  const key = "PUI89_EMAIL_COOLDOWN_" + digest
+  return "PUI89_EMAIL_COOLDOWN_" + digest
     .map(byte => ("0" + (byte & 0xff).toString(16)).slice(-2))
     .join("");
-  const cache = CacheService.getScriptCache();
-  if (cache.get(key)) return false;
-  cache.put(key, "1", 60);
-  return true;
+}
+
+/** Check cooldown while the script lock is held; do not reserve it before persistence. */
+function isEmailCoolingDown_(email) {
+  return !!CacheService.getScriptCache().get(emailCooldownKey_(email));
+}
+
+/**
+ * Mark a successfully persisted email for 60 seconds.
+ * Cache failure is non-fatal because the lead row has already been saved.
+ */
+function markEmailCooldown_(email) {
+  try {
+    CacheService.getScriptCache().put(emailCooldownKey_(email), "1", 60);
+  } catch (err) {
+    console.error("PUI89 email cooldown cache write failed: " + err);
+  }
 }
 
 function getSheet_() {
