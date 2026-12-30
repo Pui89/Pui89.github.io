@@ -82,6 +82,10 @@ function doPost(e) {
     return response_(isJson, false, "required_fields_missing",
       "Please provide your country and privacy consent.");
   }
+  if (purchaseIntent && !email) {
+    return response_(isJson, false, "contact_required",
+      "Please provide an email address so PUI89 can notify you when AI HOME is available.");
+  }
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return response_(isJson, false, "invalid_email", "Please check your email address.");
   }
