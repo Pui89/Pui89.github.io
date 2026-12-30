@@ -129,6 +129,7 @@ Notice version: **[APPROVED VERSION AND EFFECTIVE DATE]**. Material changes must
 | Honeypot field | Implemented; not comprehensive | Retain, do not call CAPTCHA |
 | Request payload size limit | Implemented in source | Retain |
 | Script lock | Implemented to serialize writes | Retain; not a rate limiter |
+| Email cooldown | Implemented: one accepted submission per normalised email per 60 seconds; SHA-256 cache key, raw email not cached; covered by mock regression test | Basic abuse friction only; not IP-based and not robust against disposable/rotating email addresses |
 | CAPTCHA | Not implemented | HOLD; choose provider and assess privacy/cost before integration |
 | IP-based rate limiting | Not implemented; Apps Script event payload does not provide a trustworthy client IP field for this implementation | HOLD; do not claim IP throttling |
 | Abuse monitoring/alerts | No verified automated monitoring or alerting | HOLD; define owner-operated review |
