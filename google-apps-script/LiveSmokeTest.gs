@@ -145,8 +145,8 @@ function runPui89LiveSmokeTest() {
 
     const sharing = DriveApp.getFileById(spreadsheetId).getSharingAccess();
     smokeAssert_(
-      sharing !== DriveApp.Access.ANYONE && sharing !== DriveApp.Access.ANYONE_WITH_LINK,
-      "The test spreadsheet is publicly shared; privacy check failed."
+      sharing === DriveApp.Access.PRIVATE,
+      "The test spreadsheet is not owner-only PRIVATE; sharing access is " + sharing + "."
     );
 
     return {
@@ -168,21 +168,37 @@ function runPui89LiveSmokeTest() {
     };
   } finally {
     spreadsheetId = spreadsheetId || props.getProperty(CONFIG.sheetProperty) || "";
+    const cleanupErrors = [];
     if (spreadsheetId) {
       try {
         const sheet = SpreadsheetApp.openById(spreadsheetId).getSheetByName(CONFIG.sheetName);
-        if (sheet && rowsToDelete.length) {
-          rowsToDelete.sort((a, b) => b - a).forEach(row => sheet.deleteRow(row));
+        if (sheet) {
+          const headers = sheet.getRange(1, 1, 1, sheet.getLastColumn()).getValues()[0].map(String);
+          const noteColumn = headers.indexOf("Additional note") + 1;
+          if (noteColumn > 0) {
+            const markerRows = smokeFindRows_(sheet, noteColumn, marker);
+            markerRows.sort((a, b) => b - a).forEach(row => sheet.deleteRow(row));
+          }
         }
       } catch (cleanupError) {
-        console.error("Smoke-test row cleanup failed: " + cleanupError);
+        cleanupErrors.push("Synthetic row cleanup failed: " + cleanupError);
       }
       try {
-        DriveApp.getFileById(spreadsheetId).setTrashed(true);
+        const testFile = DriveApp.getFileById(spreadsheetId);
+        testFile.setTrashed(true);
+        smokeAssert_(testFile.isTrashed(), "Disposable test spreadsheet was not moved to trash.");
       } catch (cleanupError) {
-        console.error("Smoke-test spreadsheet cleanup failed: " + cleanupError);
+        cleanupErrors.push("Disposable spreadsheet cleanup failed: " + cleanupError);
       }
-      props.deleteProperty(CONFIG.sheetProperty);
+      try {
+        props.deleteProperty(CONFIG.sheetProperty);
+        smokeAssert_(!props.getProperty(CONFIG.sheetProperty), "Test spreadsheet ID property was not cleared.");
+      } catch (cleanupError) {
+        cleanupErrors.push("Test Script Property cleanup failed: " + cleanupError);
+      }
+    }
+    if (cleanupErrors.length) {
+      throw new Error("PUI89 live smoke test cleanup FAILED: " + cleanupErrors.join(" | "));
     }
   }
 }
