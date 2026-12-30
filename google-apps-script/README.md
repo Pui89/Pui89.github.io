@@ -72,6 +72,19 @@ The suite covers legacy form intake, JSON v2, alias fallback, required-field and
 
 A new Apps Script deployment or permission grant requires the owner's action. This repository change does not modify or deploy the live Google Apps Script project.
 
+## Isolated live runtime smoke test (owner-run)
+
+The repository also includes `LiveSmokeTest.gs`. This is an owner-run verification aid; ChatGPT cannot execute it against the owner's Google account. Run it only in a **fresh, disposable Apps Script test project**, never in the production project:
+
+1. Create a separate Apps Script project and copy in the current `Code.gs` plus `LiveSmokeTest.gs`.
+2. Confirm the test project's Script Properties do not contain `PUI89_AI_HOME_INTEREST_SHEET_ID`.
+3. Deploy the test project as a Web App (Execute as: Me; choose access deliberately). Save its exact deployed `/exec` URL as Script Property `PUI89_TEST_WEB_APP_URL`.
+4. Run `runPui89LiveSmokeTest` manually from the Apps Script editor and approve the required Google permissions.
+5. Inspect the execution log/result. A passing run checks the deployed GET response, deployed JSON POST, two real synthetic rows, private spreadsheet title/tab, Script Properties ID persistence, spreadsheet reuse, and absence of public/anyone-with-link sharing.
+6. The helper removes its synthetic rows, trashes the disposable test spreadsheet, and clears the test spreadsheet ID in `finally`. If cleanup reports an error, inspect the test Drive manually and remove any remaining test artifact.
+
+The helper deliberately refuses to run if the interest-sheet ID property already exists. It must not be used against the production project or a spreadsheet containing real submissions. A passing isolated test validates the Apps Script/Sheets integration path, but does **not** prove that the production project has been deployed, that its existing `/exec` URL is correct, or that the public production form is ready. Those remain owner-authorized release gates.
+
 ## Privacy and abuse limitations
 - Collect only information needed to understand product interest.
 - Publish a privacy notice covering purpose, retention, access, and deletion requests before public collection.
