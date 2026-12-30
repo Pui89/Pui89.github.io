@@ -22,54 +22,54 @@ jobs:
     timeout-minutes: 15
     steps:
       - name: Check out portfolio repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           path: portfolio
 
       - name: Check out Coconut Harvest AI
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: Pui89/Coconut-Harvest-AI
           ref: main
           path: portfolio/projects/coconut
 
       - name: Check out PUI89 Sentinel — All-Terrain Exploration & Inspection Robot
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: Pui89/PUI89-All-Terrain-Inspection-Robot
           ref: main
           path: portfolio/projects/sentinel
 
       - name: Check out PUI89 AI HOME
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: Pui89/AI-Home-Safety-Robot
           ref: main
           path: portfolio/projects/home
 
       - name: Check out PUI89 AI NOMAD
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: Pui89/AI-Mobile-Assistant-Robot
           ref: main
           path: portfolio/projects/nomad
 
       - name: Check out PUI89 AI Global SUV
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: Pui89/PUI89-AI-Global-SUV
           ref: main
           path: portfolio/projects/suv
 
       - name: Check out PUI89 AI Step-Through Scooter
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: Pui89/AI-Step-Through-Scooter
           ref: main
           path: portfolio/projects/scooter
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.11"
 
@@ -79,7 +79,7 @@ jobs:
 
       - name: Upload machine-readable report and test logs
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: pui89-level13-portfolio-report
           path: |
