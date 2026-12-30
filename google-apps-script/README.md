@@ -184,3 +184,10 @@ Keep one private spreadsheet and one operator (the founder) until lead volume pr
 
 ### Known limits — deliberately not hidden
 No automatic founder alerts, duplicate-person matching, scheduled follow-up reminders, export automation, automated deletion, CAPTCHA, IP rate limiting, order checkout, quote generation, payment, tax receipt, shipping, warranty or repair workflow is included. These are separate features and must be added only when they reduce a real operational burden and can be tested without creating paid dependencies.
+
+
+## Privacy, retention and release gate
+
+The consolidated bilingual privacy-notice draft, manual retention/deletion procedure, anti-abuse limitations and release checklist are maintained in [docs/ai-home-global-interest/RELEASE_READINESS_EN_TH.md](../docs/ai-home-global-interest/RELEASE_READINESS_EN_TH.md).
+
+**Important:** the document is a draft and is not approved for publication. The actual legal controller identity/contact, applicable lawful bases, market-specific review, retention approval, Google processor/transfer review and deletion procedure remain owner/legal-review gates. The 12-month inactive-lead review is a proposal only. No automated deletion, CAPTCHA or IP rate limiting is implemented. Keep public intake closed until the checklist and live owner-run integration tests pass.
