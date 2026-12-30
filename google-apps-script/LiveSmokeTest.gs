@@ -83,9 +83,54 @@ function runPui89LiveSmokeTest() {
     smokeAssert_(props.getProperty(CONFIG.sheetProperty) === firstId,
       "The spreadsheet ID changed between submissions; reuse failed.");
 
+    const formEn = smokePostForm_(endpoint, {
+      country: "ZZ-SYNTHETIC-TEST",
+      priceRange: "TEST-ONLY",
+      primaryConcern: "TEST-ONLY",
+      note: marker + "-FORM-EN",
+      language: "en",
+      privacyConsent: "yes",
+      companyWebsite: ""
+    });
+    smokeAssert_(formEn.httpCode === 200 && /interest was recorded/i.test(formEn.body),
+      "English URL-encoded survey form did not return the expected success page.");
+
+    const formTh = smokePostForm_(endpoint, {
+      country: "ZZ-SYNTHETIC-TEST",
+      priceRange: "TEST-ONLY",
+      primaryConcern: "TEST-ONLY",
+      note: marker + "-FORM-TH",
+      language: "th",
+      privacyConsent: "yes",
+      companyWebsite: ""
+    });
+    smokeAssert_(formTh.httpCode === 200 && /interest was recorded/i.test(formTh.body),
+      "Thai URL-encoded survey form did not return the expected success page.");
+
+    const legacy = smokePostForm_(endpoint, {
+      fullName: "PUI89 Synthetic Smoke Test",
+      country: "ZZ-SYNTHETIC-TEST",
+      role: "Test only",
+      intendedUse: "Live endpoint verification",
+      privacyConsent: "yes",
+      companyWebsite: ""
+    });
+    smokeAssert_(legacy.httpCode === 200 && /interest was recorded/i.test(legacy.body),
+      "Legacy URL-encoded form did not return the expected success page.");
+
     matchingRows = smokeFindRows_(sheet, noteColumn, marker);
-    smokeAssert_(matchingRows.length === 2, "Expected exactly two persisted synthetic submissions; found " + matchingRows.length + ".");
+    smokeAssert_(matchingRows.length === 4, "Expected four marker-tagged persisted rows (two JSON plus EN/TH forms); found " + matchingRows.length + ".");
     rowsToDelete = matchingRows;
+
+    const headerMap = {};
+    headerValues.forEach((header, index) => { headerMap[header] = index + 1; });
+    const rows = sheet.getRange(2, 1, sheet.getLastRow() - 1, sheet.getLastColumn()).getValues();
+    const enRow = rows.find(row => String(row[noteColumn - 1]).indexOf(marker + "-FORM-EN") === 0);
+    const thRow = rows.find(row => String(row[noteColumn - 1]).indexOf(marker + "-FORM-TH") === 0);
+    smokeAssert_(!!enRow && enRow[headerMap["Language"] - 1] === "en", "English form language was not persisted.");
+    smokeAssert_(!!thRow && thRow[headerMap["Language"] - 1] === "th", "Thai form language was not persisted.");
+    smokeAssert_(enRow[headerMap["Price interest"] - 1] === "TEST-ONLY", "English form price alias was not persisted.");
+    smokeAssert_(thRow[headerMap["Concern"] - 1] === "TEST-ONLY", "Thai form concern alias was not persisted.");
 
     const sharing = DriveApp.getFileById(spreadsheetId).getSharingAccess();
     smokeAssert_(
@@ -98,17 +143,20 @@ function runPui89LiveSmokeTest() {
       checks: [
         "GET /exec health response",
         "Deployed JSON POST response",
+        "English and Thai URL-encoded form submissions",
+        "Backward-compatible legacy URL-encoded form submission",
         "Real Google Sheets row persistence",
         "Exact private spreadsheet title and Interest tab",
         "Script Properties spreadsheet-ID persistence",
         "Spreadsheet reuse across two submissions",
         "No public or anyone-with-link sharing"
       ],
-      syntheticRowsVerified: 2,
+      syntheticRowsVerified: 4,
       spreadsheetSharingAccess: String(sharing),
       cleanup: "Test rows removed and disposable spreadsheet trashed in finally."
     };
   } finally {
+    spreadsheetId = spreadsheetId || props.getProperty(CONFIG.sheetProperty) || "";
     if (spreadsheetId) {
       try {
         const sheet = SpreadsheetApp.openById(spreadsheetId).getSheetByName(CONFIG.sheetName);
@@ -143,6 +191,17 @@ function smokePost_(endpoint, payload) {
     throw new Error("POST response was not JSON. HTTP " + response.getResponseCode() + ".");
   }
   return { httpCode: response.getResponseCode(), body: body };
+}
+
+function smokePostForm_(endpoint, fields) {
+  const response = UrlFetchApp.fetch(endpoint, {
+    method: "post",
+    contentType: "application/x-www-form-urlencoded",
+    payload: fields,
+    followRedirects: true,
+    muteHttpExceptions: true
+  });
+  return { httpCode: response.getResponseCode(), body: response.getContentText() };
 }
 
 function smokeFindRows_(sheet, noteColumn, marker) {
