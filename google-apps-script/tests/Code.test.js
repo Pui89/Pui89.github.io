@@ -27,7 +27,8 @@ function makeHarness(options = {}) {
     spreadsheetCreated: false,
     spreadsheetCreateCount: 0,
     spreadsheetName: null,
-    openAttempted: false
+    openAttempted: false,
+    failAppendCount: options.failAppendCount || 0
   };
 
   const sheet = {
@@ -64,6 +65,10 @@ function makeHarness(options = {}) {
     },
     setFrozenRows() {},
     appendRow(row) {
+      if (state.failAppendCount > 0) {
+        state.failAppendCount -= 1;
+        throw new Error("synthetic append failure");
+      }
       state.rows.push(row.slice());
       state.appended.push(row.slice());
     }
@@ -298,6 +303,22 @@ test("same email is rate-limited for 60 seconds without storing the raw email in
   assert.deepEqual(parseJsonResponse(second), { ok: false, code: "rate_limited" });
   assert.equal(state.rows.length, 1);
   assert.equal([...state.cache.keys()].some(key => key.includes("repeat@example.com")), false);
+  assert.equal(state.cache.size, 1);
+});
+
+test("failed spreadsheet append does not reserve the email cooldown and retry can succeed", () => {
+  const { context, state } = makeHarness({ failAppendCount: 1 });
+  const payload = {
+    country: "Thailand", email: "retry@example.com", consent: "yes"
+  };
+  const failed = context.doPost(jsonRequest(payload));
+  assert.deepEqual(parseJsonResponse(failed), { ok: false, code: "save_failed" });
+  assert.equal(state.rows.length, 0);
+  assert.equal(state.cache.size, 0);
+
+  const retry = context.doPost(jsonRequest(payload));
+  assert.deepEqual(parseJsonResponse(retry), { ok: true, code: "received" });
+  assert.equal(state.rows.length, 1);
   assert.equal(state.cache.size, 1);
 });
 
