@@ -396,3 +396,40 @@ test("invalid end-customer segment, interest type and quantity are rejected", ()
     assert.equal(state.rows.length, 0);
   }
 });
+
+
+test("new CRM records start in NEW and retain campaign attribution", () => {
+  const { context, state } = makeHarness();
+  const result = context.doPost(jsonRequest({
+    country: "GB", consent: "yes", email: "lead@example.com",
+    sourceChannel: "social", utm_source: "linkedin", utm_medium: "organic",
+    utm_campaign: "ai-home-launch", utm_content: "video-a",
+    utm_term: "home robot", referrer: "https://www.linkedin.com/",
+    landingPage: "https://pui89.github.io/home.html"
+  }));
+  assert.deepEqual(parseJsonResponse(result), { ok: true, code: "received" });
+  const headers = state.headers, row = state.rows[0];
+  assert.equal(row[headers.indexOf("Lead status")], "NEW");
+  assert.equal(row[headers.indexOf("Follow-up due")], "");
+  assert.equal(row[headers.indexOf("Assigned owner")], "");
+  assert.equal(row[headers.indexOf("Source channel")], "social");
+  assert.equal(row[headers.indexOf("UTM source")], "linkedin");
+  assert.equal(row[headers.indexOf("UTM medium")], "organic");
+  assert.equal(row[headers.indexOf("UTM campaign")], "ai-home-launch");
+  assert.equal(row[headers.indexOf("UTM content")], "video-a");
+  assert.equal(row[headers.indexOf("UTM term")], "home robot");
+  assert.equal(row[headers.indexOf("Referrer")], "https://www.linkedin.com/");
+  assert.equal(row[headers.indexOf("Landing page")], "https://pui89.github.io/home.html");
+});
+
+test("customer-supplied CRM status and ownership cannot override operator fields", () => {
+  const { context, state } = makeHarness();
+  context.doPost(jsonRequest({
+    country: "US", consent: "yes", leadStatus: "WON",
+    assignedOwner: "attacker", salesOutcome: "paid"
+  }));
+  const headers = state.headers, row = state.rows[0];
+  assert.equal(row[headers.indexOf("Lead status")], "NEW");
+  assert.equal(row[headers.indexOf("Assigned owner")], "");
+  assert.equal(row[headers.indexOf("Sales outcome")], "");
+});
