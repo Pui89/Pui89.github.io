@@ -483,7 +483,7 @@ test("customer-supplied CRM status and ownership cannot override operator fields
 
 test("each accepted lead gets a unique ID and consent audit metadata", () => {
   const { context, state } = makeHarness();
-  context.Utilities = { getUuid: () => "synthetic-lead-uuid" };
+  context.Utilities.getUuid = () => "synthetic-lead-uuid";
   context.doPost(jsonRequest({
     country: "Thailand", consent: "yes", email: "lead@example.com"
   }));
@@ -495,7 +495,7 @@ test("each accepted lead gets a unique ID and consent audit metadata", () => {
 
 test("source URLs drop query strings and fragments to avoid storing tracking tokens", () => {
   const { context, state } = makeHarness();
-  context.Utilities = { getUuid: () => "synthetic-lead-uuid" };
+  context.Utilities.getUuid = () => "synthetic-lead-uuid";
   context.doPost(jsonRequest({
     country: "Thailand", consent: "yes",
     referrer: "https://example.com/article?email=private@example.com#section",
@@ -508,7 +508,7 @@ test("source URLs drop query strings and fragments to avoid storing tracking tok
 
 test("invalid source URL schemes are not stored", () => {
   const { context, state } = makeHarness();
-  context.Utilities = { getUuid: () => "synthetic-lead-uuid" };
+  context.Utilities.getUuid = () => "synthetic-lead-uuid";
   context.doPost(jsonRequest({
     country: "Thailand", consent: "yes",
     referrer: "javascript:alert(1)",
