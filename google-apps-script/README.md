@@ -12,7 +12,7 @@ Send URL-encoded form fields:
 - `country` (required)
 - `role` (optional)
 - `intendedUse` (optional)
-- `privacyConsent=yes` (required)
+- `purchaseIntent=yes` (optional; identifies a request to be notified when AI HOME is available; requires an email address)\n- `privacyConsent=yes` (required)
 - `companyWebsite` (honeypot; leave blank)
 
 ### JSON v2
@@ -94,3 +94,10 @@ The helper deliberately refuses to run if the interest-sheet ID property already
 
 ## Commercial boundary
 This is an expression-of-interest intake only. It is not an order, pre-order, reservation, payment, or promise of availability/delivery. Any future paid ordering requires separate production, capacity, legal, privacy, payment, cancellation, and refund readiness gates.
+
+
+## Purchase-intent classification
+- Send `purchaseIntent=yes` to classify a submission as `Purchase intent — notify when available` and set the `Purchase intent` column to `yes`.
+- Purchase-intent submissions require a valid email address for future availability notification. Other interest submissions retain the privacy-minimised optional-email policy.
+- This classification is not a sale, order, reservation, pre-order, price commitment, delivery promise, or payment authorization.
+- The EN/TH website CTA is visible, but its registration path remains explicitly inactive until the owner-run live Apps Script / Google Sheets checks pass and the production endpoint is configured. Do not claim that button clicks are being stored before that gate passes.
