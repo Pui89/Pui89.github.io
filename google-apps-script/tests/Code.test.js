@@ -433,3 +433,42 @@ test("customer-supplied CRM status and ownership cannot override operator fields
   assert.equal(row[headers.indexOf("Assigned owner")], "");
   assert.equal(row[headers.indexOf("Sales outcome")], "");
 });
+
+
+test("each accepted lead gets a unique ID and consent audit metadata", () => {
+  const { context, state } = makeHarness();
+  context.Utilities = { getUuid: () => "synthetic-lead-uuid" };
+  context.doPost(jsonRequest({
+    country: "Thailand", consent: "yes", email: "lead@example.com"
+  }));
+  const headers = state.headers, row = state.rows[0];
+  assert.equal(row[headers.indexOf("Lead ID")], "synthetic-lead-uuid");
+  assert.ok(row[headers.indexOf("Consent timestamp")] instanceof Date);
+  assert.equal(row[headers.indexOf("Privacy notice version")], "2026-12-30-v1");
+});
+
+test("source URLs drop query strings and fragments to avoid storing tracking tokens", () => {
+  const { context, state } = makeHarness();
+  context.Utilities = { getUuid: () => "synthetic-lead-uuid" };
+  context.doPost(jsonRequest({
+    country: "Thailand", consent: "yes",
+    referrer: "https://example.com/article?email=private@example.com#section",
+    landingPage: "https://pui89.github.io/home.html?token=secret&utm_source=search"
+  }));
+  const headers = state.headers, row = state.rows[0];
+  assert.equal(row[headers.indexOf("Referrer")], "https://example.com/article");
+  assert.equal(row[headers.indexOf("Landing page")], "https://pui89.github.io/home.html");
+});
+
+test("invalid source URL schemes are not stored", () => {
+  const { context, state } = makeHarness();
+  context.Utilities = { getUuid: () => "synthetic-lead-uuid" };
+  context.doPost(jsonRequest({
+    country: "Thailand", consent: "yes",
+    referrer: "javascript:alert(1)",
+    landingPage: "data:text/html,unsafe"
+  }));
+  const headers = state.headers, row = state.rows[0];
+  assert.equal(row[headers.indexOf("Referrer")], "");
+  assert.equal(row[headers.indexOf("Landing page")], "");
+});
