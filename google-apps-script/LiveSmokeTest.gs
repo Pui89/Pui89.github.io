@@ -40,6 +40,8 @@ function runPui89LiveSmokeTest() {
     const getBody = getResponse.getContentText();
     smokeAssert_(getCode === 200, "GET /exec returned HTTP " + getCode);
     smokeAssert_(getBody.indexOf("Endpoint online") !== -1, "GET /exec did not return the expected endpoint health text.");
+    smokeAssert_(getBody.indexOf("PUI89_TEST_ENVIRONMENT") !== -1,
+      "Target endpoint is not explicitly marked as a disposable test deployment. No POST requests were sent.");
 
     const payload = {
       country: "ZZ-SYNTHETIC-TEST",
