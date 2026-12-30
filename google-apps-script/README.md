@@ -102,15 +102,15 @@ This is an expression-of-interest intake only. It is not an order, pre-order, re
 - This classification is not a sale, order, reservation, pre-order, price commitment, delivery promise, or payment authorization.
 - The EN/TH website CTA is visible, but its registration path remains explicitly inactive until the owner-run live Apps Script / Google Sheets checks pass and the production endpoint is configured. Do not claim that button clicks are being stored before that gate passes.
 
-## Worldwide commercial-interest data model (v1)
+## Worldwide direct-customer data model (v2)
 
-Six customer segments: homeowner_family, housekeeper_home_caretaker, office_company, condominium_juristic_person, building_management_company, distributor_agent.
+Five end-customer segments: homeowner_family, housekeeper_home_caretaker, office_company, condominium_juristic_person, building_management_company. Housekeepers/home caretakers are daily users and influencers; they are not assumed to be purchase decision-makers.
 
-Interest types: buy_when_available, organization_information, distributor_opportunity.
+Interest types: buy_when_available, organization_information. PUI89 is the direct seller and customer-contracting party. The system does not recruit distributors, agents, resellers, marketplace sellers or sales intermediaries.
 
-Optional fields: interestedQuantity (whole number 1–100000), organizationName, organizationRequest=yes, distributorInterest=yes. Country is not hard-coded to Thailand; use ISO 3166-1 alpha-2 country codes in the UI where practical while preserving compatibility with legacy submissions.
+Optional fields: interestedQuantity (whole number 1–100000), organizationName, organizationRequest=yes. Country is not hard-coded to Thailand; use ISO 3166-1 alpha-2 country codes in the UI where practical while preserving compatibility with legacy submissions.
 
-The server validates segment and interest values. Distributor interest is rejected unless customer type is distributor_agent. These fields record interest only and do not create a quote, order, allocation, partner appointment or commercial commitment.
+The server validates the five end-customer segments and two direct-interest values. Former distributor/agent segment values, opportunity types and positive distributor application fields are rejected. Any historical spreadsheet column named `Distributor interest` is left untouched for audit/history compatibility, but the new backend no longer adds to or writes to that column. These fields record interest only and do not create a quote, order, reservation, pre-order or payment.
 
 ## Commercial readiness gates
 
@@ -122,7 +122,7 @@ The server validates segment and interest values. Distributor interest is reject
 6. Pilot: start only after product, compliance, supply and support gates pass; define cohort, service levels, warranty and returns.
 7. Scale: expand country by country only when local compliance, import route, service, spares and customer outcomes are measurable.
 
-Monthly metrics: qualified opt-in leads by country/segment; decision-maker share; organization and distributor enquiries; quantity distribution (not forecast sales); discovery-to-qualified conversion; willingness-to-pay evidence; BOM/COO verification; prototype test closure; landed cost and gross margin; pilot uptime, defects and repair turnaround.
+Monthly metrics: qualified opt-in end-customer leads by country/segment; decision-maker share; organization enquiries; quantity distribution (not forecast sales); discovery-to-qualified conversion; willingness-to-pay evidence; direct-sales conversion; delivery performance; warranty/support response; BOM/COO verification; prototype test closure; landed cost and gross margin; pilot uptime, defects and repair turnaround.
 
 Before public collection, publish a privacy notice covering controller identity/contact, purpose, legal basis, retention, processors/transfers, rights and deletion route for applicable jurisdictions. Collect only necessary data; keep organization name optional. Add rate limiting, abuse monitoring and a deletion workflow. The honeypot is only a basic spam control.
 
