@@ -127,3 +127,22 @@ Monthly metrics: qualified opt-in end-customer leads by country/segment; decisio
 Before public collection, publish a privacy notice covering controller identity/contact, purpose, legal basis, retention, processors/transfers, rights and deletion route for applicable jurisdictions. Collect only necessary data; keep organization name optional. Add rate limiting, abuse monitoring and a deletion workflow. The honeypot is only a basic spam control.
 
 Release status: repository schema and tests only. Live Apps Script deployment, production /exec, real spreadsheet writes, privacy/legal review and public activation remain unverified and blocked pending owner-authorized checks.
+
+## Lightweight sales CRM and acquisition tracking
+
+The same private `Interest` tab is the first-stage CRM; no separate paid CRM is required.
+
+Each accepted record receives `Lead status = NEW`. The backend also captures optional acquisition fields when supplied: `sourceChannel`, `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term`, `referrer`, and `landingPage`. These fields help attribute leads to search, video, social, referral, or campaign links. Missing attribution stays blank; it is never guessed.
+
+The following columns are reserved for PUI89 operators and are deliberately not accepted from customer payloads: `Lead status`, `Follow-up due`, `Assigned owner`, `Last contact date`, and `Sales outcome`. Update these manually in the private sheet. Suggested simple status vocabulary:
+
+- `NEW` — received; not reviewed.
+- `REVIEW` — check customer type, country, use case and quantity.
+- `FOLLOW_UP` — PUI89 needs to contact the customer.
+- `WAITING_PRODUCT` — customer asked to be updated when the product is ready.
+- `READY_FOR_QUOTE` — information request can be handled when an approved price and quotation process exist.
+- `CLOSED_NO_ACTION` — duplicate, invalid, withdrawn or no further action.
+
+Minimum daily routine: review NEW records, assign an owner, set a follow-up date only when needed, record the contact date, and update the status. Keep the sheet private and restrict access to the smallest authorised operator group. Do not place payment-card, identity-document or other unnecessary sensitive data in notes.
+
+This is a lightweight lead tracker, not a full CRM, automated email system, order-management system, payment gateway, accounting system or warranty platform. The `READY_FOR_QUOTE` status is a preparation marker only; quotations, orders, payments, receipts, product registration, warranty and repair remain inactive until separately implemented and verified.
