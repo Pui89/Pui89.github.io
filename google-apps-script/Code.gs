@@ -31,7 +31,8 @@ const HEADERS = [
   "Additional note",
   "Language",
   "Consent",
-  "Record type"
+  "Record type",
+  "Purchase intent"
 ];
 
 function doGet() {
@@ -74,6 +75,7 @@ function doPost(e) {
   const note = clean_(p.note, 1000);
   const lang = clean_(first_(p, ["lang", "language"]), 10).toLowerCase();
   const consent = String(first_(p, ["privacyConsent", "consent"]) || "");
+  const purchaseIntent = String(first_(p, ["purchaseIntent", "purchase_intent"]) || "").toLowerCase() === "yes";
 
   // Name and email are optional in the privacy-minimised global interest survey.
   if (!country || consent !== "yes") {
@@ -105,7 +107,8 @@ function doPost(e) {
       "Additional note": safeCell_(note),
       "Language": safeCell_(lang),
       "Consent": "yes",
-      "Record type": "Expression of interest only"
+      "Record type": purchaseIntent ? "Purchase intent — notify when available" : "Expression of interest only",
+      "Purchase intent": purchaseIntent ? "yes" : "no"
     };
     Object.keys(record).forEach(header => {
       const column = headers[header];
@@ -113,7 +116,9 @@ function doPost(e) {
     });
     sheet.appendRow(values);
     return response_(isJson, true, "received",
-      "Your expression of interest has been received. This is not an order or pre-order. No payment has been taken.");
+      purchaseIntent
+        ? "Your purchase interest has been recorded. PUI89 may contact you when AI HOME is available. This is not an order or pre-order. No payment has been taken."
+        : "Your expression of interest has been received. This is not an order or pre-order. No payment has been taken.");
   } catch (err) {
     console.error("PUI89 Global Interest save failed: " + err);
     return response_(isJson, false, "save_failed",
