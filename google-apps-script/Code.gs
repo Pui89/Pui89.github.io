@@ -259,7 +259,7 @@ function clean_(value, maxLength) {
 /** Keep only an HTTP(S) origin and path; strip query strings/fragments that may contain personal tokens. */
 function cleanUrl_(value) {
   const raw = clean_(value, 1000);
-  const match = raw.match(/^(https?:\\/\\/[^\\/?#]+(?:\\/[^?#]*)?)/i);
+  const match = raw.match(/^(https?:\\/\\/[^/?#]+(?:\\/[^?#]*)?)/i);
   return match ? match[1].slice(0, 500) : "";
 }
 
