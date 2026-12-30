@@ -76,3 +76,35 @@ No checkout, price calculation, quote PDF, contract signing, payment collection,
 - Google Apps Script + private Google Sheets for the initial intake/lead tracker, subject to owner authorisation and live verification.
 - GitHub repository for source code, tests and public technical documentation only; never store customer records or spreadsheet credentials there.
 - No paid CRM, paid API, cloud server or subscription is required by this design.
+
+
+## Founder-first operation and prevention
+
+Operate with one private `Interest` sheet and one founder-owner until the workload justifies more. Avoid paid CRM, paid integrations and duplicate databases. Google Apps Script and Sheets are free-first tools, but remain subject to provider quotas, policies and service availability; do not promise unlimited use or guaranteed uptime.
+
+### Daily 10-minute checklist
+1. Filter the sheet to `NEW`.
+2. Review country, customer type, use case and quantity.
+3. Mark `REVIEW` or `FOLLOW_UP`; enter a due date only when needed.
+4. Contact directly using the consented channel.
+5. Record last contact date and a short, non-sensitive outcome.
+6. Use `WAITING_PRODUCT` until product readiness is approved. Do not quote or promise delivery based only on an interest record.
+
+### Security and resilience
+- Founder-controlled Google account, 2-Step Verification and updated recovery options.
+- Private spreadsheet; no public link sharing. Never put customer data, sheet IDs, deployment URLs with secrets, credentials or Script Properties in the public repository.
+- Monthly review of sharing and account security activity; remove unneeded access.
+- Synthetic-only testing. Keep the public form closed until production endpoint, real write, privacy controls and bilingual end-to-end checks are proven.
+- Current honeypot, validation and payload limits are basic spam safeguards only. No CAPTCHA, IP rate limit or automatic bot defence is claimed.
+- If the configured sheet is inaccessible, stop safely and investigate; do not silently create another sheet.
+- If data is exposed, changed without permission or lost: pause intake, restrict access, preserve evidence, assess impact, rotate affected credentials, and follow the incident process required by applicable law.
+- Keep a restricted manual recovery copy in the founder's private Drive at a controlled interval and test restore access. Retain and delete backups according to the approved policy.
+
+### Privacy decisions before launch
+- Publish actual EN/TH privacy notices with responsible-party identity/contact, purpose, legal basis where applicable, retention, sharing/transfers, rights and deletion route.
+- Set a documented retention period before launch. A 12-month inactive-lead review is a possible starting proposal only; confirm it against Thai PDPA and the laws of target markets.
+- Lead ID, consent timestamp and privacy-notice version are recorded for traceability.
+- Founder can use Lead ID/email to locate records and process corrections/deletion requests manually; do not claim automated deletion until built and tested.
+
+### Explicit MVP limits
+No automatic founder notification, duplicate-person matching, scheduled reminders, automated export/backup, automated deletion, CAPTCHA, IP rate limiting, checkout, quotation generation, payment, receipt, shipping, warranty or repair system. Do not turn these on or advertise them as active. Add them only when they reduce a proven founder workload and remain free or have an explicitly approved cost.
