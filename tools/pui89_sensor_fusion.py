@@ -74,10 +74,12 @@ def assess_observations(observations: list[dict[str, Any]], *,
         decision = "SAFE_HOLD"
     elif conflicts:
         decision = "REQUEST_HUMAN_REVIEW"
+    elif rejected:
+        # Any rejected evidence makes the assessment fail closed, even when
+        # that rejection also leaves a required modality uncovered.
+        decision = "SAFE_HOLD"
     elif missing:
         decision = "REQUEST_EVIDENCE"
-    elif rejected:
-        decision = "SAFE_HOLD"
     else:
         decision = "CONTINUE"
     return {

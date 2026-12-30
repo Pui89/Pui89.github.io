@@ -1,0 +1,34 @@
+name: PUI89 Global Interest Regression
+
+on:
+  pull_request:
+    paths:
+      - "google-apps-script/**"
+      - ".github/workflows/global-interest-regression.yml"
+  push:
+    branches:
+      - "gpt/global-interest-unified-backend-20261230"
+    paths:
+      - "google-apps-script/**"
+      - ".github/workflows/global-interest-regression.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  node-regression:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "24"
+      - name: Parse Apps Script production and live-smoke sources
+        run: |
+          node --check --input-type=commonjs < google-apps-script/Code.gs
+          node --check --input-type=commonjs < google-apps-script/LiveSmokeTest.gs
+      - name: Run Apps Script mock regression suite
+        run: node --test google-apps-script/tests/Code.test.js
