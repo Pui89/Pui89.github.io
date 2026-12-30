@@ -41,6 +41,12 @@ class SensorFusionTests(unittest.TestCase):
         item["observed_at"] = "2026-10-31T11:59:00"
         result = self.assess([item, obs("2", "lidar")])
         self.assertEqual(result["rejected_observations"][0]["reason"], "invalid_timestamp")
+        self.assertEqual(result["decision"], "SAFE_HOLD")
+
+    def test_invalid_quality_fails_closed(self):
+        result = self.assess([obs("1", "camera", quality="UNKNOWN"), obs("2", "lidar")])
+        self.assertEqual(result["rejected_observations"][0]["reason"], "invalid_quality")
+        self.assertEqual(result["decision"], "SAFE_HOLD")
 
     def test_no_actuation_or_calibration_claim(self):
         result = self.assess([obs("1", "camera"), obs("2", "lidar")])
