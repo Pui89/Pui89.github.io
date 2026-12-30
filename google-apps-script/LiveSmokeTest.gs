@@ -112,6 +112,7 @@ function runPui89LiveSmokeTest() {
       country: "ZZ-SYNTHETIC-TEST",
       role: "Test only",
       intendedUse: "Live endpoint verification",
+      note: marker + "-LEGACY",
       privacyConsent: "yes",
       companyWebsite: ""
     });
@@ -119,7 +120,7 @@ function runPui89LiveSmokeTest() {
       "Legacy URL-encoded form did not return the expected success page.");
 
     matchingRows = smokeFindRows_(sheet, noteColumn, marker);
-    smokeAssert_(matchingRows.length === 4, "Expected four marker-tagged persisted rows (two JSON plus EN/TH forms); found " + matchingRows.length + ".");
+    smokeAssert_(matchingRows.length === 4, "Expected four marker-tagged persisted rows (two JSON, EN/TH forms and legacy form); found " + matchingRows.length + ".");
     rowsToDelete = matchingRows;
 
     const headerMap = {};
