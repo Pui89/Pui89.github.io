@@ -12,7 +12,8 @@ Send URL-encoded form fields:
 - `country` (required)
 - `role` (optional)
 - `intendedUse` (optional)
-- `purchaseIntent=yes` (optional; identifies a request to be notified when AI HOME is available; requires an email address)\n- `privacyConsent=yes` (required)
+- `purchaseIntent=yes` (optional; identifies a request to be notified when AI HOME is available; requires an email address)
+- `privacyConsent=yes` (required)
 - `companyWebsite` (honeypot; leave blank)
 
 ### JSON v2
