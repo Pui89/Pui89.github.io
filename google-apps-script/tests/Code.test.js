@@ -21,6 +21,7 @@ function makeHarness(options = {}) {
     headers: options.headers ? options.headers.slice() : [],
     sheetCreated: false,
     appended: [],
+    cache: new Map(),
     properties: { ...(options.scriptProperties || {}), ...(options.sheetId ? { PUI89_AI_HOME_INTEREST_SHEET_ID: options.sheetId } : {}) },
     lockAcquired: options.lockAcquired !== false,
     spreadsheetCreated: false,
@@ -76,7 +77,29 @@ function makeHarness(options = {}) {
 
   const context = {
     console: { error() {} },
-    Utilities: { getUuid() { return "mock-lead-" + (state.rows.length + 1); } },
+    Utilities: {
+      getUuid() { return "mock-lead-" + (state.rows.length + 1); },
+      DigestAlgorithm: { SHA_256: "SHA_256" },
+      Charset: { UTF_8: "UTF_8" },
+      computeDigest(algorithm, value) {
+        assert.equal(algorithm, "SHA_256");
+        const input = String(value);
+        return Array.from({ length: 32 }, (_, i) =>
+          (input.charCodeAt(i % input.length) + i) & 0xff
+        );
+      }
+    },
+    CacheService: {
+      getScriptCache() {
+        return {
+          get(key) { return state.cache.has(key) ? state.cache.get(key) : null; },
+          put(key, value, seconds) {
+            assert.equal(seconds, 60);
+            state.cache.set(key, value);
+          }
+        };
+      }
+    },
     LockService: {
       getScriptLock() {
         return {
@@ -262,6 +285,20 @@ test("inaccessible configured spreadsheet fails safely without replacement", () 
   assert.equal(state.openAttempted, true);
   assert.equal(state.spreadsheetCreated, false);
   assert.equal(state.rows.length, 0);
+});
+
+test("same email is rate-limited for 60 seconds without storing the raw email in cache", () => {
+  const { context, state } = makeHarness();
+  const payload = {
+    country: "Thailand", email: "repeat@example.com", consent: "yes"
+  };
+  const first = context.doPost(jsonRequest(payload));
+  const second = context.doPost(jsonRequest(payload));
+  assert.deepEqual(parseJsonResponse(first), { ok: true, code: "received" });
+  assert.deepEqual(parseJsonResponse(second), { ok: false, code: "rate_limited" });
+  assert.equal(state.rows.length, 1);
+  assert.equal([...state.cache.keys()].some(key => key.includes("repeat@example.com")), false);
+  assert.equal(state.cache.size, 1);
 });
 
 test("invalid email is rejected", () => {
