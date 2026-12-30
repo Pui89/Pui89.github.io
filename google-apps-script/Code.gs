@@ -94,7 +94,7 @@ function doPost(e) {
   if (customerType && allowedSegments.indexOf(customerType) < 0) return response_(isJson, false, "invalid_customer_type", "Please select a valid customer type.");
   if (quantityRaw && (!Number.isSafeInteger(quantity) || quantity < 1 || quantity > 100000)) return response_(isJson, false, "invalid_quantity", "Please enter a whole number from 1 to 100000.");
   if (interestType && allowedInterests.indexOf(interestType) < 0) return response_(isJson, false, "invalid_interest_type", "Please select a valid interest type.");
-  if (distributorInterest && customerType && customerType !== "distributor_agent") return response_(isJson, false, "invalid_distributor_segment", "Distributor interest requires the distributor/agent segment.");
+  if (distributorInterest && customerType !== "distributor_agent") return response_(isJson, false, "invalid_distributor_segment", "Distributor interest requires the distributor/agent segment.");
 
   // Name and email are optional in the privacy-minimised global interest survey.
   if (!country || consent !== "yes") {
