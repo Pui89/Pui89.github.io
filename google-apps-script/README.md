@@ -82,7 +82,7 @@ The repository also includes `LiveSmokeTest.gs`. This is an owner-run verificati
 
 1. Create a separate Apps Script project and copy in the current `Code.gs` plus `LiveSmokeTest.gs`.
 2. Confirm the test project's Script Properties do not contain `PUI89_AI_HOME_INTEREST_SHEET_ID`.
-3. Deploy the test project as a Web App (Execute as: Me; choose access deliberately). Save its exact deployed `/exec` URL as Script Property `PUI89_TEST_WEB_APP_URL`.
+3. In the test project, set Script Property `PUI89_TEST_ENVIRONMENT` to the exact value `YES`. Deploy the test project as a Web App (Execute as: Me; choose access deliberately). Save its exact deployed `/exec` URL as Script Property `PUI89_TEST_WEB_APP_URL`. The helper checks for the test-environment marker on GET and aborts before sending any POST if the endpoint is not marked as a test deployment.
 4. Run `runPui89LiveSmokeTest` manually from the Apps Script editor and approve the required Google permissions.
 5. Inspect the execution log/result. A passing run checks the deployed GET response, deployed JSON POST, English and Thai URL-encoded form submissions, the legacy URL-encoded form, four marker-tagged real synthetic rows, private spreadsheet title/tab, Script Properties ID persistence, spreadsheet reuse, and absence of public/anyone-with-link sharing. The legacy compatibility row is also written with synthetic values; the disposable spreadsheet is trashed during cleanup.
 6. The helper removes its synthetic rows, trashes the disposable test spreadsheet, and clears the test spreadsheet ID in `finally`. If cleanup reports an error, inspect the test Drive manually and remove any remaining test artifact.
