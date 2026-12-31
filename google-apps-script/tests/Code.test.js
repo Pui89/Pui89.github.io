@@ -409,7 +409,37 @@ test("purchase intent is recorded separately and requires a contact email", () =
   const row = state.rows[0];
   assert.equal(row[headers.indexOf("Purchase intent")], "yes");
   assert.equal(row[headers.indexOf("Record type")], "Purchase intent — notify when available");
+  assert.equal(row[headers.indexOf("Evidence level")], "E2");
+  assert.equal(row[headers.indexOf("Founder review status")], "PENDING");
+  assert.equal(row[headers.indexOf("Founder reviewed at")], "");
   assert.match(parseJsonResponse(result).code, /received/);
+});
+
+test("quantity, purchase timeframe and buyer role are recorded as provisional evidence only", () => {
+  const { context, state } = makeHarness();
+  const result = context.doPost(jsonRequest({
+    email: "quantity-buyer@example.com", country: "DE", purchaseIntent: "yes",
+    interestedQuantity: "3", purchaseTimeframe: "3_6_months",
+    decisionMakerRole: "joint_decision_maker", priceRange: "EUR 500-700",
+    consent: "yes", founderReviewStatus: "QUALIFIED", evidenceLevel: "E4"
+  }));
+  assert.deepEqual(parseJsonResponse(result), { ok: true, code: "received" });
+  const h = state.headers, row = state.rows[0];
+  assert.equal(row[h.indexOf("Interested quantity")], 3);
+  assert.equal(row[h.indexOf("Purchase timeframe")], "3_6_months");
+  assert.equal(row[h.indexOf("Decision-maker role")], "joint_decision_maker");
+  assert.equal(row[h.indexOf("Price interest")], "EUR 500-700");
+  assert.equal(row[h.indexOf("Evidence level")], "E3");
+  assert.equal(row[h.indexOf("Founder review status")], "PENDING");
+});
+
+test("invalid purchase timeframe and buyer role are rejected", () => {
+  for (const fields of [{ purchaseTimeframe: "tomorrow" }, { decisionMakerRole: "owner_king" }]) {
+    const { context, state } = makeHarness();
+    const result = context.doPost(jsonRequest({ country: "US", consent: "yes", ...fields }));
+    assert.equal(parseJsonResponse(result).ok, false);
+    assert.equal(state.rows.length, 0);
+  }
 });
 
 
