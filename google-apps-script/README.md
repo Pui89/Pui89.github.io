@@ -26,6 +26,8 @@ Send `Content-Type: application/json`:
   "role": "Home user",
   "intendedUse": "Indoor assistance",
   "price": "Expected price range",
+  "purchaseTimeframe": "3_6_months",
+  "decisionMakerRole": "decision_maker",
   "concern": "Privacy and safety",
   "note": "Optional comment",
   "lang": "en",
@@ -52,6 +54,23 @@ JSON responses use `{ "ok": true|false, "code": "..." }`. Form submissions recei
 ## Founder demand qualification
 
 Use [FOUNDER_DEMAND_QUALIFICATION_STANDARD_V1.0](../docs/ai-home-global-interest/FOUNDER_DEMAND_QUALIFICATION_STANDARD_V1.0.md) as the source of truth for distinguishing expressions, stated intent, quantity-stated intent, qualified stated demand and commercially confirmed orders. Only E4 qualified stated demand contributes to the qualified-unit headline; it is still not an order or guarantee. Review evidence and duplicates manually. Do not activate public intake until the privacy and live-integration release gates are closed.
+
+## Purchase evidence and founder dashboard
+
+Additional optional JSON / URL-encoded fields:
+- `purchaseTimeframe`: `0_3_months`, `3_6_months`, `6_12_months`, `over_12_months`, or `not_sure`.
+- `decisionMakerRole`: `decision_maker`, `joint_decision_maker`, `influencer`, `end_user`, `procurement`, or `other`.
+- `interestedQuantity`: positive whole number; validated server-side.
+- `priceRange`: customer-selected price/budget range, retained as stated without interpreting it as an accepted PUI89 selling price.
+
+The backend derives submission evidence levels and never accepts a customer-supplied level or founder approval:
+- E1: expression of interest without explicit purchase intent.
+- E2: explicit direct-purchase intent with contact email.
+- E3: E2 plus a stated positive quantity; units remain provisional.
+- E4: not assigned automatically. A Founder must manually review identity/contact, duplicates, buyer role, country, quantity, timeframe, price range, consent and supporting context, then set `Founder review status` to `QUALIFIED`. The dashboard formula also requires all mandatory fields to be present.
+- E5: not created by this intake; commercial orders must be tracked separately after a lawful, approved ordering process exists.
+
+After the first valid test submission has created the private spreadsheet, the owner may run `setupPui89DemandDashboard()` manually in the Apps Script editor. It creates/refreshes a dedicated `Dashboard` tab with E1/E2/E3 record counts, provisional E3 units, E4 Founder-qualified lead/unit totals, and pending reviews. It does not publish the spreadsheet or activate public intake. Do not mark a lead QUALIFIED until the manual review and duplicate check are complete.
 
 ## Local automated regression tests
 
