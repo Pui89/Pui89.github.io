@@ -19,8 +19,8 @@
       },
       "repo": "Pui89/Coconut-Harvest-AI",
       "stageLabel": {
-        "en": "Implemented",
-        "th": "นำไปใช้ในซอฟต์แวร์แล้ว"
+        "en": "Software / evaluation work documented",
+        "th": "มีหลักฐานงานซอฟต์แวร์และการเตรียมประเมินผล"
       },
       "summary": {
         "en": "Software and evaluation-preparation work is documented. No approved real-image dataset, held-out detector accuracy or physical harvesting validation is established.",
@@ -119,7 +119,7 @@
       },
       "repo": "Pui89/PUI89-All-Terrain-Inspection-Robot",
       "stageLabel": {
-        "en": "Specified",
+        "en": "Requirements specified",
         "th": "กำหนดข้อกำหนดแล้ว"
       },
       "summary": {
@@ -299,8 +299,8 @@
       },
       "repo": "Pui89/AI-Mobile-Assistant-Robot",
       "stageLabel": {
-        "en": "Implemented",
-        "th": "นำไปใช้ในซอฟต์แวร์แล้ว"
+        "en": "Early software foundation",
+        "th": "พื้นฐานซอฟต์แวร์ระยะแรก"
       },
       "summary": {
         "en": "Ground-use four-wheel mobile assistant robot concept with early software foundations. It is not luggage or airline baggage; storage is secondary to supervised mobility and assistance. No built robot or validated mobility is established.",
@@ -390,8 +390,8 @@
       },
       "repo": "Pui89/PUI89-AI-Global-SUV",
       "stageLabel": {
-        "en": "Implemented",
-        "th": "นำไปใช้ในซอฟต์แวร์แล้ว"
+        "en": "Early software foundation",
+        "th": "พื้นฐานซอฟต์แวร์ระยะแรก"
       },
       "summary": {
         "en": "Vehicle concept with early software-only safety and contract scaffolding. AI remains advisory to the human driver; road-water and flood-risk alerts are a proposed requirement. No vehicle integration, road testing or certification is established.",
@@ -482,7 +482,7 @@
       },
       "repo": "Pui89/AI-Step-Through-Scooter",
       "stageLabel": {
-        "en": "Specified",
+        "en": "Requirements specified",
         "th": "กำหนดข้อกำหนดแล้ว"
       },
       "summary": {
