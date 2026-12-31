@@ -1,0 +1,271 @@
+{
+  "schema_version": "2.0",
+  "product_id": "PRODUCT-02",
+  "slug": "sentinel",
+  "name": "PUI89 Sentinel",
+  "product_status": "SPECIFIED",
+  "hardware_status": "NOT YET VERIFIED",
+  "repository_url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot",
+  "specifications": [
+    {
+      "label": {
+        "en": "Form factor",
+        "th": "รูปแบบโครงสร้าง"
+      },
+      "value": {
+        "en": "Quadruped, four articulated legs",
+        "th": "หุ่นยนต์สี่ขา ข้อต่อขาทั้งสี่"
+      },
+      "kind": "Proposed design"
+    },
+    {
+      "label": {
+        "en": "Envelope",
+        "th": "ขนาด"
+      },
+      "value": {
+        "en": "850–1,000 × 450–550 × 550–700 mm (L × W × H; neutral standing)",
+        "th": "850–1,000 × 450–550 × 550–700 มม. (ยาว × กว้าง × สูง; ยืนปกติ)"
+      },
+      "kind": "Preliminary target"
+    },
+    {
+      "label": {
+        "en": "Payload",
+        "th": "น้ำหนักบรรทุก"
+      },
+      "value": {
+        "en": "TBD after gait, centre-of-gravity and thermal analysis",
+        "th": "TBD หลังวิเคราะห์การเดิน จุดศูนย์ถ่วง และความร้อน"
+      },
+      "kind": "Not specified"
+    },
+    {
+      "label": {
+        "en": "Sensing",
+        "th": "เซ็นเซอร์"
+      },
+      "value": {
+        "en": "RGB / depth / thermal / IMU; LiDAR optional subject to integration review",
+        "th": "RGB / Depth / Thermal / IMU; LiDAR เป็นตัวเลือกที่ต้องทบทวนการเชื่อมต่อ"
+      },
+      "kind": "Candidate interfaces"
+    },
+    {
+      "label": {
+        "en": "Environment",
+        "th": "สภาพแวดล้อม"
+      },
+      "value": {
+        "en": "Rough terrain and authorised industrial sites",
+        "th": "พื้นผิวขรุขระและพื้นที่อุตสาหกรรมที่ได้รับอนุญาต"
+      },
+      "kind": "Operating envelope unvalidated"
+    },
+    {
+      "label": {
+        "en": "Ingress / endurance",
+        "th": "การป้องกัน / ระยะเวลาทำงาน"
+      },
+      "value": {
+        "en": "IP rating, battery endurance and operating temperature TBD",
+        "th": "ระดับ IP อายุแบตเตอรี่ และอุณหภูมิทำงานยัง TBD"
+      },
+      "kind": "Not specified"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": {
+        "en": "Product Overview & Value Proposition",
+        "th": "ภาพรวมผลิตภัณฑ์และคุณค่าที่นำเสนอ"
+      },
+      "summary": {
+        "en": "A human-supervised quadruped robot concept for industrial, infrastructure and difficult-access inspection with traceable evidence capture.",
+        "th": "แนวคิดหุ่นยนต์สี่ขาที่มีมนุษย์กำกับ สำหรับตรวจสอบโรงงาน โครงสร้างพื้นฐาน และพื้นที่เข้าถึงยาก พร้อมบันทึกหลักฐานตรวจสอบย้อนหลัง"
+      },
+      "evidence": {
+        "en": "It supports inspection and observation, not enforcement or unsupervised security decisions.",
+        "th": "สนับสนุนการตรวจสอบและสังเกตการณ์ ไม่ใช่ระบบบังคับใช้กฎหมายหรือการตัดสินใจรักษาความปลอดภัยโดยไร้ผู้ควบคุม"
+      },
+      "status": "PROPOSED"
+    },
+    {
+      "id": "engineering",
+      "title": {
+        "en": "Current Engineering Status",
+        "th": "สถานะวิศวกรรมปัจจุบัน"
+      },
+      "summary": {
+        "en": "SPECIFIED — quadruped concept, product architecture and preliminary dimensions; physical locomotion capability is NOT YET VERIFIED.",
+        "th": "SPECIFIED — กำหนดแนวคิดหุ่นยนต์สี่ขา สถาปัตยกรรมผลิตภัณฑ์ และขนาดเบื้องต้นแล้ว ความสามารถการเดินจริงยัง NOT YET VERIFIED"
+      },
+      "evidence": {
+        "en": "A repository software test does not establish gait stability or terrain capability.",
+        "th": "การทดสอบซอฟต์แวร์ใน Repository ไม่ได้ยืนยันเสถียรภาพการเดินหรือความสามารถบนภูมิประเทศจริง"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "hardware",
+      "title": {
+        "en": "Key Hardware & Physical Specifications",
+        "th": "ฮาร์ดแวร์และข้อกำหนดทางกายภาพ"
+      },
+      "summary": {
+        "en": "Four-leg articulated chassis, compute, battery, RGB/depth/thermal sensing and optional LiDAR are proposed interfaces.",
+        "th": "เสนอแชสซีขาสี่ขา ระบบประมวลผล แบตเตอรี่ เซ็นเซอร์ RGB/Depth/Thermal และ LiDAR เสริม"
+      },
+      "evidence": {
+        "en": "Payload, ingress rating, endurance, speed and terrain grade remain TBD until measured.",
+        "th": "Payload, IP Rating, ระยะเวลาทำงาน ความเร็ว และความชันพื้นที่ยัง TBD จนกว่าจะวัดจริง"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "ai",
+      "title": {
+        "en": "AI & Perception Capabilities",
+        "th": "ความสามารถ AI และการรับรู้"
+      },
+      "summary": {
+        "en": "Candidate capabilities include obstacle detection, traversability, terrain classification, thermal anomaly observation, asset inspection and vibration/context analysis.",
+        "th": "ความสามารถที่เสนอ ได้แก่ ตรวจจับสิ่งกีดขวาง ประเมินการผ่านพื้นที่ จำแนกพื้นผิว สังเกตความผิดปกติทางความร้อน ตรวจสอบทรัพย์สิน และวิเคราะห์บริบทการสั่นสะเทือน"
+      },
+      "evidence": {
+        "en": "No autonomous patrol reliability or anomaly-detection accuracy is claimed.",
+        "th": "ยังไม่กล่าวอ้างความน่าเชื่อถือของการลาดตระเวนอัตโนมัติหรือความแม่นยำตรวจจับความผิดปกติ"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "core",
+      "title": {
+        "en": "Shared AI Core Integration",
+        "th": "การเชื่อมต่อ Shared AI Core"
+      },
+      "summary": {
+        "en": "Reuse Shared AI Core video, segmentation, depth/3D, temporal, LiDAR and sensor-health/fusion contracts when compatible and validated.",
+        "th": "ใช้ Video, Segmentation, Depth/3D, Temporal, LiDAR และ Sensor Health/Fusion Contract จาก Shared AI Core เมื่อเข้ากันได้และผ่านการตรวจสอบ"
+      },
+      "evidence": {
+        "en": "The model registry remains authoritative for exact candidate, licence and readiness status.",
+        "th": "ทะเบียนโมเดลกลางเป็นแหล่งอ้างอิงสถานะ Candidate ใบอนุญาต และความพร้อมที่แน่นอน"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "architecture",
+      "title": {
+        "en": "System Architecture & Interfaces",
+        "th": "สถาปัตยกรรมระบบและอินเทอร์เฟซ"
+      },
+      "summary": {
+        "en": "Sensors and health checks → perception/localization → traversability and anomaly proposals → evidence package → operator approval and supervised motion interface.",
+        "th": "เซ็นเซอร์และตรวจสุขภาพระบบ → Perception/Localization → ข้อเสนอการผ่านพื้นที่และความผิดปกติ → ชุดหลักฐาน → ผู้ควบคุมอนุมัติและกำกับการเคลื่อนที่"
+      },
+      "evidence": {
+        "en": "Locomotion controller and safety supervisor remain distinct from AI perception and language models.",
+        "th": "ระบบควบคุมการเดินและ Safety Supervisor ต้องแยกจาก Perception AI และ Language Model"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "safety",
+      "title": {
+        "en": "Safety Architecture & Human-in-the-Loop",
+        "th": "สถาปัตยกรรมความปลอดภัยและมนุษย์ควบคุม"
+      },
+      "summary": {
+        "en": "Deterministic gates cover foothold confidence, slope, slip, obstacle clearance, localization health, battery, thermal limits, communications and human proximity.",
+        "th": "Safety Gate ครอบคลุมความมั่นใจจุดวางเท้า ความชัน การลื่น ระยะสิ่งกีดขวาง สุขภาพ Localization แบตเตอรี่ ขีดจำกัดความร้อน การสื่อสาร และระยะห่างมนุษย์"
+      },
+      "evidence": {
+        "en": "Human operator can stop, take over or recover the robot; faults trigger a conservative stop, not automatic resume.",
+        "th": "ผู้ควบคุมหยุด แทรกแซง หรือกู้คืนหุ่นยนต์ได้ เมื่อเกิดความผิดปกติให้หยุดอย่างปลอดภัย ไม่กลับมาทำงานเอง"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "testing",
+      "title": {
+        "en": "Testing, Benchmarking & Validation",
+        "th": "การทดสอบ Benchmark และการตรวจสอบยืนยัน"
+      },
+      "summary": {
+        "en": "Measure obstacle recall, traversability errors, localization drift, slip/recovery events, thermal anomaly precision, latency and safe-stop response.",
+        "th": "วัด Recall สิ่งกีดขวาง ความผิดพลาดการประเมินเส้นทาง Drift ของ Localization เหตุลื่น/กู้คืน Precision ความผิดปกติความร้อน Latency และการตอบสนอง Safe Stop"
+      },
+      "evidence": {
+        "en": "Terrain tests, payload tests and ingress tests are NOT YET VERIFIED.",
+        "th": "การทดสอบภูมิประเทศ Payload และการป้องกันน้ำ/ฝุ่นยัง NOT YET VERIFIED"
+      },
+      "status": "NOT YET VERIFIED"
+    },
+    {
+      "id": "governance",
+      "title": {
+        "en": "Dataset, Model & IP Governance",
+        "th": "การกำกับดูแล Dataset โมเดล และทรัพย์สินทางปัญญา"
+      },
+      "summary": {
+        "en": "Inspection media and sensor logs require site permission, commercial-use rights, provenance, privacy controls and secure retention.",
+        "th": "ภาพตรวจสอบและ Sensor Log ต้องมีสิทธิจากพื้นที่ สิทธิใช้เชิงพาณิชย์ แหล่งที่มา การคุ้มครองความเป็นส่วนตัว และการเก็บรักษาที่ปลอดภัย"
+      },
+      "evidence": {
+        "en": "No face identification, narcotics screening or enforcement function is part of this product scope.",
+        "th": "ไม่มีการระบุตัวบุคคล คัดกรองยาเสพติด หรือบังคับใช้กฎหมายในขอบเขตผลิตภัณฑ์นี้"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "use",
+      "title": {
+        "en": "Target Use Cases & Operating Environments",
+        "th": "กรณีใช้งานและสภาพแวดล้อมเป้าหมาย"
+      },
+      "summary": {
+        "en": "Authorised factories, utilities, transport infrastructure, construction and selected outdoor inspection zones after site risk review.",
+        "th": "โรงงาน ระบบสาธารณูปโภค โครงสร้างพื้นฐานขนส่ง งานก่อสร้าง และพื้นที่ตรวจสอบกลางแจ้งที่ได้รับอนุญาตหลังประเมินความเสี่ยง"
+      },
+      "evidence": {
+        "en": "All-terrain is an engineering ambition, not a guarantee for every surface or weather condition.",
+        "th": "All-terrain เป็นเป้าหมายวิศวกรรม ไม่ใช่การรับประกันทุกพื้นผิวหรือทุกสภาพอากาศ"
+      },
+      "status": "PROPOSED"
+    },
+    {
+      "id": "roadmap",
+      "title": {
+        "en": "Development Roadmap & Readiness",
+        "th": "แผนพัฒนาและความพร้อม"
+      },
+      "summary": {
+        "en": "Requirements and hazard analysis → software perception tests → locomotion simulation → controlled hardware integration → obstacle/terrain test course → supervised site trials.",
+        "th": "ข้อกำหนดและวิเคราะห์อันตราย → ทดสอบ Perception Software → Simulation การเดิน → เชื่อมฮาร์ดแวร์แบบควบคุม → สนามทดสอบสิ่งกีดขวาง/พื้นผิว → ทดลองพื้นที่จริงภายใต้การกำกับ"
+      },
+      "evidence": {
+        "en": "Independent safety assessment and environmental qualification remain future gates.",
+        "th": "การประเมินความปลอดภัยอิสระและทดสอบสภาพแวดล้อมเป็นขั้นตอนอนาคต"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "docs",
+      "title": {
+        "en": "Technical Documentation & Resources",
+        "th": "เอกสารทางเทคนิคและแหล่งข้อมูล"
+      },
+      "summary": {
+        "en": "See the Sentinel repository for quadruped architecture, mobility requirements, safety cases, test plans and evidence records.",
+        "th": "ดู Repository ของ Sentinel สำหรับสถาปัตยกรรมสี่ขา ข้อกำหนดการเคลื่อนที่ Safety Case แผนทดสอบ และบันทึกหลักฐาน"
+      },
+      "evidence": {
+        "en": "Link only versioned, reviewed artefacts; do not infer hardware readiness from diagrams.",
+        "th": "เชื่อมเฉพาะเอกสารที่มีเวอร์ชันและผ่านการทบทวน ห้ามอนุมานความพร้อมฮาร์ดแวร์จากภาพ"
+      },
+      "status": "SPECIFIED"
+    }
+  ]
+}

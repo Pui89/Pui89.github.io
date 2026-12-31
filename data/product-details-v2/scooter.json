@@ -1,0 +1,271 @@
+{
+  "schema_version": "2.0",
+  "product_id": "PRODUCT-06",
+  "slug": "scooter",
+  "name": "PUI89 AI Step-Through Scooter",
+  "product_status": "SPECIFIED",
+  "hardware_status": "NOT YET VERIFIED",
+  "repository_url": "https://github.com/Pui89/AI-Step-Through-Scooter",
+  "specifications": [
+    {
+      "label": {
+        "en": "Vehicle type",
+        "th": "ประเภทยานยนต์"
+      },
+      "value": {
+        "en": "Step-through scooter; petrol-primary Mild Hybrid",
+        "th": "สกูตเตอร์ Step-Through; Mild Hybrid ใช้น้ำมันเป็นหลัก"
+      },
+      "kind": "Design direction"
+    },
+    {
+      "label": {
+        "en": "Envelope",
+        "th": "ขนาดโดยรวม"
+      },
+      "value": {
+        "en": "1,950–2,050 × 700–760 × 1,150–1,250 mm (L × handlebar W × H)",
+        "th": "1,950–2,050 × 700–760 × 1,150–1,250 มม. (ยาว × กว้างแฮนด์ × สูง)"
+      },
+      "kind": "Preliminary target"
+    },
+    {
+      "label": {
+        "en": "Payload",
+        "th": "น้ำหนักบรรทุก"
+      },
+      "value": {
+        "en": "190 kg target",
+        "th": "เป้าหมาย 190 กก."
+      },
+      "kind": "Not validated"
+    },
+    {
+      "label": {
+        "en": "Flood awareness",
+        "th": "การรับรู้ระดับน้ำ"
+      },
+      "value": {
+        "en": "20 cm water-depth awareness target",
+        "th": "เป้าหมายการรับรู้ระดับน้ำ 20 ซม."
+      },
+      "kind": "Warning concept; not wading certification"
+    },
+    {
+      "label": {
+        "en": "AI authority",
+        "th": "อำนาจของ AI"
+      },
+      "value": {
+        "en": "Advisory only; rider controls steering, throttle and braking",
+        "th": "ให้คำแนะนำเท่านั้น; ผู้ขี่ควบคุมพวงมาลัย คันเร่ง และเบรก"
+      },
+      "kind": "Mandatory safety boundary"
+    },
+    {
+      "label": {
+        "en": "Ingress / performance",
+        "th": "การป้องกัน / สมรรถนะ"
+      },
+      "value": {
+        "en": "IP rating, braking, stability and water limits TBD",
+        "th": "ระดับ IP เบรก เสถียรภาพ และขีดจำกัดน้ำยัง TBD"
+      },
+      "kind": "Not specified"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": {
+        "en": "Product Overview & Value Proposition",
+        "th": "ภาพรวมผลิตภัณฑ์และคุณค่าที่นำเสนอ"
+      },
+      "summary": {
+        "en": "A practical step-through scooter concept with rider-centred AI assistance, road-context awareness and a petrol-primary Mild Hybrid direction.",
+        "th": "แนวคิดสกูตเตอร์ Step-Through ใช้งานสะดวก พร้อม AI ช่วยผู้ขับรับรู้สภาพถนนและแนวทาง Mild Hybrid ที่ใช้น้ำมันเป็นระบบหลัก"
+      },
+      "evidence": {
+        "en": "The goal is durable, serviceable everyday mobility; no production or road-ready claim is made.",
+        "th": "เป้าหมายคือการเดินทางประจำวันทนทานและซ่อมบำรุงง่าย ยังไม่กล่าวอ้างว่าผลิตแล้วหรือพร้อมใช้งานบนถนน"
+      },
+      "status": "PROPOSED"
+    },
+    {
+      "id": "engineering",
+      "title": {
+        "en": "Current Engineering Status",
+        "th": "สถานะวิศวกรรมปัจจุบัน"
+      },
+      "summary": {
+        "en": "SPECIFIED — vehicle concept, preliminary packaging, Mild Hybrid direction and rider-assistance boundaries; no road validation is claimed.",
+        "th": "SPECIFIED — กำหนดแนวคิดรถ ขนาดเบื้องต้น แนวทาง Mild Hybrid และขอบเขตระบบช่วยผู้ขับแล้ว ยังไม่กล่าวอ้างการทดสอบถนน"
+      },
+      "evidence": {
+        "en": "Payload and water-awareness values are targets, not measured performance or certification.",
+        "th": "ค่า Payload และการรับรู้ระดับน้ำเป็นเป้าหมาย ไม่ใช่สมรรถนะที่วัดหรือการรับรอง"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "hardware",
+      "title": {
+        "en": "Key Hardware & Physical Specifications",
+        "th": "ฮาร์ดแวร์และข้อกำหนดทางกายภาพ"
+      },
+      "summary": {
+        "en": "Step-through frame, continuous floorboard, petrol-primary Mild Hybrid study, electric assist and rider-facing display are proposed.",
+        "th": "เสนอเฟรม Step-Through พื้นวางเท้าต่อเนื่อง ศึกษาระบบ Mild Hybrid เครื่องยนต์หลักพร้อมระบบไฟฟ้าช่วย และจอแสดงผลผู้ขับ"
+      },
+      "evidence": {
+        "en": "190 kg payload and 20 cm flood-depth awareness are preliminary targets; chassis, braking, stability and ingress require tests.",
+        "th": "Payload 190 กก. และการรับรู้ระดับน้ำ 20 ซม. เป็นเป้าหมายเบื้องต้น ต้องทดสอบแชสซี เบรก เสถียรภาพ และการป้องกันน้ำ"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "ai",
+      "title": {
+        "en": "AI & Perception Capabilities",
+        "th": "ความสามารถ AI และการรับรู้"
+      },
+      "summary": {
+        "en": "Candidate rider assistance includes road-surface cues, hazard alerts, weather/visibility context, read-only vehicle health and water-depth warnings.",
+        "th": "ระบบช่วยผู้ขับที่เสนอ ได้แก่ สัญญาณสภาพผิวถนน แจ้งเตือนอันตราย บริบทอากาศ/ทัศนวิสัย สุขภาพรถแบบอ่านอย่างเดียว และเตือนระดับน้ำ"
+      },
+      "evidence": {
+        "en": "AI alerts do not establish safe riding conditions or guarantee hazard detection.",
+        "th": "AI Alert ไม่ได้ยืนยันว่าขับขี่ปลอดภัยหรือรับประกันการตรวจจับอันตราย"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "core",
+      "title": {
+        "en": "Shared AI Core Integration",
+        "th": "การเชื่อมต่อ Shared AI Core"
+      },
+      "summary": {
+        "en": "Reuse Shared AI Core video, detection, segmentation, depth, temporal, sensor-health, anomaly and uncertainty contracts as task-appropriate.",
+        "th": "ใช้ Video, Detection, Segmentation, Depth, Temporal, Sensor Health, Anomaly และ Uncertainty Contract จาก Shared AI Core ตามความเหมาะสมของงาน"
+      },
+      "evidence": {
+        "en": "Model/task routing must match motorcycle vibration, road and rider context; exact models require rights and benchmark gates.",
+        "th": "การ Route โมเดล/งานต้องตรงกับบริบทการสั่นสะเทือน รถ และผู้ขับ โมเดลจริงต้องผ่าน Gate สิทธิและ Benchmark"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "architecture",
+      "title": {
+        "en": "System Architecture & Interfaces",
+        "th": "สถาปัตยกรรมระบบและอินเทอร์เฟซ"
+      },
+      "summary": {
+        "en": "Read-only sensors → road/rider context → risk and uncertainty estimate → deterministic alert gate → rider display/audio.",
+        "th": "เซ็นเซอร์อ่านอย่างเดียว → บริบทถนน/ผู้ขับ → ประเมินความเสี่ยงและความไม่แน่นอน → Deterministic Alert Gate → จอ/เสียงแจ้งผู้ขับ"
+      },
+      "evidence": {
+        "en": "No AI actuation of steering, throttle, braking, engine or hybrid power controls.",
+        "th": "AI ไม่มีอำนาจสั่งพวงมาลัย คันเร่ง เบรก เครื่องยนต์ หรือระบบควบคุม Hybrid"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "safety",
+      "title": {
+        "en": "Safety Architecture & Human-in-the-Loop",
+        "th": "สถาปัตยกรรมความปลอดภัยและมนุษย์ควบคุม"
+      },
+      "summary": {
+        "en": "Gates cover sensor health, weather/visibility, water measurement confidence, alert latency, rider distraction and electrical faults.",
+        "th": "Gate ครอบคลุมสุขภาพเซ็นเซอร์ อากาศ/ทัศนวิสัย ความมั่นใจการวัดระดับน้ำ Latency แจ้งเตือน การรบกวนผู้ขับ และความผิดปกติไฟฟ้า"
+      },
+      "evidence": {
+        "en": "Rider retains 100% control of steering, throttle and braking; warnings are advisory only.",
+        "th": "ผู้ขับควบคุมพวงมาลัย คันเร่ง และเบรก 100% คำเตือนเป็นเพียงคำแนะนำ"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "testing",
+      "title": {
+        "en": "Testing, Benchmarking & Validation",
+        "th": "การทดสอบ Benchmark และการตรวจสอบยืนยัน"
+      },
+      "summary": {
+        "en": "Measure hazard detection, water-depth measurement error, false alerts, vibration anomaly performance, warning latency, braking and stability.",
+        "th": "วัดการตรวจจับอันตราย ความคลาดเคลื่อนวัดระดับน้ำ False Alert สมรรถนะตรวจจับความผิดปกติการสั่นสะเทือน Latency แจ้งเตือน เบรก และเสถียรภาพ"
+      },
+      "evidence": {
+        "en": "No 190 kg payload, 20 cm water operation, braking or road-safety result is verified yet.",
+        "th": "ยังไม่มีผลยืนยัน Payload 190 กก. การใช้งานในน้ำ 20 ซม. เบรก หรือความปลอดภัยบนถนน"
+      },
+      "status": "NOT YET VERIFIED"
+    },
+    {
+      "id": "governance",
+      "title": {
+        "en": "Dataset, Model & IP Governance",
+        "th": "การกำกับดูแล Dataset โมเดล และทรัพย์สินทางปัญญา"
+      },
+      "summary": {
+        "en": "Use commercial-use-cleared road and vibration data; obtain lawful road-test permissions and protect rider/vehicle identifiers.",
+        "th": "ใช้ข้อมูลถนนและการสั่นสะเทือนที่มีสิทธิใช้เชิงพาณิชย์ ขออนุญาตทดสอบถนนตามกฎหมาย และปกป้องตัวระบุผู้ขับ/รถ"
+      },
+      "evidence": {
+        "en": "No unapproved vehicle telemetry, proprietary interfaces or prohibited-origin/controlled components.",
+        "th": "ห้ามใช้ Telemetry หรืออินเทอร์เฟซกรรมสิทธิ์ที่ไม่ได้รับอนุญาต และชิ้นส่วนจากแหล่งกำเนิด/ควบคุมที่ห้าม"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "use",
+      "title": {
+        "en": "Target Use Cases & Operating Environments",
+        "th": "กรณีใช้งานและสภาพแวดล้อมเป้าหมาย"
+      },
+      "summary": {
+        "en": "Daily commuting, urban roads and selected wet-road/flood-awareness contexts within the validated vehicle and rider limits.",
+        "th": "การเดินทางประจำวัน ถนนในเมือง และบริบทถนนเปียก/รับรู้ความเสี่ยงน้ำท่วม ภายในขีดจำกัดรถและผู้ขับที่ผ่านการตรวจสอบ"
+      },
+      "evidence": {
+        "en": "Water-depth warning is not permission to enter floodwater; rider must avoid unsafe conditions.",
+        "th": "การเตือนระดับน้ำไม่ใช่การอนุญาตให้ขับลงน้ำท่วม ผู้ขับต้องหลีกเลี่ยงสภาพที่ไม่ปลอดภัย"
+      },
+      "status": "PROPOSED"
+    },
+    {
+      "id": "roadmap",
+      "title": {
+        "en": "Development Roadmap & Readiness",
+        "th": "แผนพัฒนาและความพร้อม"
+      },
+      "summary": {
+        "en": "Freeze rider requirements → sensor/perception baseline → vibration and water-sensing tests → vehicle integration → closed-course tests → regulatory and field validation.",
+        "th": "กำหนดข้อกำหนดผู้ขับ → Baseline เซ็นเซอร์/Perception → ทดสอบการสั่นสะเทือนและวัดน้ำ → เชื่อมระบบรถ → ทดสอบสนามปิด → ตรวจสอบกฎระเบียบและภาคสนาม"
+      },
+      "evidence": {
+        "en": "Production, homologation and customer use require separate engineering release.",
+        "th": "การผลิต การรับรองแบบ และใช้งานกับลูกค้าต้องผ่านการอนุมัติวิศวกรรมแยกต่างหาก"
+      },
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "docs",
+      "title": {
+        "en": "Technical Documentation & Resources",
+        "th": "เอกสารทางเทคนิคและแหล่งข้อมูล"
+      },
+      "summary": {
+        "en": "See the Scooter repository for the vehicle specification, Mild Hybrid study, AI advisory architecture, vibration research and verification plans.",
+        "th": "ดู Repository ของ Scooter สำหรับสเปกรถ การศึกษา Mild Hybrid สถาปัตยกรรม AI ให้คำแนะนำ งานวิจัยการสั่นสะเทือน และแผนตรวจสอบ"
+      },
+      "evidence": {
+        "en": "Clearly distinguish water-awareness alerts from certified water-crossing capability.",
+        "th": "แยกการแจ้งเตือนระดับน้ำออกจากความสามารถลุยน้ำที่ผ่านการรับรองอย่างชัดเจน"
+      },
+      "status": "SPECIFIED"
+    }
+  ]
+}
