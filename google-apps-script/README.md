@@ -49,6 +49,10 @@ JSON responses use `{ "ok": true|false, "code": "..." }`. Form submissions recei
 - A script lock serializes writes.
 - If a configured spreadsheet cannot be opened, the script fails safely instead of silently creating a second spreadsheet.
 
+## Founder demand qualification
+
+Use [FOUNDER_DEMAND_QUALIFICATION_STANDARD_V1.0](../docs/ai-home-global-interest/FOUNDER_DEMAND_QUALIFICATION_STANDARD_V1.0.md) as the source of truth for distinguishing expressions, stated intent, quantity-stated intent, qualified stated demand and commercially confirmed orders. Only E4 qualified stated demand contributes to the qualified-unit headline; it is still not an order or guarantee. Review evidence and duplicates manually. Do not activate public intake until the privacy and live-integration release gates are closed.
+
 ## Local automated regression tests
 
 The dependency-free Node.js test harness uses only built-in modules and mocked Apps Script services. From the repository root, run:
