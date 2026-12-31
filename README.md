@@ -139,4 +139,9 @@ Collaboration should have a clear scope, responsibilities, evidence expectations
 - Check licences and commercial-use rights before adopting software, datasets, models or media.
 - Do not report PASS, validation, certification or production readiness without the required evidence and review.
 
+
+## AI HOME — public engineering status
+
+The public AI HOME status is **early software foundation / Engineering HOLD / Physical EVT not started**. The 3/10 completed-gate count is a register count, not 30% product completion. The Rev X2 exported STL remains 42 mm below the 304 mm nominal height target; ten BOM/assembly subsystem placeholders remain; exact approved MPNs and verified non-China COO/ownership-control evidence are not established. No physical prototype, integrated sensor suite, physical privacy/safety validation, manufacturing release, sales or pre-orders are claimed. See the [English capability and evidence matrix](https://pui89.github.io/ai-home-evidence.html) and [Thai matrix](https://pui89.github.io/ai-home-evidence-th.html). The 150 m² per-floor figure is an unvalidated planning target, not a coverage guarantee.
+
 **PUI89 principle: From AI Projects to AI Products. Build. Prove. Deliver.**
