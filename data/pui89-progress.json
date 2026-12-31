@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-24",
+  "asOf": "2026-12-31",
   "title": {
     "en": "PUI89 Development Observatory",
     "th": "ศูนย์ติดตามการพัฒนา PUI89"
@@ -27,12 +27,12 @@
         "th": "มีหลักฐานงานซอฟต์แวร์และการเตรียมประเมินผล แต่ยังไม่มีชุดภาพจริงที่อนุมัติ ผลความแม่นยำจากชุดทดสอบแยก หรือการยืนยันระบบเก็บเกี่ยวทางกายภาพ"
       },
       "next": {
-        "en": "Create the dataset manifest and licence record; obtain rights-cleared images, human-reviewed labels and leakage-safe splits; then run reproducible CPU evaluation and report per-class Precision, Recall, F1 and failure cases.",
-        "th": "จัดทำ Dataset Manifest และ Licence Record ใช้ภาพที่มีสิทธิ์ชัดเจน ทำป้ายกำกับโดยมนุษย์และแยกชุดข้อมูลโดยป้องกันข้อมูลรั่วไหล จากนั้นประเมินบน CPU อย่างทำซ้ำได้ พร้อมรายงาน Precision, Recall, F1 รายคลาสและกรณีผิดพลาด"
+        "en": "Independently reproduce the 3D run; remove or separately quantify oracle instance-mask ROI dependence; strengthen open-set rejection, calibration and rendering realism; complete C01–C03 robustness/evidence audits and journal-specific novelty review.",
+        "th": "ทำซ้ำการทดลอง 3D โดยอิสระ แก้ไขหรือแยกวัดผลกระทบจากการใช้ oracle instance-mask ROI ปรับปรุง open-set rejection, calibration และความสมจริงของ renderer ให้ครบ ตรวจสอบ robustness/evidence ของ C01–C03 และทบทวน novelty ให้ตรงกับวารสารเป้าหมาย"
       },
       "evidence": {
-        "en": "Documented software tests, benchmark preparation and dataset audit tooling; no approved training dataset or validated field detector. Repository-level quality automation and a daily dataset-evidence audit workflow were added on 20 November 2026; these are process controls, not detector-accuracy or harvesting validation.",
-        "th": "มีบันทึกการทดสอบซอฟต์แวร์ การเตรียม benchmark และเครื่องมือตรวจสอบชุดข้อมูล แต่ยังไม่มีชุดฝึกที่อนุมัติหรือโมเดลที่ผ่านการทดสอบภาคสนาม เมื่อ 20 พ.ย. 2026 มีการเพิ่มระบบตรวจสอบคุณภาพระดับ Repository และ workflow ตรวจสอบหลักฐานชุดข้อมูลรายวัน ซึ่งเป็นเครื่องมือควบคุมกระบวนการ ไม่ใช่ผลยืนยันความแม่นยำของโมเดลหรือการเก็บเกี่ยวจริง"
+        "en": "Current branch research/three-volume-parallel-plan-20261228 is the sole canonical source for PUI89-PSP-C01/C02/C03. The repository records a fresh exploratory synthetic 3D C01 run (seed 20261231) with 300 scene families and 1,500 point-splat scenes, plus family-disjoint evaluation and an exploratory held-out macro-F1 of 0.575. Current-head repository quality, security and verification workflows reported success on the latest portfolio-title update. These are synthetic/software evidence only; independent reproduction, stronger non-oracle evaluation and real-orchard validation remain open. No physical harvesting validation is established.",
+        "th": "branch research/three-volume-parallel-plan-20261228 เป็นแหล่งหลักเพียงแห่งเดียวของงาน PUI89-PSP-C01/C02/C03 มีบันทึกการทดลอง C01 แบบ synthetic 3D รอบใหม่ (seed 20261231) จำนวน 300 scene families และ 1,500 point-splat scenes พร้อมการแบ่งชุดข้อมูลแบบแยก family และผล held-out macro-F1 ระดับ exploratory เท่ากับ 0.575 นอกจากนี้ workflow ด้านคุณภาพ ความปลอดภัย และการตรวจสอบของ repository รายงานผลสำเร็จบนการอัปเดตรายการผลงานล่าสุด ทั้งหมดเป็นหลักฐานด้าน synthetic/software เท่านั้น ยังต้องทำซ้ำอย่างอิสระ ปรับการประเมินที่ไม่พึ่ง oracle และยังไม่มีการยืนยันภาคสนามหรือการเก็บเกี่ยวทางกายภาพ"
       },
       "blockers": {
         "en": "Image reuse rights, source provenance, human label QA, leakage-safe held-out split, CPU metrics and error analysis.",
@@ -58,7 +58,7 @@
           }
         }
       ],
-      "evidenceDate": "2026-11-20",
+      "evidenceDate": "2026-12-30",
       "evidenceLinks": [
         {
           "label": {
@@ -87,6 +87,20 @@
             "th": "ระบบตรวจสอบหลักฐานชุดข้อมูลรายวัน"
           },
           "url": "https://github.com/Pui89/Coconut-Harvest-AI/blob/main/.github/workflows/coconut-dataset-evidence-audit.yml"
+        },
+        {
+          "label": {
+            "en": "Canonical three-paper portfolio commit",
+            "th": "Commit ยืนยันชุดงานวิจัยหลัก 3 เรื่อง"
+          },
+          "url": "https://github.com/Pui89/Coconut-Harvest-AI/commit/bff24f6c0c7b73e7303f62740345088465b20ffc"
+        },
+        {
+          "label": {
+            "en": "C01 current English manuscript",
+            "th": "ต้นฉบับภาษาอังกฤษ C01 ปัจจุบัน"
+          },
+          "url": "https://github.com/Pui89/Coconut-Harvest-AI/blob/research/three-volume-parallel-plan-20261228/research/three-volume/manuscripts/VOLUME_1_MANUSCRIPT_EN.md"
         }
       ],
       "completedGates": [
@@ -113,12 +127,12 @@
         "th": "มีการบันทึกขอบเขตผลิตภัณฑ์และข้อกำหนดทางวิศวกรรมสำหรับหุ่นยนต์สี่ขาสำรวจและตรวจสอบภายใต้การกำกับดูแล พร้อมภารกิจตัวอย่างในคลังสินค้าและเอกสารรูปทรงหุ่นยนต์/กรณีโหลดข้อต่อ ยังไม่มีหุ่นยนต์สี่ขาจริง ชุดเซนเซอร์ที่บูรณาการแล้ว หรือสมรรถนะการเคลื่อนที่ที่ผ่านการยืนยัน"
       },
       "next": {
-        "en": "Complete an authorised site survey; define the mission route, operating envelope, hazards, sensor needs and measurable acceptance criteria; then close mass and actuator budgets before simulation or prototype procurement.",
-        "th": "สำรวจพื้นที่ที่ได้รับอนุญาต กำหนดเส้นทางภารกิจ ขอบเขตการทำงาน อันตราย ความต้องการเซนเซอร์ และเกณฑ์ยอมรับที่วัดผลได้ จากนั้นสรุปงบน้ำหนักและแอคชูเอเตอร์ก่อนการจำลองหรือจัดหาต้นแบบ"
+        "en": "Complete the authorised site survey and close product-specific CAD inputs, geometry, mass and actuator budgets; retain simulation, integrated hardware, bench and field gates as open until evidence exists.",
+        "th": "ดำเนินการสำรวจพื้นที่ที่ได้รับอนุญาตให้ครบ และปิดข้อมูล CAD รูปทรง งบน้ำหนัก และ actuator budget เฉพาะผลิตภัณฑ์ โดยคงประตู simulation, hardware integration, bench test และ field test เป็นงานค้างจนกว่าจะมีหลักฐาน"
       },
       "evidence": {
-        "en": "Documented product scope and engineering requirements; representative warehouse mission profile (PR #224); site-survey worksheet (PR #225, open); robot geometry and joint-load-case documentation. Evidence supports the requirements gate only. No physical robot, integrated sensor suite, validated gait, terrain traversal or field safety is established.",
-        "th": "มีเอกสารขอบเขตผลิตภัณฑ์และข้อกำหนดทางวิศวกรรม ภารกิจตัวอย่างในคลังสินค้า (PR #224) แบบฟอร์มสำรวจพื้นที่ (PR #225 ยังเปิดอยู่) และเอกสารรูปทรงหุ่นยนต์/กรณีโหลดข้อต่อ หลักฐานรองรับเฉพาะประตูข้อกำหนดเท่านั้น ยังไม่มีหุ่นยนต์จริง ชุดเซนเซอร์ที่บูรณาการ การเดินที่ผ่านการยืนยัน การเคลื่อนที่ผ่านภูมิประเทศ หรือความปลอดภัยภาคสนามที่ผ่านการทดสอบ"
+        "en": "The repository now records a production CAD engineering baseline v1.1, a product-specific CAD input-closure/release gate, robot geometry and joint-load-case work, and hardened CAD CSV validation. The evidence supports requirements and early CAD-definition work only. A physical quadruped, integrated sensor suite, validated gait, terrain traversal and field safety are not established.",
+        "th": "repository มี baseline วิศวกรรม CAD สำหรับการผลิต v1.1, ประตูตรวจสอบ CAD input-closure/release เฉพาะผลิตภัณฑ์ งานรูปทรงหุ่นยนต์และกรณีโหลดข้อต่อ รวมถึงการปรับปรุงตัวตรวจสอบ CAD CSV หลักฐานรองรับเฉพาะข้อกำหนดและการกำหนด CAD ระยะแรก ยังไม่มีหุ่นยนต์สี่ขาจริง ชุดเซนเซอร์ที่บูรณาการ การเดินที่ผ่านการยืนยัน การเคลื่อนที่ผ่านภูมิประเทศ หรือความปลอดภัยภาคสนามที่พิสูจน์แล้ว"
       },
       "blockers": {
         "en": "System architecture and interfaces, software foundation, reproducible simulation/evaluation, integrated hardware, controlled bench testing and field validation remain unverified.",
@@ -135,7 +149,7 @@
           }
         }
       ],
-      "evidenceDate": "2026-11-24",
+      "evidenceDate": "2026-12-26",
       "evidenceLinks": [
         {
           "label": {
@@ -150,6 +164,20 @@
             "th": "PR #225 แบบฟอร์มสำรวจพื้นที่"
           },
           "url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/pull/225"
+        },
+        {
+          "label": {
+            "en": "Production CAD baseline v1.1",
+            "th": "CAD baseline สำหรับการผลิต v1.1"
+          },
+          "url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/commit/a8fe190f5357eb168ea67f3049f9bfdc7262e494"
+        },
+        {
+          "label": {
+            "en": "CAD input-closure and release gate",
+            "th": "ประตูตรวจสอบ CAD input-closure/release"
+          },
+          "url": "https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/commit/9f538d8407d83c9a0cf60b810c28900f52faa727"
         }
       ],
       "completedGates": [
@@ -169,16 +197,16 @@
         "th": "นำไปใช้ในซอฟต์แวร์แล้ว"
       },
       "summary": {
-        "en": "Product requirements, software contracts and early adapter/test foundations are documented. Complete robot mass requirement: 8 kg target and 10 kg maximum including battery and all installed hardware. No physical robot or validated home-safety performance is established.",
-        "th": "มีข้อกำหนดผลิตภัณฑ์ สัญญาซอฟต์แวร์ และพื้นฐาน adapter/test ระยะแรก น้ำหนักรวมเป้าหมาย 8 กก. และสูงสุด 10 กก. รวมแบตเตอรี่และอุปกรณ์ติดตั้งทั้งหมด แต่ยังไม่มีหุ่นยนต์จริงหรือผลทดสอบความปลอดภัยในบ้านที่ยืนยันแล้ว"
+        "en": "AI HOME has software contracts, engineering calculators, CAD development and a global-mobility/static-clearance baseline. Target external envelope is 270 × 320 × 304 mm; target mass is 4–6 kg with a 10 kg maximum ceiling. No physical prototype or validated home-safety performance exists. Native master assembly, CAD discrepancy closure, component BOM/COO verification and physical EVT remain open.",
+        "th": "AI HOME มี software contracts, engineering calculators งานพัฒนา CAD และ baseline ด้าน global mobility/static clearance ขนาดภายนอกเป้าหมาย 270 × 320 × 304 มม. น้ำหนักเป้าหมาย 4–6 กก. และเพดานสูงสุด 10 กก. ยังไม่มีต้นแบบจริงหรือผลยืนยันความปลอดภัยในบ้าน งาน native master assembly การปิดความคลาดเคลื่อน CAD การตรวจสอบ BOM/COO ของชิ้นส่วน และ Physical EVT ยังไม่เสร็จ"
       },
       "next": {
-        "en": "Complete the software-only home-safety demonstrator and verify the 8 kg mass target / 10 kg maximum through a traceable design mass budget before any prototype claim.",
-        "th": "ทำตัวอย่างซอฟต์แวร์ความปลอดภัยในบ้านให้ครบ และตรวจสอบงบน้ำหนักการออกแบบที่มีหลักฐานย้อนกลับได้ตามเป้าหมาย 8 กก. และสูงสุด 10 กก. ก่อนกล่าวอ้างต้นแบบ"
+        "en": "Reconcile the authoritative native CAD source and 270 × 320 × 304 mm envelope; close all collision/clearance findings; verify production-grade non-China MPN, COO and ownership for every BOM line; then execute physical privacy, motor-disable, safety and EVT tests before factory release.",
+        "th": "ตรวจสอบ native CAD source ที่เป็นหลักและขนาด 270 × 320 × 304 มม. ให้ตรงกัน ปิดข้อค้นพบ collision/clearance ทั้งหมด ตรวจสอบ MPN, COO และ ownership ที่ไม่ใช่จีนสำหรับ BOM ทุกรายการ จากนั้นทดสอบ privacy, motor-disable, safety และ EVT ทางกายภาพก่อนอนุมัติส่งโรงงาน"
       },
       "evidence": {
-        "en": "Early requirements, architecture and software foundations; no hardware is currently available for a physical prototype. A repository-level automated quality gate was adopted on 20 November 2026; this is repository QA tooling, not evidence of product hardware, field performance or safety validation.",
-        "th": "มีข้อกำหนด สถาปัตยกรรม และพื้นฐานซอฟต์แวร์ระยะแรก ปัจจุบันยังไม่มีฮาร์ดแวร์สำหรับต้นแบบทางกายภาพ เมื่อ 20 พ.ย. 2026 มีการนำระบบตรวจสอบคุณภาพอัตโนมัติระดับ Repository มาใช้ ซึ่งเป็นเครื่องมือ QA ของซอร์สโค้ด ไม่ใช่หลักฐานว่ามีฮาร์ดแวร์จริง สมรรถนะภาคสนาม หรือการยืนยันความปลอดภัย"
+        "en": "The 30 December engineering head aligns the target CAD envelope and adds global-mobility/static-clearance development. Security Audit and automated repository quality workflows completed successfully on that commit. These results verify repository checks only; they do not close the native FreeCAD master assembly, unresolved CAD/clearance issues, production BOM/MPN/COO, physical privacy shutter/capture-inhibit tests or prototype EVT.",
+        "th": "commit วิศวกรรมวันที่ 30 ธ.ค. ปรับงาน CAD ให้สอดคล้องกับขนาดเป้าหมาย และเพิ่มงาน global mobility/static clearance โดย Security Audit และ automated repository quality workflows ทำงานเสร็จพร้อมผลสำเร็จบน commit ดังกล่าว ผลนี้ยืนยันเฉพาะการตรวจสอบ repository ไม่ได้ยืนยันว่า native FreeCAD master assembly, ปัญหา CAD/clearance, BOM/MPN/COO สำหรับการผลิต, การทดสอบ privacy shutter/capture-inhibit ทางกายภาพ หรือ Prototype EVT เสร็จแล้ว"
       },
       "blockers": {
         "en": "Working software demonstrator, real sensor integration, alarm safety, reliability testing and later physical validation.",
@@ -204,7 +232,7 @@
           }
         }
       ],
-      "evidenceDate": "2026-11-20",
+      "evidenceDate": "2026-12-30",
       "evidenceLinks": [
         {
           "label": {
@@ -226,6 +254,20 @@
             "th": "ระบบตรวจสอบคุณภาพ Repository"
           },
           "url": "https://github.com/Pui89/AI-Home-Safety-Robot/blob/main/.github/workflows/pui89-automation-quality.yml"
+        },
+        {
+          "label": {
+            "en": "AI HOME global mobility and static-clearance baseline",
+            "th": "Baseline งาน global mobility และ static clearance ของ AI HOME"
+          },
+          "url": "https://github.com/Pui89/AI-Home-Safety-Robot/commit/dfe98e0c75b27c088ef44c90dec4dc1c408c368f"
+        },
+        {
+          "label": {
+            "en": "AI HOME CAD envelope alignment",
+            "th": "การปรับ CAD ให้ตรงขนาดเป้าหมาย"
+          },
+          "url": "https://github.com/Pui89/AI-Home-Safety-Robot/commit/0a34af2c231c9e7f951c027db6425733cb0b6a2d"
         }
       ],
       "completedGates": [
@@ -251,12 +293,12 @@
         "th": "แนวคิดหุ่นยนต์ผู้ช่วยเคลื่อนที่ภาคพื้นดินแบบ 4 ล้อพร้อมพื้นฐานซอฟต์แวร์ระยะแรก ไม่ใช่กระเป๋าเดินทางหรือสัมภาระขึ้นเครื่องบิน พื้นที่จัดเก็บเป็นฟังก์ชันรอง และยังไม่มีหุ่นยนต์จริงหรือการเคลื่อนที่ที่ผ่านการตรวจสอบ"
       },
       "next": {
-        "en": "Define the first supervised ground-mobility and assistance tasks, terrain limits, safe-stop behaviour and human interaction before selecting hardware.",
-        "th": "กำหนดภารกิจเคลื่อนที่ภาคพื้นดินและการช่วยเหลือภายใต้การกำกับ ข้อจำกัดพื้นผิว การหยุดอย่างปลอดภัย และการโต้ตอบกับมนุษย์ก่อนเลือกฮาร์ดแวร์"
+        "en": "Complete and independently reproduce the full software/simulation test set when free execution capacity is available; close CAD geometry, mass, mobility and component-origin inputs before any physical prototype or supplier commitment.",
+        "th": "ทำชุดทดสอบซอฟต์แวร์/Simulation ให้ครบและทำซ้ำโดยอิสระเมื่อมีโควตาประมวลผลฟรี ปิดข้อมูล CAD รูปทรง น้ำหนัก การเคลื่อนที่ และแหล่งกำเนิดชิ้นส่วนก่อนสร้างต้นแบบหรือผูกพันกับซัพพลายเออร์"
       },
       "evidence": {
-        "en": "Documented concept and software foundation; no physical robot or field tests. A repository-level automated quality gate was adopted on 20 November 2026; this is repository QA tooling, not evidence of product hardware, field performance or safety validation.",
-        "th": "มีเอกสารแนวคิดและพื้นฐานซอฟต์แวร์ แต่ยังไม่มีหุ่นยนต์จริงหรือการทดสอบภาคสนาม เมื่อ 20 พ.ย. 2026 มีการนำระบบตรวจสอบคุณภาพอัตโนมัติระดับ Repository มาใช้ ซึ่งเป็นเครื่องมือ QA ของซอร์สโค้ด ไม่ใช่หลักฐานว่ามีฮาร์ดแวร์จริง สมรรถนะภาคสนาม หรือการยืนยันความปลอดภัย"
+        "en": "The repository records a product-specific capability/verification baseline and CAD input-closure/release work. A targeted local reproduction of 19 tests is documented after correcting the repository-root pytest import path. Full repository CI remains pending because the Actions quota was reported exhausted; no integrated robot, validated mobility, endurance or field safety is established.",
+        "th": "repository มี baseline ความสามารถ/การตรวจสอบเฉพาะผลิตภัณฑ์และงาน CAD input-closure/release มีการบันทึกการทำซ้ำชุดทดสอบเฉพาะ 19 tests บนเครื่อง หลังแก้ไข pytest import path ของ repository-root ส่วน Full repository CI ยังรอการรันเนื่องจากโควตา Actions ที่รายงานว่าเต็ม ยังไม่มีหุ่นยนต์ที่บูรณาการแล้ว การเคลื่อนที่ ความทนทาน หรือความปลอดภัยภาคสนามที่ผ่านการยืนยัน"
       },
       "blockers": {
         "en": "Integrated prototype, mobility/endurance evidence, weather protection, sensor reliability, safety and field trials.",
@@ -282,7 +324,7 @@
           }
         }
       ],
-      "evidenceDate": "2026-11-20",
+      "evidenceDate": "2026-12-28",
       "evidenceLinks": [
         {
           "label": {
@@ -304,6 +346,20 @@
             "th": "ระบบตรวจสอบคุณภาพ Repository"
           },
           "url": "https://github.com/Pui89/AI-Mobile-Assistant-Robot/blob/main/.github/workflows/pui89-automation-quality.yml"
+        },
+        {
+          "label": {
+            "en": "19-test local reproduction and pytest path fix",
+            "th": "การทำซ้ำ 19 tests และแก้ pytest path"
+          },
+          "url": "https://github.com/Pui89/AI-Mobile-Assistant-Robot/commit/8f7a1892665fc48097c0ae9b21d283fcc2ea3204"
+        },
+        {
+          "label": {
+            "en": "Product capability and verification requirements",
+            "th": "ข้อกำหนดความสามารถและการตรวจสอบผลิตภัณฑ์"
+          },
+          "url": "https://github.com/Pui89/AI-Mobile-Assistant-Robot/commit/72e9ced156db9b0c69ad2e7d82fae6164dca1663"
         }
       ],
       "completedGates": [
@@ -328,12 +384,12 @@
         "th": "แนวคิดยานยนต์พร้อมโครงสร้างซอฟต์แวร์ด้าน safety/contract ระยะแรก AI ทำหน้าที่ให้คำแนะนำแก่ผู้ขับขี่เท่านั้น และมีข้อกำหนดการแจ้งเตือนน้ำบนถนน/ความเสี่ยงน้ำท่วม แต่ยังไม่มีการติดตั้งในรถ การทดสอบบนถนน หรือการรับรอง"
       },
       "next": {
-        "en": "Build a software-only road-water and flood-risk warning demonstrator. Unknown water depth, current or road condition must report 'unknown — do not enter'.",
-        "th": "สร้างตัวอย่างซอฟต์แวร์แจ้งเตือนน้ำบนถนนและความเสี่ยงน้ำท่วม หากไม่ทราบความลึก กระแสน้ำ หรือสภาพถนน ต้องแจ้งว่า “ไม่ทราบ — ห้ามเข้า”"
+        "en": "Close vehicle CAD and BOM inputs, verify non-China component origin/control, and build a software-only road-water/flood-risk demonstrator with explicit unknown—do not enter behaviour before any vehicle integration.",
+        "th": "ปิดข้อมูล CAD และ BOM ของรถ ตรวจสอบแหล่งกำเนิด/การควบคุมชิ้นส่วนที่ไม่ใช่จีน และสร้างตัวอย่างซอฟต์แวร์แจ้งเตือนน้ำบนถนน/ความเสี่ยงน้ำท่วมที่แสดง unknown — do not enter อย่างชัดเจน ก่อนบูรณาการในรถจริง"
       },
       "evidence": {
-        "en": "Early software scaffold and documented requirements; the human driver remains responsible for driving. A repository-level automated quality gate was adopted on 20 November 2026; this is repository QA tooling, not evidence of product hardware, field performance or safety validation.",
-        "th": "มีโครงสร้างซอฟต์แวร์ระยะแรกและข้อกำหนด โดยผู้ขับขี่ยังคงรับผิดชอบการขับรถ เมื่อ 20 พ.ย. 2026 มีการนำระบบตรวจสอบคุณภาพอัตโนมัติระดับ Repository มาใช้ ซึ่งเป็นเครื่องมือ QA ของซอร์สโค้ด ไม่ใช่หลักฐานว่ามีฮาร์ดแวร์จริง สมรรถนะภาคสนาม หรือการยืนยันความปลอดภัย"
+        "en": "The repository records a production CAD engineering baseline v1.1, a product-specific CAD input-closure/release gate and hardened CAD CSV validation. These are design-definition and repository-tooling records only. No vehicle integration, validated road-water sensing, road testing, functional-safety validation or certification is established.",
+        "th": "repository มี baseline วิศวกรรม CAD สำหรับการผลิต v1.1 ประตูตรวจสอบ CAD input-closure/release เฉพาะผลิตภัณฑ์ และตัวตรวจสอบ CAD CSV ที่แข็งแรงขึ้น ทั้งหมดเป็นบันทึกการกำหนดแบบและเครื่องมือ repository เท่านั้น ยังไม่มีการบูรณาการในรถ การตรวจจับน้ำบนถนนที่ผ่านการยืนยัน การทดสอบบนถนน การยืนยัน functional safety หรือการรับรอง"
       },
       "blockers": {
         "en": "Validated vehicle signals, robust hazard evaluation, functional safety, integration, controlled testing and applicable approvals.",
@@ -359,7 +415,7 @@
           }
         }
       ],
-      "evidenceDate": "2026-11-20",
+      "evidenceDate": "2026-12-26",
       "evidenceLinks": [
         {
           "label": {
@@ -381,6 +437,20 @@
             "th": "ระบบตรวจสอบคุณภาพ Repository"
           },
           "url": "https://github.com/Pui89/PUI89-AI-Global-SUV/blob/main/.github/workflows/pui89-automation-quality.yml"
+        },
+        {
+          "label": {
+            "en": "Production CAD baseline v1.1",
+            "th": "CAD baseline สำหรับการผลิต v1.1"
+          },
+          "url": "https://github.com/Pui89/PUI89-AI-Global-SUV/commit/043cbc4d38e51e11b091cbdc8b28fb8c322f13d4"
+        },
+        {
+          "label": {
+            "en": "CAD input-closure and release gate",
+            "th": "ประตูตรวจสอบ CAD input-closure/release"
+          },
+          "url": "https://github.com/Pui89/PUI89-AI-Global-SUV/commit/2e856fd836958a9f3ea681a9f39d54300e636bbd"
         }
       ],
       "completedGates": [
@@ -406,12 +476,12 @@
         "th": "แนวคิดสกู๊ตเตอร์แบบ Step-Through สองล้อที่ให้ผู้ขับขี่เป็นศูนย์กลาง พร้อมงานวิจัยวิศวกรรม/ซอฟต์แวร์ระยะแรก มีขอบเขตการแจ้งเตือนน้ำบนถนนและความเสี่ยงน้ำท่วมแบบคำแนะนำ แต่ยังไม่มีรถที่ทำงานได้ การทดสอบผู้ขับขี่ หรือการรับรองบนถนน"
       },
       "next": {
-        "en": "Define rider-facing road-water/flood-risk warning scenarios. Unknown water depth, current or road condition means 'unknown — do not enter'; rider retains full control.",
-        "th": "กำหนดสถานการณ์แจ้งเตือนน้ำบนถนน/ความเสี่ยงน้ำท่วมสำหรับผู้ขับขี่ หากไม่ทราบความลึก กระแสน้ำ หรือสภาพถนน ให้แจ้งว่า “ไม่ทราบ — ห้ามเข้า” และผู้ขับขี่ยังคงควบคุมรถทั้งหมดด้วยตนเอง"
+        "en": "Close scooter architecture, frame/packaging, braking and stability requirements; complete CAD and BOM origin/control records; retain rider, road and regulatory gates as open until tested.",
+        "th": "ปิดข้อกำหนดสถาปัตยกรรม โครงรถ การจัดวางอุปกรณ์ ระบบเบรก และเสถียรภาพให้ครบ จัดทำ CAD และบันทึกแหล่งกำเนิด/การควบคุม BOM ให้สมบูรณ์ โดยคงประตูทดสอบผู้ขับขี่ ถนน และกฎระเบียบเป็นงานค้างจนกว่าจะทดสอบจริง"
       },
       "evidence": {
-        "en": "Concept and early engineering foundation only; no roadworthy prototype or validated rider-safety evidence. A repository-level automated quality gate was adopted on 20 November 2026; this is repository QA tooling, not evidence of product hardware, field performance or safety validation.",
-        "th": "มีเพียงแนวคิดและพื้นฐานวิศวกรรมระยะแรก ยังไม่มีต้นแบบที่พร้อมใช้บนถนนหรือหลักฐานความปลอดภัยผู้ขับขี่ที่ผ่านการตรวจสอบ เมื่อ 20 พ.ย. 2026 มีการนำระบบตรวจสอบคุณภาพอัตโนมัติระดับ Repository มาใช้ ซึ่งเป็นเครื่องมือ QA ของซอร์สโค้ด ไม่ใช่หลักฐานว่ามีฮาร์ดแวร์จริง สมรรถนะภาคสนาม หรือการยืนยันความปลอดภัย"
+        "en": "The repository records a production CAD engineering baseline v1.1, a product-specific CAD input-closure/release gate and hardened CAD CSV validation. These are design-definition and repository-tooling records only. No functioning scooter, validated braking/stability, rider trials, road testing or certification is established.",
+        "th": "repository มี baseline วิศวกรรม CAD สำหรับการผลิต v1.1 ประตูตรวจสอบ CAD input-closure/release เฉพาะผลิตภัณฑ์ และตัวตรวจสอบ CAD CSV ที่แข็งแรงขึ้น ทั้งหมดเป็นบันทึกการกำหนดแบบและเครื่องมือ repository เท่านั้น ยังไม่มีสกู๊ตเตอร์ที่ทำงานได้จริง การยืนยันระบบเบรก/เสถียรภาพ การทดสอบผู้ขับขี่ การทดสอบบนถนน หรือการรับรอง"
       },
       "blockers": {
         "en": "Vehicle architecture, stability/braking evidence, ergonomic validation, functional safety, rider trials and regulatory approval.",
@@ -437,7 +507,7 @@
           }
         }
       ],
-      "evidenceDate": "2026-11-20",
+      "evidenceDate": "2026-12-26",
       "evidenceLinks": [
         {
           "label": {
@@ -459,6 +529,20 @@
             "th": "ระบบตรวจสอบคุณภาพ Repository"
           },
           "url": "https://github.com/Pui89/AI-Step-Through-Scooter/blob/main/.github/workflows/pui89-automation-quality.yml"
+        },
+        {
+          "label": {
+            "en": "Production CAD baseline v1.1",
+            "th": "CAD baseline สำหรับการผลิต v1.1"
+          },
+          "url": "https://github.com/Pui89/AI-Step-Through-Scooter/commit/7420872f97089456a2103347dce7ca56eacaed35"
+        },
+        {
+          "label": {
+            "en": "CAD input-closure and release gate",
+            "th": "ประตูตรวจสอบ CAD input-closure/release"
+          },
+          "url": "https://github.com/Pui89/AI-Step-Through-Scooter/commit/0c5b44300876fb06b0f1bdd2840164205b28a65b"
         }
       ],
       "completedGates": [
