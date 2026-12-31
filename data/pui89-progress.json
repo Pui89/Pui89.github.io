@@ -193,12 +193,12 @@
       },
       "repo": "Pui89/AI-Home-Safety-Robot",
       "stageLabel": {
-        "en": "Implemented",
-        "th": "นำไปใช้ในซอฟต์แวร์แล้ว"
+        "en": "Early software foundation",
+        "th": "พื้นฐานซอฟต์แวร์ระยะแรก"
       },
       "summary": {
-        "en": "AI HOME has software contracts, engineering calculators, CAD development and a global-mobility/static-clearance baseline. Target external envelope is 270 × 320 × 304 mm; target mass is 4–6 kg with a 10 kg maximum ceiling. No physical prototype or validated home-safety performance exists. Native master assembly, CAD discrepancy closure, component BOM/COO verification and physical EVT remain open.",
-        "th": "AI HOME มี software contracts, engineering calculators งานพัฒนา CAD และ baseline ด้าน global mobility/static clearance ขนาดภายนอกเป้าหมาย 270 × 320 × 304 มม. น้ำหนักเป้าหมาย 4–6 กก. และเพดานสูงสุด 10 กก. ยังไม่มีต้นแบบจริงหรือผลยืนยันความปลอดภัยในบ้าน งาน native master assembly การปิดความคลาดเคลื่อน CAD การตรวจสอบ BOM/COO ของชิ้นส่วน และ Physical EVT ยังไม่เสร็จ"
+        "en": "Product requirements, architecture, software contracts, engineering calculators and early adapter/test foundations are documented. CAD remains development/HOLD: Rev X2 exported STL is 270 × 320 × 262 mm against a 270 × 320 × 304 mm nominal target. Ten subsystem placeholders remain; exact approved MPNs and verified non-China COO/ownership are not established. No physical prototype, integrated sensor suite, physical EVT or validated home-safety performance exists.",
+        "th": "มีการจัดทำข้อกำหนดผลิตภัณฑ์ สถาปัตยกรรม software contracts, engineering calculators และพื้นฐาน adapter/test ระยะแรกแล้ว งาน CAD ยังอยู่ระหว่างพัฒนา/HOLD: Rev X2 exported STL มีขนาด 270 × 320 × 262 มม. เทียบกับเป้าหมาย 270 × 320 × 304 มม. ทะเบียนยังมี placeholder 10 subsystem ยังไม่มี MPN ที่อนุมัติและหลักฐาน COO/ownership ที่ยืนยันว่าไม่ใช่จีน ยังไม่มีต้นแบบจริง ชุดเซนเซอร์ที่บูรณาการ Physical EVT หรือผลยืนยันความปลอดภัยในบ้าน"
       },
       "next": {
         "en": "Reconcile the authoritative native CAD source and 270 × 320 × 304 mm envelope; close all collision/clearance findings; verify production-grade non-China MPN, COO and ownership for every BOM line; then execute physical privacy, motor-disable, safety and EVT tests before factory release.",
@@ -209,8 +209,8 @@
         "th": "commit วิศวกรรมวันที่ 30 ธ.ค. ปรับงาน CAD ให้สอดคล้องกับขนาดเป้าหมาย และเพิ่มงาน global mobility/static clearance โดย Security Audit และ automated repository quality workflows ทำงานเสร็จพร้อมผลสำเร็จบน commit ดังกล่าว ผลนี้ยืนยันเฉพาะการตรวจสอบ repository ไม่ได้ยืนยันว่า native FreeCAD master assembly, ปัญหา CAD/clearance, BOM/MPN/COO สำหรับการผลิต, การทดสอบ privacy shutter/capture-inhibit ทางกายภาพ หรือ Prototype EVT เสร็จแล้ว"
       },
       "blockers": {
-        "en": "Working software demonstrator, real sensor integration, alarm safety, reliability testing and later physical validation.",
-        "th": "ตัวอย่างซอฟต์แวร์ที่ทำงานได้ การเชื่อมต่อเซนเซอร์จริง ความปลอดภัยของการแจ้งเตือน การทดสอบความน่าเชื่อถือ และการตรวจสอบทางกายภาพในอนาคต"
+        "en": "Native master assembly and 42 mm CAD height discrepancy; unresolved mechanical clearances; exact MPN/datasheet/COO/ownership for every BOM line; hardware integration; physical shutter and independent capture-inhibit verification; motor-disable/E-stop/mobility safety tests; Prototype 1 and physical EVT.",
+        "th": "native master assembly และความคลาดเคลื่อนความสูง CAD 42 มม.; mechanical clearances ที่ยังไม่ปิด; MPN/datasheet/COO/ownership ของ BOM ทุกรายการ; การบูรณาการฮาร์ดแวร์; การตรวจสอบ shutter และ hardware capture-inhibit ทางกายภาพ; การทดสอบ motor-disable/E-stop/ความปลอดภัยการเคลื่อนที่; Prototype 1 และ Physical EVT"
       },
       "history": [
         {
@@ -268,6 +268,20 @@
             "th": "การปรับ CAD ให้ตรงขนาดเป้าหมาย"
           },
           "url": "https://github.com/Pui89/AI-Home-Safety-Robot/commit/0a34af2c231c9e7f951c027db6425733cb0b6a2d"
+        },
+        {
+          "label": {
+            "en": "Public capability and evidence matrix",
+            "th": "ตารางความสามารถและหลักฐานสาธารณะ"
+          },
+          "url": "https://pui89.github.io/ai-home-evidence.html"
+        },
+        {
+          "label": {
+            "en": "Thai capability and evidence matrix",
+            "th": "ตารางความสามารถและหลักฐานภาษาไทย"
+          },
+          "url": "https://pui89.github.io/ai-home-evidence-th.html"
         }
       ],
       "completedGates": [

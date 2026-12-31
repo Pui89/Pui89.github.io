@@ -139,4 +139,9 @@ PUI89 เปิดรับความร่วมมือที่เหม�
 - ตรวจสอบ License และสิทธิ์ใช้งานเชิงพาณิชย์ก่อนนำซอฟต์แวร์ Dataset โมเดล หรือสื่อมาใช้
 - ห้ามรายงาน PASS, Validation, Certification หรือ Production Readiness หากไม่มีหลักฐานและการทบทวนตามเกณฑ์
 
+
+## สถานะวิศวกรรมสาธารณะของ AI HOME
+
+สถานะ AI HOME คือ **พื้นฐานซอฟต์แวร์ระยะแรก / Engineering HOLD / ยังไม่เริ่ม Physical EVT** จำนวน 3/10 gates เป็นเพียงจำนวนประตูงานในทะเบียน ไม่ใช่ความสำเร็จของผลิตภัณฑ์ 30% Rev X2 exported STL ยังต่ำกว่าเป้าหมายความสูง 304 มม. อยู่ 42 มม.; ทะเบียน BOM/assembly ยังมี placeholder 10 subsystem; ยังไม่มี MPN ที่อนุมัติและหลักฐาน COO/ownership-control ที่ยืนยันว่าไม่ใช่จีนครบถ้วน ยังไม่มีต้นแบบจริง ชุดเซนเซอร์ที่บูรณาการ การตรวจสอบ Privacy/ความปลอดภัยทางกายภาพ Manufacturing Release การขาย หรือ Pre-order ดู [ตารางความสามารถและหลักฐานภาษาไทย](https://pui89.github.io/ai-home-evidence-th.html) และ [ฉบับภาษาอังกฤษ](https://pui89.github.io/ai-home-evidence.html) เป้าหมาย 150 m² ต่อชั้นยังไม่ผ่านการทดสอบจริงและไม่ใช่คำรับประกันพื้นที่ครอบคลุม
+
 **หลักการ PUI89: From AI Projects to AI Products. Build. Prove. Deliver.**
