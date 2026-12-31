@@ -82,6 +82,7 @@ function setupPui89DemandDashboard() {
     q("Founder review status") + ', "QUALIFIED"',
     q("Email (optional)") + ', "<>"',
     q("Customer type") + ', "<>"',
+    q("Intended use") + ', "<>"',
     q("Interested quantity") + ', ">0"',
     q("Purchase timeframe") + ', "<>"',
     q("Price interest") + ', "<>"',
