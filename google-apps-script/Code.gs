@@ -8,8 +8,8 @@
  *
  * JSON v2 fields:
  * name/fullName, email (optional), country, role, intendedUse,
- * price/priceRange, concern/primaryConcern, note,
- * lang/language, consent/privacyConsent=yes, website/companyWebsite
+ * price/priceRange, concern/primaryConcern, purchaseTimeframe,
+ * decisionMakerRole, note, lang/language, consent/privacyConsent=yes, website/companyWebsite
  */
 
 const CONFIG = {
@@ -39,6 +39,12 @@ const HEADERS = [
   "Purchase intent",
   "Customer type",
   "Interested quantity",
+  "Purchase timeframe",
+  "Decision-maker role",
+  "Evidence level",
+  "Founder review status",
+  "Founder reviewed at",
+  "Founder review note",
   "Interest type",
   "Organization name",
   "Organization request",
@@ -103,6 +109,8 @@ function doPost(e) {
   const purchaseIntent = String(first_(p, ["purchaseIntent", "purchase_intent"]) || "").toLowerCase() === "yes";
   const customerType = clean_(first_(p, ["customerType", "customer_type", "segment"]), 60).toLowerCase();
   const quantityRaw = clean_(first_(p, ["interestedQuantity", "interested_quantity", "quantity"]), 12);
+  const purchaseTimeframe = clean_(first_(p, ["purchaseTimeframe", "purchase_timeframe", "timeframe"]), 40).toLowerCase();
+  const decisionMakerRole = clean_(first_(p, ["decisionMakerRole", "decision_maker_role", "buyerRole"]), 40).toLowerCase();
   const interestType = clean_(first_(p, ["interestType", "interest_type"]), 60).toLowerCase();
   const organizationName = clean_(first_(p, ["organizationName", "organization_name", "companyName"]), 160);
   const organizationRequest = String(first_(p, ["organizationRequest", "organization_request"]) || "").toLowerCase() === "yes";
@@ -117,10 +125,14 @@ function doPost(e) {
   const legacyDistributorInterest = String(first_(p, ["distributorInterest", "distributor_interest"]) || "").toLowerCase() === "yes";
   const allowedSegments = ["homeowner_family", "housekeeper_home_caretaker", "office_company", "condominium_juristic_person", "building_management_company"];
   const allowedInterests = ["buy_when_available", "organization_information"];
+  const allowedTimeframes = ["0_3_months", "3_6_months", "6_12_months", "over_12_months", "not_sure"];
+  const allowedDecisionRoles = ["decision_maker", "joint_decision_maker", "influencer", "end_user", "procurement", "other"];
   const quantity = quantityRaw ? Number(quantityRaw) : "";
   if (customerType && allowedSegments.indexOf(customerType) < 0) return response_(isJson, false, "invalid_customer_type", "Please select a valid customer type.");
   if (quantityRaw && (!Number.isSafeInteger(quantity) || quantity < 1 || quantity > 100000)) return response_(isJson, false, "invalid_quantity", "Please enter a whole number from 1 to 100000.");
   if (interestType && allowedInterests.indexOf(interestType) < 0) return response_(isJson, false, "invalid_interest_type", "Please select a valid interest type.");
+  if (purchaseTimeframe && allowedTimeframes.indexOf(purchaseTimeframe) < 0) return response_(isJson, false, "invalid_purchase_timeframe", "Please select a valid purchase timeframe.");
+  if (decisionMakerRole && allowedDecisionRoles.indexOf(decisionMakerRole) < 0) return response_(isJson, false, "invalid_decision_maker_role", "Please select a valid buyer role.");
   if (legacyDistributorInterest) return response_(isJson, false, "unsupported_sales_channel", "PUI89 sells directly to end customers and does not accept distributor or agent applications.");
 
   // Name and email are optional in the privacy-minimised global interest survey.
@@ -135,6 +147,9 @@ function doPost(e) {
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return response_(isJson, false, "invalid_email", "Please check your email address.");
   }
+
+  // Evidence level is server-derived. Customer input can never set E4/E5 or Founder approval.
+  const evidenceLevel = !purchaseIntent ? "E1" : (quantity !== "" ? "E3" : "E2");
 
   const lock = LockService.getScriptLock();
   if (!lock.tryLock(10000)) {
@@ -173,6 +188,12 @@ function doPost(e) {
       "Purchase intent": purchaseIntent ? "yes" : "no",
       "Customer type": safeCell_(customerType),
       "Interested quantity": quantity === "" ? "" : quantity,
+      "Purchase timeframe": safeCell_(purchaseTimeframe),
+      "Decision-maker role": safeCell_(decisionMakerRole),
+      "Evidence level": evidenceLevel,
+      "Founder review status": "PENDING",
+      "Founder reviewed at": "",
+      "Founder review note": "",
       "Interest type": safeCell_(interestType || (purchaseIntent ? "buy_when_available" : "")),
       "Organization name": safeCell_(organizationName),
       "Organization request": organizationRequest ? "yes" : "no",
