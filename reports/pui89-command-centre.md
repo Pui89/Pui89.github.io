@@ -1,17 +1,17 @@
 # PUI89 AI Robotics — Cross-Project Command Centre
 
-> Generated (UTC): 2026-12-12T22:29:43.456127+00:00
+> Generated (UTC): 2027-01-01T15:10:34.078031+00:00
 
 Read-only overview of public repository commits and recent GitHub Actions runs. This report is not a substitute for running tests or reviewing evidence.
 
 | Project | Status | Latest commit | Latest workflow summary | Next focus |
 |---|---|---|---|---|
-| [Coconut Harvest AI](https://github.com/Pui89/Coconut-Harvest-AI) | CHECKS_AVAILABLE | [121cd6447f35](https://github.com/Pui89/Coconut-Harvest-AI/commit/121cd6447f35db463d726417857cdb403d4855d2) | PUI89 System Guardrails: success [main]; Coconut Dataset Evidence Audit: success [main]; Coconut Evidence Gate Monitor: success [main] | Agricultural perception, dataset provenance, reviewed labels and leakage-safe evaluation. |
-| [PUI89 AI HOME](https://github.com/Pui89/AI-Home-Safety-Robot) | CHECKS_AVAILABLE | [eea241988b98](https://github.com/Pui89/AI-Home-Safety-Robot/commit/eea241988b98f467476b8c94c5ca216647e9f6c2) | PUI89 Security Audit: success [main]; PUI89 Automated Repository Quality Gate: success [main]; PUI89 read-only project intelligence report: success [main] | Indoor four-wheel home assistant; target mass 4–6 kg and maximum design ceiling 10 kg, not yet validated. |
-| [PUI89 AI NOMAD](https://github.com/Pui89/AI-Mobile-Assistant-Robot) | CHECKS_AVAILABLE | [a55f53654cd0](https://github.com/Pui89/AI-Mobile-Assistant-Robot/commit/a55f53654cd050949005eed76371724f734ee39d) | PUI89 Three-Layer Security Baseline: success [main]; PUI89 Security Audit: success [main]; PUI89 Automated Repository Quality Gate: success [main] | Discreet upright suitcase-style four-wheel mobile assistant; 7 kg target mass and 10 kg maximum design ceiling, not yet validated. |
-| [PUI89 AI Global SUV](https://github.com/Pui89/PUI89-AI-Global-SUV) | CHECKS_AVAILABLE | [7ba56391f977](https://github.com/Pui89/PUI89-AI-Global-SUV/commit/7ba56391f977293bd98784a14179b45f95260ca5) | PUI89 Automated Repository Quality Gate: success [main]; PUI89 AI Global SUV Quality and Shared Core Contract Checks: success [main]; PUI89 Security Audit: success [main] | Medium-size SUV concept; human-driver-first mobility intelligence and advisory-only software research. |
-| [PUI89 AI Step-Through Scooter](https://github.com/Pui89/AI-Step-Through-Scooter) | CHECKS_AVAILABLE | [d8f089b1c58e](https://github.com/Pui89/AI-Step-Through-Scooter/commit/d8f089b1c58ef29c375abe2fe5708051217d5a8a) | PUI89 read-only project intelligence report: success [main]; PUI89 Security Audit: success [main]; PUI89 Motorcycle Quality and Shared Core Contract Checks: success [main] | Rider-first two-wheel step-through scooter; advisory road-water and flood-risk awareness, human-controlled operation. |
-| [PUI89 Sentinel — All-Terrain Inspection Robot Dog](https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot) | CHECKS_AVAILABLE | [21a977c29f2c](https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/commit/21a977c29f2ca6b0038f3021d6d202fdb3e517f7) | PUI89 read-only project intelligence report: success [main]; PUI89 Automated Repository Quality Gate: success [main]; Free local-first app regression checks: success [main] | Quadruped all-terrain inspection robot for supervised industrial/site inspection; human approval remains required. Narcotics screening and X-ray are outside the baseline. |
+| [Coconut Harvest AI](https://github.com/Pui89/Coconut-Harvest-AI) | CHECKS_AVAILABLE | [bff24f6c0c7b](https://github.com/Pui89/Coconut-Harvest-AI/commit/bff24f6c0c7b73e7303f62740345088465b20ffc) | PUI89 System Guardrails: success [main]; Coconut Dataset Evidence Audit: success [main]; Coconut Evidence Gate Monitor: success [main] | Agricultural perception, dataset provenance, reviewed labels and leakage-safe evaluation. |
+| [PUI89 AI HOME](https://github.com/Pui89/AI-Home-Safety-Robot) | CHECKS_AVAILABLE | [dfe98e0c75b2](https://github.com/Pui89/AI-Home-Safety-Robot/commit/dfe98e0c75b27c088ef44c90dec4dc1c408c368f) | github_actions in /. - Update #1844014659: success [main]; PUI89 read-only project intelligence report: success [main]; PUI89 Security Audit: success [main] | Indoor four-wheel home assistant; target mass 4–6 kg and maximum design ceiling 10 kg, not yet validated. |
+| [PUI89 AI NOMAD](https://github.com/Pui89/AI-Mobile-Assistant-Robot) | CHECKS_AVAILABLE | [8f7a1892665f](https://github.com/Pui89/AI-Mobile-Assistant-Robot/commit/8f7a1892665fc48097c0ae9b21d283fcc2ea3204) | PUI89 read-only project intelligence report: success [main]; Configured Graph Update: pip in /. #1831604186: success [main]; HOMEGUARD Security: success [main] | Discreet upright suitcase-style four-wheel mobile assistant; 7 kg target mass and 10 kg maximum design ceiling, not yet validated. |
+| [PUI89 AI Global SUV](https://github.com/Pui89/PUI89-AI-Global-SUV) | CHECKS_AVAILABLE | [787a8494176a](https://github.com/Pui89/PUI89-AI-Global-SUV/commit/787a8494176ac90f39b33ada9a9441d38282e93f) | github_actions in /. - Update #1845883156: success [main]; PUI89 read-only project intelligence report: success [main]; PUI89 Security Audit: success [main] | Medium-size SUV concept; human-driver-first mobility intelligence and advisory-only software research. |
+| [PUI89 AI Step-Through Scooter](https://github.com/Pui89/AI-Step-Through-Scooter) | CHECKS_AVAILABLE | [69805c654853](https://github.com/Pui89/AI-Step-Through-Scooter/commit/69805c65485312631421c953c4083265ccae0df3) | PUI89 read-only project intelligence report: success [main]; PUI89 security baseline: success [main]; PUI89 Security Audit: success [main] | Rider-first two-wheel step-through scooter; advisory road-water and flood-risk awareness, human-controlled operation. |
+| [PUI89 Sentinel — All-Terrain Inspection Robot Dog](https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot) | CHECKS_AVAILABLE | [7d2b4f5f7487](https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/commit/7d2b4f5f74870f8d13fc13f766d836aed8cbfdf7) | PUI89 read-only project intelligence report: success [main]; Agent unit tests: success [main]; pip in /. - Update #1833405824: success [main] | Quadruped all-terrain inspection robot for supervised industrial/site inspection; human approval remains required. Narcotics screening and X-ray are outside the baseline. |
 
 ## Shared AI Core — platform infrastructure (not a seventh product)
 
@@ -27,7 +27,7 @@ Selected safeguards are scanned across the latest 50 repository workflow runs, r
 
 ### Coconut Harvest AI
 
-Non-default-branch runs in the scanned window: 32
+Non-default-branch runs in the scanned window: 49
 
 | Safeguard | Status | Branch | Last updated (UTC) | Run |
 |---|---|---|---|---|
@@ -35,13 +35,13 @@ Non-default-branch runs in the scanned window: 32
 | Dataset recovery audit | not_seen_in_recent_runs | not seen on default branch | unknown | — |
 | Free-resource link audit | not_seen_in_recent_runs | not seen on default branch | unknown | — |
 | Rule-based simulation evaluation | not_seen_in_recent_runs | not seen on default branch | unknown | — |
-| Coconut dataset evidence audit | success | main | 2026-12-12T12:02:11Z | [open](https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/48971814333) |
+| Coconut dataset evidence audit | success | main | 2027-01-01T03:23:16Z | [open](https://github.com/Pui89/Coconut-Harvest-AI/actions/runs/53081737322) |
 | Simulation benchmark + report validator | not_seen_in_recent_runs | not seen on default branch | unknown | — |
 | Autonomy / safety regression tests | not_seen_in_recent_runs | not seen on default branch | unknown | — |
 
 ### PUI89 AI HOME
 
-Non-default-branch runs in the scanned window: 30
+Non-default-branch runs in the scanned window: 50
 
 | Safeguard | Status | Branch | Last updated (UTC) | Run |
 |---|---|---|---|---|
@@ -55,7 +55,7 @@ Non-default-branch runs in the scanned window: 30
 
 ### PUI89 AI NOMAD
 
-Non-default-branch runs in the scanned window: 38
+Non-default-branch runs in the scanned window: 40
 
 | Safeguard | Status | Branch | Last updated (UTC) | Run |
 |---|---|---|---|---|
@@ -69,7 +69,7 @@ Non-default-branch runs in the scanned window: 38
 
 ### PUI89 AI Global SUV
 
-Non-default-branch runs in the scanned window: 36
+Non-default-branch runs in the scanned window: 30
 
 | Safeguard | Status | Branch | Last updated (UTC) | Run |
 |---|---|---|---|---|
@@ -83,7 +83,7 @@ Non-default-branch runs in the scanned window: 36
 
 ### PUI89 AI Step-Through Scooter
 
-Non-default-branch runs in the scanned window: 24
+Non-default-branch runs in the scanned window: 31
 
 | Safeguard | Status | Branch | Last updated (UTC) | Run |
 |---|---|---|---|---|
@@ -97,17 +97,17 @@ Non-default-branch runs in the scanned window: 24
 
 ### PUI89 Sentinel — All-Terrain Inspection Robot Dog
 
-Non-default-branch runs in the scanned window: 38
+Non-default-branch runs in the scanned window: 46
 
 | Safeguard | Status | Branch | Last updated (UTC) | Run |
 |---|---|---|---|---|
-| Free cloud verification | success | main | 2026-12-10T18:14:23Z | [open](https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/actions/runs/48613782999) |
-| Dataset recovery audit | not_seen_in_recent_runs | not seen on default branch | unknown | — |
-| Free-resource link audit | not_seen_in_recent_runs | not seen on default branch | unknown | — |
+| Free cloud verification | success | main | 2026-12-28T19:58:54Z | [open](https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/actions/runs/52373924864) |
+| Dataset recovery audit | success | main | 2026-12-28T14:50:41Z | [open](https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/actions/runs/52319243358) |
+| Free-resource link audit | failure | main | 2026-12-28T14:17:12Z | [open](https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/actions/runs/52313216186) |
 | Rule-based simulation evaluation | not_seen_in_recent_runs | not seen on default branch | unknown | — |
 | Coconut dataset evidence audit | not_seen_in_recent_runs | not seen on default branch | unknown | — |
 | Simulation benchmark + report validator | not_seen_in_recent_runs | not seen on default branch | unknown | — |
-| Autonomy / safety regression tests | success | main | 2026-12-11T07:17:02Z | [open](https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot/actions/runs/48735010703) |
+| Autonomy / safety regression tests | not_seen_in_recent_runs | not seen on default branch | unknown | — |
 
 ## Warnings and limitations
 
